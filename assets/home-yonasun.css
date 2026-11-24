@@ -1,0 +1,1422 @@
+/* Studio YONA YONASUN Hero Styles — Scoped strictly to body.home-page.home-yonasun
+   and body.link-hub-page.link-hub-yonasun (/go/).
+   Other shared pages (/about/, app detail, legal) do not load this stylesheet. */
+
+body.home-page.home-yonasun {
+  --hy-paper: #fffdf8;
+  --hy-surface: #f7f3e9;
+  --hy-stage-bg: #f6f1e4;
+  --hy-stage-floor: #e9e0ca;
+  --hy-ink: #161513;
+  --hy-ink-soft: #45413b;
+  --hy-muted: #6c665c;
+  --hy-line: rgba(22, 21, 19, 0.11);
+  --hy-line-strong: rgba(22, 21, 19, 0.22);
+  --hy-outline: #050505;
+  --hy-sun: #ffcd00;
+  --hy-sun-hover: #f2be00;
+  --hy-container: 1120px;
+
+  background: var(--hy-paper);
+  color: var(--hy-ink);
+  font-family: "Pretendard Site", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  overflow-x: clip;
+}
+
+body.home-page.home-yonasun .home-noise {
+  display: none;
+}
+
+body.home-page.home-yonasun .home-header {
+  position: sticky;
+  top: 0;
+  left: auto;
+  right: auto;
+  z-index: 40;
+  display: block;
+  padding: 0;
+  background: rgba(255, 253, 248, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--hy-line);
+  pointer-events: auto;
+}
+
+body.home-page.home-yonasun .home-header::before {
+  display: none;
+}
+
+body.home-page.home-yonasun .hy-header-inner {
+  position: relative;
+  z-index: 2;
+  max-width: var(--hy-container);
+  margin: 0 auto;
+  padding: 14px clamp(16px, 3vw, 28px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+body.home-page.home-yonasun .home-wordmark {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  color: var(--hy-ink);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.24rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+body.home-page.home-yonasun .hy-header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+body.home-page.home-yonasun .hy-nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+body.home-page.home-yonasun .hy-nav[hidden] {
+  display: none;
+}
+
+body.home-page.home-yonasun .hy-nav a {
+  color: var(--hy-ink-soft);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  padding: 6px 2px;
+  transition: color 0.16s ease;
+}
+
+body.home-page.home-yonasun .hy-nav a:hover,
+body.home-page.home-yonasun .hy-nav a:focus-visible {
+  color: var(--hy-ink);
+}
+
+body.home-page.home-yonasun .home-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+body.home-page.home-yonasun .home-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--hy-line-strong);
+  border-radius: 999px;
+  background: var(--hy-paper);
+  box-shadow: none;
+}
+
+body.home-page.home-yonasun .home-lang a {
+  min-width: 34px;
+  min-height: 28px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: var(--hy-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-align: center;
+  box-shadow: none;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+body.home-page.home-yonasun .home-lang a[aria-current="page"],
+body.home-page.home-yonasun .home-lang a.is-active {
+  background: var(--hy-ink);
+  color: var(--hy-paper);
+  box-shadow: none;
+}
+
+body.home-page.home-yonasun .menu-toggle {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 13px;
+  border: 1px solid var(--hy-line-strong);
+  border-radius: 999px;
+  background: var(--hy-paper);
+  color: var(--hy-ink);
+  box-shadow: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+body.home-page.home-yonasun .menu-sheet {
+  background: var(--hy-paper);
+  color: var(--hy-ink);
+}
+
+/* Main container reset from cinematic full-viewport layout */
+body.home-page.home-yonasun .home-main {
+  display: block;
+  position: relative;
+}
+
+body.home-page.home-yonasun .home-section,
+body.home-page.home-yonasun .home-footer-band {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  display: block;
+  opacity: 1;
+  transform: none;
+}
+
+body.home-page.home-yonasun .hy-wrap {
+  max-width: var(--hy-container);
+  margin: 0 auto;
+  padding-inline: clamp(16px, 3vw, 28px);
+}
+
+body.home-page.home-yonasun .hy-kicker {
+  margin: 0 0 12px;
+  color: var(--hy-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Buttons */
+body.home-page.home-yonasun .hy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+body.home-page.home-yonasun .hy-btn:focus-visible {
+  outline: 2px solid var(--hy-outline);
+  outline-offset: 3px;
+}
+
+body.home-page.home-yonasun .hy-btn-sun {
+  background: var(--hy-sun);
+  color: var(--hy-ink);
+  border: 1.5px solid var(--hy-outline);
+  box-shadow: 0 2px 0 var(--hy-outline);
+}
+
+body.home-page.home-yonasun .hy-btn-sun:hover {
+  background: var(--hy-sun-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 var(--hy-outline);
+}
+
+body.home-page.home-yonasun .hy-btn-sun:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 var(--hy-outline);
+}
+
+body.home-page.home-yonasun .hy-btn-ink {
+  background: var(--hy-ink);
+  color: var(--hy-paper);
+  border: 1px solid var(--hy-ink);
+}
+
+body.home-page.home-yonasun .hy-btn-ink:hover {
+  background: #2b2925;
+  border-color: #2b2925;
+}
+
+body.home-page.home-yonasun .hy-btn-outline {
+  background: transparent;
+  color: var(--hy-ink);
+  border: 1px solid var(--hy-line-strong);
+}
+
+body.home-page.home-yonasun .hy-btn-outline:hover {
+  background: rgba(22, 21, 19, 0.04);
+  border-color: rgba(22, 21, 19, 0.36);
+}
+
+body.home-page.home-yonasun .hy-btn-sm {
+  min-height: 36px;
+  padding: 7px 14px;
+  font-size: 0.85rem;
+}
+
+/* 1. Hero Section — Compact Peeking Poster Composition */
+body.home-page.home-yonasun .hy-hero {
+  position: relative;
+  overflow: clip;
+  background:
+    radial-gradient(36% 58% at 72% 24%, rgba(255, 205, 0, 0.16) 0%, rgba(255, 205, 0, 0) 70%),
+    radial-gradient(46% 52% at 22% 92%, rgba(235, 226, 205, 0.42) 0%, rgba(235, 226, 205, 0) 72%),
+    linear-gradient(180deg, #fffdf8 0%, #fbf7ee 78%, #f5efe0 100%);
+  border-bottom: 1px solid rgba(22, 21, 19, 0.12);
+}
+
+body.home-page.home-yonasun .hy-poster {
+  position: relative;
+  max-width: 920px;
+  min-height: clamp(390px, 47svh, 456px);
+  margin: 0 auto;
+  padding: clamp(46px, 6.4vh, 68px) clamp(20px, 3vw, 32px) clamp(56px, 7.6vh, 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+}
+
+body.home-page.home-yonasun .hy-hero-sunlight {
+  position: absolute;
+  top: 8px;
+  right: clamp(58px, 10%, 118px);
+  width: clamp(160px, 18vw, 210px);
+  height: clamp(160px, 18vw, 210px);
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 205, 0, 0.25) 0%, rgba(255, 205, 0, 0.06) 46%, rgba(255, 205, 0, 0) 74%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+body.home-page.home-yonasun .hy-hero-horizon {
+  display: none;
+}
+
+body.home-page.home-yonasun .hy-hero-center {
+  position: relative;
+  z-index: 4;
+  max-width: 500px;
+  text-align: center;
+}
+
+body.home-page.home-yonasun .hy-hero-copy {
+  min-width: 0;
+}
+
+body.home-page.home-yonasun .hy-hero-title {
+  margin: 0;
+  color: var(--hy-ink);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(3.1rem, 6vw, 4.95rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+body.home-page.home-yonasun .hy-hero-lead {
+  margin: 14px auto 0;
+  color: var(--hy-ink-soft);
+  font-size: clamp(1.02rem, 1.35vw, 1.18rem);
+  font-weight: 400;
+  line-height: 1.58;
+  max-width: 28ch;
+  word-break: keep-all;
+}
+
+body.home-page.home-yonasun .hy-hero-actions {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* YONASUN Intimate Peeking Poster Actors (tight triangle around Studio YONA) */
+body.home-page.home-yonasun .hy-stage-actors {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+body.home-page.home-yonasun .hy-actor {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+
+body.home-page.home-yonasun .hy-actor:focus-visible {
+  outline: 2px solid var(--hy-outline);
+  outline-offset: 2px;
+  border-radius: 22px;
+}
+
+body.home-page.home-yonasun .hy-actor-body {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  transform-origin: 50% 88%;
+  will-change: transform, opacity;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+/* Sun: close upper-right perch right beside Studio YONA, looking left at the brand */
+body.home-page.home-yonasun .hy-actor-sun {
+  top: clamp(18px, 6%, 34px);
+  right: clamp(72px, 12%, 134px);
+  width: clamp(106px, 10.5vw, 128px);
+}
+
+body.home-page.home-yonasun .hy-actor-sun .hy-actor-body {
+  transform: rotate(-5deg);
+}
+
+/* Na: peeking playfully UP from behind the bottom-left hero horizon (lower body hidden) */
+body.home-page.home-yonasun .hy-actor-na {
+  left: clamp(20px, 5.5%, 64px);
+  bottom: -66px;
+  width: clamp(184px, 19vw, 212px);
+}
+
+body.home-page.home-yonasun .hy-actor-na .hy-actor-body {
+  transform: rotate(6deg);
+}
+
+/* Yo: peeking UP & leaning inward from bottom-right edge (lower torso hidden) */
+body.home-page.home-yonasun .hy-actor-yo {
+  right: clamp(8px, 2.5%, 36px);
+  bottom: -94px;
+  width: clamp(244px, 24vw, 282px);
+}
+
+body.home-page.home-yonasun .hy-actor-yo .hy-actor-body {
+  transform: rotate(-4deg);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  body.home-page.home-yonasun .hy-poster[data-scene-state="idle"] .hy-actor-sun:hover .hy-actor-body {
+    transform: translateY(-6px) rotate(-8deg);
+  }
+
+  body.home-page.home-yonasun .hy-poster[data-scene-state="idle"] .hy-actor-na:hover .hy-actor-body {
+    transform: translateY(-16px) rotate(2deg);
+  }
+
+  body.home-page.home-yonasun .hy-poster[data-scene-state="idle"] .hy-actor-yo:hover .hy-actor-body {
+    transform: translateY(-18px) rotate(-7deg);
+  }
+}
+
+body.home-page.home-yonasun .hy-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+body.home-page.home-yonasun .hy-actor[data-expr="smile"] .hy-art[data-expr="smile"],
+body.home-page.home-yonasun .hy-actor[data-expr="happy"] .hy-art[data-expr="happy"],
+body.home-page.home-yonasun .hy-actor[data-expr="laugh"] .hy-art[data-expr="laugh"],
+body.home-page.home-yonasun .hy-actor[data-expr="surprised"] .hy-art[data-expr="surprised"],
+body.home-page.home-yonasun .hy-actor[data-expr="wink"] .hy-art[data-expr="wink"] {
+  visibility: visible;
+}
+
+body.home-page.home-yonasun .hy-actor[data-asset-error="true"] .hy-art {
+  display: none;
+}
+
+body.home-page.home-yonasun .hy-actor-shadow {
+  display: block;
+  height: clamp(8px, 1.1vw, 12px);
+  border-radius: 999px;
+  background: radial-gradient(ellipse at center, rgba(22, 21, 19, 0.16) 0%, rgba(22, 21, 19, 0.05) 54%, rgba(22, 21, 19, 0) 76%);
+  transform-origin: center center;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+body.home-page.home-yonasun .hy-actor-yo .hy-actor-shadow {
+  width: 54%;
+  transform: translateX(4%);
+}
+
+body.home-page.home-yonasun .hy-actor-sun .hy-actor-shadow {
+  display: none;
+}
+
+body.home-page.home-yonasun .hy-actor[data-asset-error="true"] .hy-actor-shadow {
+  opacity: 0.25;
+}
+
+/* 2. Apps Section */
+body.home-page.home-yonasun .hy-apps {
+  border-top: 0;
+  padding-top: clamp(52px, 6.5vw, 84px);
+  padding-bottom: clamp(56px, 7vw, 92px);
+}
+
+body.home-page.home-yonasun .hy-section-head {
+  max-width: 560px;
+  margin-bottom: clamp(28px, 3.8vw, 44px);
+}
+
+body.home-page.home-yonasun .hy-section-title {
+  margin: 0;
+  color: var(--hy-ink);
+  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.22;
+  word-break: keep-all;
+}
+
+body.home-page.home-yonasun .hy-section-desc {
+  margin: 10px 0 0;
+  color: var(--hy-ink-soft);
+  font-size: 1rem;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+/* Featured App Spotlight */
+body.home-page.home-yonasun .hy-app-featured {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(20px, 3.2vw, 34px);
+  align-items: start;
+  padding: clamp(22px, 3.2vw, 36px);
+  border-radius: 24px;
+  background: var(--hy-surface);
+  border: 1px solid var(--hy-line);
+  margin-bottom: clamp(26px, 3.6vw, 40px);
+}
+
+body.home-page.home-yonasun .hy-app-icon-wrap {
+  flex: 0 0 auto;
+}
+
+body.home-page.home-yonasun .hy-app-icon {
+  display: block;
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 1px solid rgba(22, 21, 19, 0.08);
+  background: #ffffff;
+}
+
+body.home-page.home-yonasun .hy-app-featured .hy-app-icon {
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+}
+
+body.home-page.home-yonasun .hy-app-category {
+  margin: 0 0 6px;
+  color: var(--hy-muted);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+body.home-page.home-yonasun .hy-app-title {
+  margin: 0;
+  color: var(--hy-ink);
+  font-size: clamp(1.22rem, 1.8vw, 1.45rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+body.home-page.home-yonasun .hy-app-featured .hy-app-title {
+  font-size: clamp(1.45rem, 2.3vw, 1.82rem);
+}
+
+body.home-page.home-yonasun .hy-app-sub {
+  font-weight: 500;
+  color: var(--hy-muted);
+  font-size: 0.86em;
+  margin-left: 4px;
+}
+
+body.home-page.home-yonasun .hy-app-text {
+  margin: 12px 0 0;
+  color: var(--hy-ink-soft);
+  font-size: 0.96rem;
+  line-height: 1.66;
+  max-width: 62ch;
+  word-break: keep-all;
+}
+
+body.home-page.home-yonasun .hy-app-points {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+
+body.home-page.home-yonasun .hy-app-points li {
+  position: relative;
+  padding-left: 14px;
+  color: var(--hy-ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+body.home-page.home-yonasun .hy-app-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--hy-ink);
+  opacity: 0.48;
+}
+
+body.home-page.home-yonasun .hy-app-actions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+body.home-page.home-yonasun .hy-app-meta-links {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+
+body.home-page.home-yonasun .hy-meta-link {
+  color: var(--hy-muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: rgba(22, 21, 19, 0.22);
+  text-underline-offset: 3px;
+  transition: color 0.16s ease, text-decoration-color 0.16s ease;
+}
+
+body.home-page.home-yonasun .hy-meta-link:hover,
+body.home-page.home-yonasun .hy-meta-link:focus-visible {
+  color: var(--hy-ink);
+  text-decoration-color: var(--hy-ink);
+}
+
+/* Open Editorial 2-Column App Index */
+body.home-page.home-yonasun .hy-app-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(28px, 4.5vw, 56px);
+  row-gap: 0;
+}
+
+body.home-page.home-yonasun .hy-app-item {
+  border-top: 1px solid var(--hy-line);
+  padding: 28px 0 32px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+body.home-page.home-yonasun .hy-app-item-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+body.home-page.home-yonasun .hy-app-item-head-copy {
+  min-width: 0;
+}
+
+/* 3. Studio Introduction Section */
+body.home-page.home-yonasun .hy-about {
+  background: var(--hy-surface);
+  border-top: 1px solid var(--hy-line);
+  border-bottom: 1px solid var(--hy-line);
+  padding-top: clamp(52px, 6.8vw, 84px);
+  padding-bottom: clamp(52px, 6.8vw, 84px);
+}
+
+body.home-page.home-yonasun .hy-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(24px, 5vw, 64px);
+  align-items: start;
+}
+
+body.home-page.home-yonasun .hy-about-title {
+  margin: 0;
+  color: var(--hy-ink);
+  font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.03em;
+  word-break: keep-all;
+}
+
+body.home-page.home-yonasun .hy-about-body {
+  min-width: 0;
+}
+
+body.home-page.home-yonasun .hy-about-text {
+  margin: 0;
+  color: var(--hy-ink-soft);
+  font-size: 1.04rem;
+  line-height: 1.75;
+  max-width: 48ch;
+  word-break: keep-all;
+}
+
+body.home-page.home-yonasun .hy-about-actions {
+  margin-top: 24px;
+}
+
+/* 4. Support & Contact Split Band */
+body.home-page.home-yonasun .hy-help-band {
+  padding-top: clamp(48px, 6vw, 76px);
+  padding-bottom: clamp(48px, 6vw, 76px);
+}
+
+body.home-page.home-yonasun .hy-help-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+}
+
+body.home-page.home-yonasun .hy-help-col {
+  min-width: 0;
+  padding-right: clamp(20px, 4vw, 48px);
+}
+
+body.home-page.home-yonasun .hy-help-col + .hy-help-col {
+  padding-right: 0;
+  padding-left: clamp(24px, 4vw, 48px);
+  border-left: 1px solid var(--hy-line);
+}
+
+body.home-page.home-yonasun .hy-help-title {
+  margin: 0;
+  color: var(--hy-ink);
+  font-size: clamp(1.38rem, 2.1vw, 1.72rem);
+  font-weight: 700;
+  line-height: 1.32;
+  letter-spacing: -0.025em;
+  word-break: keep-all;
+}
+
+body.home-page.home-yonasun .hy-help-text {
+  margin: 12px 0 0;
+  color: var(--hy-ink-soft);
+  font-size: 0.96rem;
+  line-height: 1.68;
+  max-width: 42ch;
+  word-break: keep-all;
+}
+
+body.home-page.home-yonasun .hy-help-actions {
+  margin-top: 20px;
+}
+
+body.home-page.home-yonasun .hy-support-note {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--hy-line);
+  max-width: 44ch;
+}
+
+body.home-page.home-yonasun .hy-support-email {
+  margin: 0;
+  color: var(--hy-ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+body.home-page.home-yonasun .hy-support-hint {
+  margin: 6px 0 0;
+  color: var(--hy-muted);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+/* 5. Footer */
+body.home-page.home-yonasun .home-footer-band {
+  min-height: 0;
+  border-top: 1px solid var(--hy-line);
+  padding: 32px 0 92px;
+  background: var(--hy-paper);
+  opacity: 1;
+  transform: none;
+}
+
+body.home-page.home-yonasun .home-footer-band .footer-cluster {
+  max-width: var(--hy-container);
+  margin: 0 auto;
+  padding-inline: clamp(16px, 3vw, 28px);
+  text-align: left;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+body.home-page.home-yonasun .home-footer-band .footer-mark {
+  margin: 0;
+  color: var(--hy-ink);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+body.home-page.home-yonasun .home-footer-band .footer-business {
+  color: var(--hy-muted);
+  font-size: 0.8rem;
+  line-height: 1.65;
+  text-align: left;
+}
+
+body.home-page.home-yonasun .home-footer-band .footer-business-line {
+  margin: 2px 0 0;
+}
+
+body.home-page.home-yonasun .home-footer-band .footer-business a {
+  color: var(--hy-ink-soft);
+  text-decoration: underline;
+  text-decoration-color: rgba(22, 21, 19, 0.25);
+  text-underline-offset: 2px;
+}
+
+/* Policy Notice harmonize with warm paper */
+body.home-page.home-yonasun .policy-notice {
+  background: rgba(255, 253, 248, 0.96);
+  border: 1px solid var(--hy-line-strong);
+  box-shadow: 0 12px 30px rgba(22, 21, 19, 0.08);
+  color: var(--hy-ink);
+  border-radius: 16px;
+}
+
+body.home-page.home-yonasun .policy-notice-link {
+  background: var(--hy-ink);
+  color: var(--hy-paper);
+  border-color: var(--hy-ink);
+  border-radius: 999px;
+}
+
+body.home-page.home-yonasun .policy-notice-link:hover,
+body.home-page.home-yonasun .policy-notice-link:focus-visible {
+  background: #2b2925;
+  color: var(--hy-paper);
+}
+
+body.home-page.home-yonasun .policy-notice-close {
+  background: transparent;
+  color: var(--hy-ink);
+  border-color: var(--hy-line-strong);
+  border-radius: 999px;
+}
+
+body.home-page.home-yonasun .policy-notice-close:hover,
+body.home-page.home-yonasun .policy-notice-close:focus-visible {
+  background: rgba(22, 21, 19, 0.05);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  body.home-page.home-yonasun .hy-poster {
+    min-height: 0;
+    padding: 32px 20px 0;
+    justify-content: flex-start;
+  }
+
+  body.home-page.home-yonasun .hy-hero-sunlight {
+    top: auto;
+    bottom: 42px;
+    right: 34%;
+    width: 170px;
+    height: 170px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-actors {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    max-width: 460px;
+    height: 178px;
+    margin-top: 12px;
+  }
+
+  body.home-page.home-yonasun .hy-actor-sun {
+    top: 2px;
+    right: auto;
+    left: 46%;
+    transform: translateX(-50%);
+    width: 96px;
+  }
+
+  body.home-page.home-yonasun .hy-actor-na {
+    left: 4%;
+    bottom: -48px;
+    width: 146px;
+  }
+
+  body.home-page.home-yonasun .hy-actor-yo {
+    right: 2%;
+    bottom: -64px;
+    width: 196px;
+  }
+
+  body.home-page.home-yonasun .hy-about-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 840px) {
+  body.home-page.home-yonasun .hy-nav {
+    display: none;
+  }
+
+  body.home-page.home-yonasun .menu-toggle {
+    display: inline-flex;
+  }
+
+  body.home-page.home-yonasun .hy-app-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.home-page.home-yonasun .hy-help-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  body.home-page.home-yonasun .hy-help-col {
+    padding-right: 0;
+    padding-bottom: 34px;
+  }
+
+  body.home-page.home-yonasun .hy-help-col + .hy-help-col {
+    padding-left: 0;
+    padding-top: 34px;
+    padding-bottom: 0;
+    border-left: 0;
+    border-top: 1px solid var(--hy-line);
+  }
+}
+
+@media (max-width: 600px) {
+  body.home-page.home-yonasun .hy-header-inner {
+    padding: 11px 16px;
+    gap: 10px;
+  }
+
+  body.home-page.home-yonasun .home-wordmark {
+    font-size: 1.12rem;
+  }
+
+  body.home-page.home-yonasun .hy-poster {
+    padding: 26px 16px 0;
+  }
+
+  body.home-page.home-yonasun .hy-hero-title {
+    font-size: clamp(2.6rem, 11.5vw, 3.3rem);
+  }
+
+  body.home-page.home-yonasun .hy-hero-lead {
+    margin-top: 12px;
+    font-size: 1rem;
+  }
+
+  body.home-page.home-yonasun .hy-hero-actions {
+    margin-top: 20px;
+    gap: 10px;
+  }
+
+  body.home-page.home-yonasun .hy-btn {
+    min-height: 42px;
+    padding: 9px 16px;
+    font-size: 0.9rem;
+  }
+
+  body.home-page.home-yonasun .hy-btn-sm {
+    min-height: 36px;
+    padding: 7px 13px;
+    font-size: 0.84rem;
+  }
+
+  body.home-page.home-yonasun .hy-stage-actors {
+    height: 156px;
+    margin-top: 10px;
+  }
+
+  body.home-page.home-yonasun .hy-actor-sun {
+    top: 0;
+    left: 45%;
+    width: 84px;
+  }
+
+  body.home-page.home-yonasun .hy-actor-na {
+    left: 3%;
+    bottom: -44px;
+    width: 132px;
+  }
+
+  body.home-page.home-yonasun .hy-actor-yo {
+    right: 0;
+    bottom: -58px;
+    width: 174px;
+  }
+
+  body.home-page.home-yonasun .hy-app-featured {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  body.home-page.home-yonasun .hy-app-featured .hy-app-icon {
+    width: 68px;
+    height: 68px;
+    border-radius: 17px;
+  }
+
+  body.home-page.home-yonasun .hy-app-item {
+    padding: 24px 0 26px;
+  }
+
+  body.home-page.home-yonasun .home-footer-band {
+    padding-bottom: 124px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.home-page.home-yonasun .hy-actor-body,
+  body.home-page.home-yonasun .hy-btn,
+  body.link-hub-page.link-hub-yonasun .hy-actor-body {
+    transition: none;
+  }
+}
+
+/* Official Links Hub (/go/) — Scoped YONASUN Peeking Hero & Homepage Paper Palette */
+body.link-hub-page.link-hub-yonasun {
+  --hy-paper: #fffdf8;
+  --hy-surface: #f7f3e9;
+  --hy-ink: #161513;
+  --hy-ink-soft: #45413b;
+  --hy-muted: #6c665c;
+  --hy-line: rgba(22, 21, 19, 0.11);
+  --hy-line-strong: rgba(22, 21, 19, 0.22);
+  --hy-outline: #050505;
+  background: var(--hy-paper);
+  color: var(--hy-ink);
+}
+
+body.link-hub-page.link-hub-yonasun::before {
+  display: none;
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-hero {
+  position: relative;
+  overflow: clip;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 276px;
+  padding: 34px 36px 36px;
+  border: 1px solid rgba(22, 21, 19, 0.12);
+  border-radius: 24px;
+  background:
+    radial-gradient(36% 68% at 79% 22%, rgba(255, 205, 0, 0.2) 0%, rgba(255, 205, 0, 0) 72%),
+    radial-gradient(46% 56% at 64% 96%, rgba(235, 226, 205, 0.45) 0%, rgba(235, 226, 205, 0) 74%),
+    linear-gradient(180deg, #fffdf8 0%, #fbf7ee 78%, #f5efe0 100%);
+  color: var(--hy-ink);
+  box-shadow: 0 12px 32px rgba(32, 25, 18, 0.05);
+  isolation: isolate;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-hero-sunlight {
+  position: absolute;
+  top: -12px;
+  right: 76px;
+  width: 168px;
+  height: 168px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 205, 0, 0.28) 0%, rgba(255, 205, 0, 0.08) 46%, rgba(255, 205, 0, 0) 74%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-hero-copy {
+  position: relative;
+  z-index: 3;
+  max-width: 380px;
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-hero .link-hub-kicker {
+  margin-bottom: 12px;
+  color: var(--hy-muted);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-hero h1 {
+  color: var(--hy-ink);
+  font-size: clamp(2.45rem, 5.4vw, 3.55rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-hero-copy > p:last-child {
+  max-width: 34ch;
+  margin-top: 14px;
+  color: var(--hy-ink-soft);
+  font-size: clamp(0.95rem, 1.8vw, 1.04rem);
+  line-height: 1.58;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-stage-actors {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor:focus-visible {
+  outline: 2px solid var(--hy-outline);
+  outline-offset: 2px;
+  border-radius: 20px;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor-body {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  transform-origin: 50% 88%;
+  will-change: transform, opacity;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor-sun {
+  top: 16px;
+  right: 112px;
+  width: 96px;
+  z-index: 2;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor-sun .hy-actor-body {
+  transform: rotate(-5deg);
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor-na {
+  right: 178px;
+  bottom: -52px;
+  width: 152px;
+  z-index: 3;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor-na .hy-actor-body {
+  transform: rotate(6deg);
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor-yo {
+  right: 12px;
+  bottom: -74px;
+  width: 204px;
+  z-index: 2;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor-yo .hy-actor-body {
+  transform: rotate(-4deg);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  body.link-hub-page.link-hub-yonasun .link-hub-hero[data-scene-state="idle"] .hy-actor-sun:hover .hy-actor-body {
+    transform: translateY(-5px) rotate(-8deg);
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-hero[data-scene-state="idle"] .hy-actor-na:hover .hy-actor-body {
+    transform: translateY(-14px) rotate(2deg);
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-hero[data-scene-state="idle"] .hy-actor-yo:hover .hy-actor-body {
+    transform: translateY(-16px) rotate(-7deg);
+  }
+}
+
+body.link-hub-page.link-hub-yonasun .hy-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor[data-expr="smile"] .hy-art[data-expr="smile"],
+body.link-hub-page.link-hub-yonasun .hy-actor[data-expr="happy"] .hy-art[data-expr="happy"],
+body.link-hub-page.link-hub-yonasun .hy-actor[data-expr="laugh"] .hy-art[data-expr="laugh"],
+body.link-hub-page.link-hub-yonasun .hy-actor[data-expr="surprised"] .hy-art[data-expr="surprised"],
+body.link-hub-page.link-hub-yonasun .hy-actor[data-expr="wink"] .hy-art[data-expr="wink"] {
+  visibility: visible;
+}
+
+body.link-hub-page.link-hub-yonasun .hy-actor[data-asset-error="true"] .hy-art {
+  display: none;
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-section {
+  padding-top: clamp(40px, 6vw, 56px);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-list {
+  border-top: 1px solid var(--hy-line);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-app {
+  border-bottom: 1px solid var(--hy-line);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-app-main strong {
+  color: var(--hy-ink);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-app-main small {
+  color: var(--hy-muted);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-actions {
+  gap: 8px;
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-action {
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid var(--hy-line-strong);
+  border-radius: 999px;
+  background: var(--hy-paper);
+  color: var(--hy-ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-action:hover,
+body.link-hub-page.link-hub-yonasun .link-hub-action:focus-visible {
+  background: rgba(22, 21, 19, 0.05);
+  border-color: rgba(22, 21, 19, 0.36);
+  color: var(--hy-ink);
+  transform: translateY(-1px);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-action-detail {
+  background: var(--hy-ink);
+  border-color: var(--hy-ink);
+  color: var(--hy-paper);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-action-detail:hover,
+body.link-hub-page.link-hub-yonasun .link-hub-action-detail:focus-visible {
+  background: #2b2925;
+  border-color: #2b2925;
+  color: var(--hy-paper);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social {
+  background: var(--hy-surface);
+  color: var(--hy-ink);
+  border-top: 1px solid var(--hy-line);
+  border-bottom: 1px solid var(--hy-line);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social .link-hub-kicker {
+  color: var(--hy-muted);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social .link-hub-section-head > p:last-child:not(.link-hub-kicker) {
+  color: var(--hy-ink-soft);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social-links {
+  border-top: 1px solid var(--hy-line);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social-link {
+  border-bottom: 1px solid var(--hy-line);
+  color: var(--hy-ink);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social-link:nth-child(odd) {
+  border-right: 1px solid var(--hy-line);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social-link::after {
+  color: var(--hy-muted);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social-link small {
+  color: var(--hy-muted);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social-link:hover,
+body.link-hub-page.link-hub-yonasun .link-hub-social-link:focus-visible {
+  color: var(--hy-ink);
+}
+
+body.link-hub-page.link-hub-yonasun .link-hub-social-link:hover::after,
+body.link-hub-page.link-hub-yonasun .link-hub-social-link:focus-visible::after {
+  color: var(--hy-ink);
+}
+
+@media (max-width: 680px) {
+  body.link-hub-page.link-hub-yonasun .link-hub-hero {
+    display: block;
+    min-height: 0;
+    padding: 24px 20px 0;
+    border-radius: 20px;
+  }
+
+  body.link-hub-page.link-hub-yonasun .hy-hero-sunlight {
+    top: auto;
+    bottom: 42px;
+    right: 22%;
+    width: 124px;
+    height: 124px;
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-hero-copy {
+    max-width: none;
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-hero h1 {
+    font-size: clamp(2.4rem, 11vw, 3.15rem);
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-hero-copy > p:last-child {
+    margin-top: 10px;
+    font-size: 0.92rem;
+    line-height: 1.54;
+  }
+
+  body.link-hub-page.link-hub-yonasun .hy-stage-actors {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 128px;
+    margin-top: 8px;
+  }
+
+  body.link-hub-page.link-hub-yonasun .hy-actor-sun {
+    top: 2px;
+    left: 38%;
+    right: auto;
+    width: 72px;
+  }
+
+  body.link-hub-page.link-hub-yonasun .hy-actor-na {
+    left: 4%;
+    right: auto;
+    bottom: -38px;
+    width: 120px;
+  }
+
+  body.link-hub-page.link-hub-yonasun .hy-actor-yo {
+    right: 2%;
+    left: auto;
+    bottom: -54px;
+    width: 162px;
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-section {
+    padding-top: 32px;
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-app {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 16px 0;
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 8px;
+    padding-left: 0;
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-action {
+    min-height: 38px;
+    padding: 0 13px;
+    font-size: 0.78rem;
+  }
+
+  body.link-hub-page.link-hub-yonasun .link-hub-social-link:nth-child(odd) {
+    border-right: 0;
+  }
+}

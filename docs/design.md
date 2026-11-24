@@ -163,3 +163,20 @@ Use as section eyebrows (`{ APPS }`, `{ ABOUT }`) and card tags.
   fonts (Pretendard, Playfair Display, Song Myung).
 
 _Source analyzed: parade-development.ru (visual system only; no content/assets copied)._
+
+---
+
+## 8. 2026-11-24 Homepage Adaptation — YONASUN Hero (`body.home-page.home-yonasun`)
+
+Scoped strictly to `index.html` via `assets/home-yonasun.css` and `assets/home-yonasun.js` (shared pages keep the existing `assets/site.css` / `assets/site.js` system unchanged).
+
+- **Material Sheet (Homepage only):**
+  - Warm paper background `#fffdf8` (`--hy-paper`), secondary editorial band `#f7f3e9` (`--hy-surface`), warm illustration stage `#f6f1e4` (`--hy-stage-bg`).
+  - Near-black editorial ink `#161513` (`--hy-ink`) and canonical YONASUN outline `#050505` (`--hy-outline`).
+  - Restrained Sun yellow accent `#ffcd00` (`--hy-sun`, sampled directly from canonical Sun SVG) reserved for the hero primary CTA (`앱 보러가기` / `See our apps`) and subtle sunlit stage wash.
+- **Section Order:** Header → Hero (immediate intro, primary `#apps` CTA, interactive YONASUN stage) → Apps (`#apps`: featured spotlight for EDSN Frame + 2-column hairline index with intact original app icons) → Studio Introduction (`#about`) → Support & Contact (`#support`, `#contact`) → Footer (`.home-footer-band`).
+- **Character & Motion Contract:**
+  - Uses canonical 2026-10-23 YONASUN web-derivative SVGs under `assets/yonasun/{yo,na,sun}/`: default resting `default_dot_smile.svg` combines canonical `41` neutral body and plain non-sparkling dot eyes with canonical `42` smiling mouth/open beak (original canonical files untouched), paired with `42_neutral_smile`, `43_neutral_laugh`, `44_neutral_surprised`, and `48_neutral_wink` for controlled interactions.
+  - Compact peeking poster framing (`max-width: 920px`, `overflow: clip`, desktop height ~420–455px): centered `Studio YONA` headline and primary CTA framed tightly by Sun perched close to the upper-right of `YONA`, Na peeking up from behind the bottom-left hero edge, and Yo peeking up/inward from the bottom-right edge (lower bodies tucked below the hero edge; popping up on hover/tap).
+  - Controlled scene state machine (`entrance` → `idle` → `reacting` → `idle`) runs the spring-settled entrance once per page mount, accepts one tap exchange at a time without queueing (Yo→Na, Na→Sun, Sun→Yo), cancels cleanly on offscreen scroll / `visibilitychange` / resize, respects `prefers-reduced-motion: reduce`, and degrades cleanly if JS or SVG assets fail.
+

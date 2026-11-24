@@ -32,10 +32,12 @@
       crossorigin
     />
     <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
+    <link rel="stylesheet" href="/assets/home-yonasun.css?v=20261124e" />
     <script defer src="/assets/site.js?v=20260830a"></script>
+    <script defer src="/assets/home-yonasun.js?v=20261124c"></script>
   </head>
   <body
-    class="link-hub-page"
+    class="link-hub-page link-hub-yonasun"
     data-title-ko="Studio YONA | 공식 링크"
     data-title-en="Studio YONA | Official Links"
     data-description-ko="Studio YONA의 앱과 공식 Instagram, Threads 계정을 한곳에서 확인하세요."
@@ -70,12 +72,19 @@
       </header>
 
       <main id="content">
-        <section class="link-hub-hero" aria-label="Studio YONA">
+        <section
+          class="link-hub-hero"
+          aria-label="Studio YONA"
+          data-yonasun-stage
+          data-scene-state="idle"
+        >
+          <div class="hy-hero-sunlight" aria-hidden="true"></div>
+
           <div class="link-hub-hero-copy" data-lang-block="ko">
             <p class="link-hub-kicker">Official links</p>
             <h1>Studio YONA</h1>
             <p>
-              작고 오래 남을 앱을 만듭니다.<br />앱과 공식 소식을 여기서
+              꽤 괜찮은 앱을 만듭니다.<br />앱과 공식 소식을 여기서
               만나보세요.
             </p>
           </div>
@@ -84,48 +93,71 @@
             <p class="link-hub-kicker">Official links</p>
             <h1>Studio YONA</h1>
             <p>
-              We make small apps that last.<br />Find our apps and official
+              We make pretty great apps.<br />Find our apps and official
               updates here.
             </p>
           </div>
 
-          <div class="link-hub-icon-stage" aria-hidden="true">
-            <img
-              src="/assets/app-icons/edsn-frame.webp"
-              alt=""
-              width="1024"
-              height="1024"
-            />
-            <img
-              src="/assets/app-icons/everscene.webp"
-              alt=""
-              width="1024"
-              height="1024"
-            />
-            <img
-              src="/assets/app-icons/veruma.webp"
-              alt=""
-              width="1024"
-              height="1024"
-            />
-            <img
-              src="/assets/app-icons/spark-catcher.webp"
-              alt=""
-              width="1024"
-              height="1024"
-            />
-            <img
-              src="/assets/app-icons/detective-recorder-512.webp"
-              alt=""
-              width="512"
-              height="512"
-            />
-            <img
-              src="/assets/app-icons/peekaboo-cam.webp"
-              alt=""
-              width="1024"
-              height="1024"
-            />
+          <div class="hy-stage-actors">
+            <button
+              class="hy-actor hy-actor-sun"
+              type="button"
+              data-actor="sun"
+              data-expr="smile"
+              aria-label="Sun"
+            >
+              <span class="hy-actor-body">
+                <img
+                  class="hy-art"
+                  data-expr="smile"
+                  src="/assets/yonasun/sun/default_dot_smile.svg"
+                  alt=""
+                  width="512"
+                  height="512"
+                  decoding="async"
+                />
+              </span>
+            </button>
+
+            <button
+              class="hy-actor hy-actor-na"
+              type="button"
+              data-actor="na"
+              data-expr="smile"
+              aria-label="Na"
+            >
+              <span class="hy-actor-body">
+                <img
+                  class="hy-art"
+                  data-expr="smile"
+                  src="/assets/yonasun/na/default_dot_smile.svg"
+                  alt=""
+                  width="512"
+                  height="512"
+                  decoding="async"
+                />
+              </span>
+            </button>
+
+            <button
+              class="hy-actor hy-actor-yo"
+              type="button"
+              data-actor="yo"
+              data-expr="smile"
+              aria-label="Yo"
+            >
+              <span class="hy-actor-body">
+                <img
+                  class="hy-art"
+                  data-expr="smile"
+                  src="/assets/yonasun/yo/default_dot_smile.svg"
+                  alt=""
+                  width="512"
+                  height="512"
+                  decoding="async"
+                />
+              </span>
+            </button>
           </div>
         </section>
 
@@ -154,13 +186,23 @@
                   height="1024"
                 />
                 <span>
-                  <strong>EDSN Frame</strong>
-                  <small data-lang-inline="ko">어디서나 찍는 네컷 사진과 셀프 행사 포토부스</small>
+                  <strong data-lang-inline="ko">어디서나 프레임 EDSN Frame</strong>
+                  <strong data-lang-inline="en" hidden>EDSN Frame</strong>
+                  <small data-lang-inline="ko">내가 직접 운영하는 나만의 포토부스</small>
                   <small data-lang-inline="en" hidden
-                  >Multi-cut photo booth for home, trips &amp; events</small>
+                  >Run your own personal photo booth</small>
                 </span>
               </a>
               <div class="link-hub-actions">
+                <a
+                  class="link-hub-action link-hub-action-detail"
+                  href="/ko/apps/edsn-frame/"
+                  data-href-ko="/ko/apps/edsn-frame/"
+                  data-href-en="/en/apps/edsn-frame/"
+                >
+                  <span data-lang-inline="ko">자세히보기</span>
+                  <span data-lang-inline="en" hidden>Details</span>
+                </a>
                 <a
                   class="link-hub-action"
                   href="https://apps.apple.com/us/app/edsn-frame/id6762376094"
@@ -188,19 +230,35 @@
                   height="1024"
                 />
                 <span>
-                  <strong data-lang-inline="ko">영리하다</strong>
+                  <strong data-lang-inline="ko">영리하다 - 영상을 정리하다</strong>
                   <strong data-lang-inline="en" hidden>EverScene</strong>
-                  <small data-lang-inline="ko">필요한 구간만 클립으로 남기고 큰 동영상 정리</small>
+                  <small data-lang-inline="ko">가장 편리하고 스마트한 영상 정리 앱</small>
                   <small data-lang-inline="en" hidden
-                  >Keep the clip you need, clear out large videos</small>
+                  >The smartest, easiest way to clean up videos</small>
                 </span>
               </a>
               <div class="link-hub-actions">
+                <a
+                  class="link-hub-action link-hub-action-detail"
+                  href="/ko/apps/everscene/"
+                  data-href-ko="/ko/apps/everscene/"
+                  data-href-en="/en/apps/everscene/"
+                >
+                  <span data-lang-inline="ko">자세히보기</span>
+                  <span data-lang-inline="en" hidden>Details</span>
+                </a>
                 <a
                   class="link-hub-action"
                   href="https://apps.apple.com/kr/app/%EC%98%81%EB%A6%AC%ED%95%98%EB%8B%A4-%EC%98%81%EC%83%81%EC%9D%84-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8B%A4/id6822711834"
                   rel="noopener noreferrer"
                 >App Store</a>
+                <a
+                  class="link-hub-action"
+                  href="https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&amp;hl=ko"
+                  data-href-ko="https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&amp;hl=ko"
+                  data-href-en="https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&amp;hl=en"
+                  rel="noopener noreferrer"
+                >Google Play</a>
               </div>
             </li>
 
@@ -219,12 +277,21 @@
                 />
                 <span>
                   <strong>Veruma</strong>
-                  <small data-lang-inline="ko">화면에 보이던 색감 그대로 저장되는 카메라</small>
+                  <small data-lang-inline="ko">내가 원한 색감으로 촬영되는 카메라</small>
                   <small data-lang-inline="en" hidden
-                  >Saves photos &amp; videos true to the viewfinder</small>
+                  >Camera that captures the exact colors you want</small>
                 </span>
               </a>
               <div class="link-hub-actions">
+                <a
+                  class="link-hub-action link-hub-action-detail"
+                  href="/ko/apps/veruma/"
+                  data-href-ko="/ko/apps/veruma/"
+                  data-href-en="/en/apps/veruma/"
+                >
+                  <span data-lang-inline="ko">자세히보기</span>
+                  <span data-lang-inline="en" hidden>Details</span>
+                </a>
                 <a
                   class="link-hub-action"
                   href="https://apps.apple.com/kr/app/veruma/id6781758851"
@@ -248,12 +315,21 @@
                 />
                 <span>
                   <strong>Spark Catcher</strong>
-                  <small data-lang-inline="ko">단축키 두 번으로 바로 적는 메모·할 일과 고정 보드</small>
+                  <small data-lang-inline="ko">단축키로 바로 적는 메모/할 일 관리</small>
                   <small data-lang-inline="en" hidden
-                  >Quick notes, tasks &amp; pinned boards on Mac and iOS</small>
+                  >Quick shortcut notes &amp; task management</small>
                 </span>
               </a>
               <div class="link-hub-actions">
+                <a
+                  class="link-hub-action link-hub-action-detail"
+                  href="/ko/apps/spark-catcher/"
+                  data-href-ko="/ko/apps/spark-catcher/"
+                  data-href-en="/en/apps/spark-catcher/"
+                >
+                  <span data-lang-inline="ko">자세히보기</span>
+                  <span data-lang-inline="en" hidden>Details</span>
+                </a>
                 <a
                   class="link-hub-action"
                   href="https://apps.apple.com/kr/app/spark-catcher-%EA%B0%80%EC%9E%A5-%EB%B9%A0%EB%A5%B8-%EB%A9%94%EB%AA%A8-%ED%95%A0%EC%9D%BC-%EA%B4%80%EB%A6%AC/id6798179550"
@@ -280,12 +356,21 @@
                   <strong data-lang-inline="en" hidden
                   >Detective's Recorder</strong>
                   <small data-lang-inline="ko"
-                  >폴더별 바로 녹음과 기기 내 음성 텍스트 변환</small>
+                  >카테고리 기반 빠른 녹음 및 파일 관리</small>
                   <small data-lang-inline="en" hidden
-                  >Folder-first recording &amp; on-device transcripts</small>
+                  >Fast category-based recording &amp; file management</small>
                 </span>
               </a>
               <div class="link-hub-actions">
+                <a
+                  class="link-hub-action link-hub-action-detail"
+                  href="/ko/apps/detective-recorder/"
+                  data-href-ko="/ko/apps/detective-recorder/"
+                  data-href-en="/en/apps/detective-recorder/"
+                >
+                  <span data-lang-inline="ko">자세히보기</span>
+                  <span data-lang-inline="en" hidden>Details</span>
+                </a>
                 <a
                   class="link-hub-action"
                   href="https://apps.apple.com/us/app/detective-recorder/id6771743543"
@@ -311,12 +396,21 @@
                   <strong data-lang-inline="ko">까꿍캠</strong>
                   <strong data-lang-inline="en" hidden>Peekaboo Camera</strong>
                   <small data-lang-inline="ko"
-                  >가족 목소리와 렌즈 옆 아이콘으로 시선 끄는 카메라</small>
+                  >아이와 동물의 시선을 끄는 카메라</small>
                   <small data-lang-inline="en" hidden
-                  >Recorded voices &amp; lens cues for kids and pets</small>
+                  >Camera that catches kids' and pets' attention</small>
                 </span>
               </a>
               <div class="link-hub-actions">
+                <a
+                  class="link-hub-action link-hub-action-detail"
+                  href="/ko/apps/peekaboo-cam/"
+                  data-href-ko="/ko/apps/peekaboo-cam/"
+                  data-href-en="/en/apps/peekaboo-cam/"
+                >
+                  <span data-lang-inline="ko">자세히보기</span>
+                  <span data-lang-inline="en" hidden>Details</span>
+                </a>
                 <a
                   class="link-hub-action"
                   href="https://apps.apple.com/us/app/peekaboo-camera/id6771409573"
