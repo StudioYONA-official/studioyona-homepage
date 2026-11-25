@@ -462,6 +462,32 @@ body.home-page.home-yonasun .hy-actor[data-asset-error="true"] .hy-art {
   display: none;
 }
 
+/* Floating musical notes during YONASUN dance */
+body.home-page.home-yonasun .hy-dance-notes,
+body.link-hub-page.link-hub-yonasun .hy-dance-notes {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  overflow: visible;
+}
+
+body.home-page.home-yonasun .hy-dance-note,
+body.link-hub-page.link-hub-yonasun .hy-dance-note {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #161513;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 2px 4px rgba(255, 253, 248, 0.85));
+}
+
+body.home-page.home-yonasun .hy-dance-note.is-gold,
+body.link-hub-page.link-hub-yonasun .hy-dance-note.is-gold {
+  color: #d49b00;
+}
+
 body.home-page.home-yonasun .hy-actor-shadow {
   display: block;
   height: clamp(8px, 1.1vw, 12px);
@@ -515,17 +541,59 @@ body.home-page.home-yonasun .hy-section-desc {
   word-break: keep-all;
 }
 
-/* Featured App Spotlight */
-body.home-page.home-yonasun .hy-app-featured {
+/* Magazine Bento App Showcase */
+body.home-page.home-yonasun .hy-bento-grid {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: clamp(20px, 3.2vw, 34px);
-  align-items: start;
-  padding: clamp(22px, 3.2vw, 36px);
-  border-radius: 24px;
-  background: var(--hy-surface);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.2vw, 22px);
+}
+
+body.home-page.home-yonasun .hy-bento-card {
+  position: relative;
+  overflow: clip;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(22px, 2.8vw, 30px) clamp(22px, 2.8vw, 30px) 0;
+  border-radius: 26px;
   border: 1px solid var(--hy-line);
-  margin-bottom: clamp(26px, 3.6vw, 40px);
+  background: var(--hy-card-bg, var(--hy-surface));
+  min-width: 0;
+  transition: border-color 0.22s ease, box-shadow 0.24s ease;
+}
+
+body.home-page.home-yonasun .hy-bento-card:hover {
+  border-color: var(--hy-line-strong);
+  box-shadow: 0 18px 40px rgba(22, 21, 19, 0.065);
+}
+
+/* Warm editorial paper tints per app */
+body.home-page.home-yonasun .hy-tone-edsn {
+  --hy-card-bg: linear-gradient(135deg, #fbf7ea 0%, #f4ead1 100%);
+}
+body.home-page.home-yonasun .hy-tone-everscene {
+  --hy-card-bg: linear-gradient(180deg, #f4f7f4 0%, #eaf0ec 100%);
+}
+body.home-page.home-yonasun .hy-tone-veruma {
+  --hy-card-bg: linear-gradient(180deg, #f8f4ee 0%, #efe8dc 100%);
+}
+body.home-page.home-yonasun .hy-tone-spark {
+  --hy-card-bg: linear-gradient(180deg, #fcf8ec 0%, #f4ebd4 100%);
+}
+body.home-page.home-yonasun .hy-tone-detective {
+  --hy-card-bg: linear-gradient(180deg, #f3f5f8 0%, #e7ecf3 100%);
+}
+body.home-page.home-yonasun .hy-tone-peekaboo {
+  --hy-card-bg: linear-gradient(180deg, #fcf5f1 0%, #f5e7df 100%);
+}
+body.home-page.home-yonasun .hy-tone-mandarana {
+  --hy-card-bg: linear-gradient(180deg, #f6f4fa 0%, #ece7f4 100%);
+}
+
+body.home-page.home-yonasun .hy-bento-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
 }
 
 body.home-page.home-yonasun .hy-app-icon-wrap {
@@ -534,25 +602,36 @@ body.home-page.home-yonasun .hy-app-icon-wrap {
 
 body.home-page.home-yonasun .hy-app-icon {
   display: block;
-  width: 60px;
-  height: 60px;
-  border-radius: 15px;
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
   object-fit: cover;
-  border: 1px solid rgba(22, 21, 19, 0.08);
+  border: 1px solid rgba(22, 21, 19, 0.09);
   background: #ffffff;
+  box-shadow: 0 6px 14px rgba(22, 21, 19, 0.08);
 }
 
-body.home-page.home-yonasun .hy-app-featured .hy-app-icon {
-  width: 84px;
-  height: 84px;
-  border-radius: 20px;
+body.home-page.home-yonasun .hy-bento-wide .hy-app-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+}
+
+body.home-page.home-yonasun .hy-app-item-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+body.home-page.home-yonasun .hy-app-item-head-copy {
+  min-width: 0;
 }
 
 body.home-page.home-yonasun .hy-app-category {
-  margin: 0 0 6px;
+  margin: 0 0 4px;
   color: var(--hy-muted);
-  font-size: 0.74rem;
-  font-weight: 600;
+  font-size: 0.7rem;
+  font-weight: 700;
   letter-spacing: 0.11em;
   text-transform: uppercase;
 }
@@ -560,48 +639,48 @@ body.home-page.home-yonasun .hy-app-category {
 body.home-page.home-yonasun .hy-app-title {
   margin: 0;
   color: var(--hy-ink);
-  font-size: clamp(1.22rem, 1.8vw, 1.45rem);
+  font-size: clamp(1.2rem, 1.75vw, 1.42rem);
   font-weight: 700;
   letter-spacing: -0.025em;
-  line-height: 1.3;
+  line-height: 1.28;
   word-break: keep-all;
   overflow-wrap: break-word;
 }
 
-body.home-page.home-yonasun .hy-app-featured .hy-app-title {
-  font-size: clamp(1.45rem, 2.3vw, 1.82rem);
+body.home-page.home-yonasun .hy-bento-wide .hy-app-title {
+  font-size: clamp(1.48rem, 2.3vw, 1.88rem);
 }
 
 body.home-page.home-yonasun .hy-app-sub {
   font-weight: 500;
   color: var(--hy-muted);
-  font-size: 0.86em;
+  font-size: 0.84em;
   margin-left: 4px;
 }
 
 body.home-page.home-yonasun .hy-app-text {
   margin: 12px 0 0;
   color: var(--hy-ink-soft);
-  font-size: 0.96rem;
-  line-height: 1.66;
-  max-width: 62ch;
+  font-size: 0.93rem;
+  line-height: 1.62;
+  max-width: 58ch;
   word-break: keep-all;
 }
 
 body.home-page.home-yonasun .hy-app-points {
-  margin: 14px 0 0;
+  margin: 12px 0 0;
   padding: 0;
   list-style: none;
   display: grid;
-  gap: 6px;
+  gap: 5px;
 }
 
 body.home-page.home-yonasun .hy-app-points li {
   position: relative;
-  padding-left: 14px;
+  padding-left: 13px;
   color: var(--hy-ink-soft);
-  font-size: 0.9rem;
-  line-height: 1.55;
+  font-size: 0.87rem;
+  line-height: 1.5;
   word-break: keep-all;
 }
 
@@ -609,24 +688,39 @@ body.home-page.home-yonasun .hy-app-points li::before {
   content: "";
   position: absolute;
   left: 0;
-  top: 0.62em;
+  top: 0.6em;
   width: 5px;
   height: 5px;
   border-radius: 999px;
   background: var(--hy-ink);
-  opacity: 0.48;
+  opacity: 0.45;
 }
 
 body.home-page.home-yonasun .hy-app-actions {
-  margin-top: 18px;
+  margin-top: 15px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
+}
+
+body.home-page.home-yonasun .hy-bento-card .hy-btn-sm {
+  min-height: 36px;
+  padding: 6px 13px;
+  font-size: 0.82rem;
+}
+
+body.home-page.home-yonasun .hy-bento-card .hy-btn-outline {
+  background: rgba(255, 253, 248, 0.72);
+}
+
+body.home-page.home-yonasun .hy-bento-card .hy-btn-outline:hover,
+body.home-page.home-yonasun .hy-bento-card .hy-btn-outline:focus-visible {
+  background: #fffdf8;
 }
 
 body.home-page.home-yonasun .hy-app-meta-links {
-  margin-top: 12px;
+  margin-top: 10px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -635,7 +729,7 @@ body.home-page.home-yonasun .hy-app-meta-links {
 
 body.home-page.home-yonasun .hy-meta-link {
   color: var(--hy-muted);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 500;
   text-decoration: underline;
   text-decoration-color: rgba(22, 21, 19, 0.22);
@@ -649,30 +743,314 @@ body.home-page.home-yonasun .hy-meta-link:focus-visible {
   text-decoration-color: var(--hy-ink);
 }
 
-/* Open Editorial 2-Column App Index */
-body.home-page.home-yonasun .hy-app-grid {
+/* Row 1: Full-width Wide Hero Card (EDSN Frame) */
+body.home-page.home-yonasun .hy-bento-wide {
+  grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: clamp(28px, 4.5vw, 56px);
-  row-gap: 0;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: clamp(20px, 3vw, 38px);
+  align-items: stretch;
+  padding: clamp(26px, 3.2vw, 38px) clamp(24px, 3.2vw, 38px) 0;
 }
 
-body.home-page.home-yonasun .hy-app-item {
-  border-top: 1px solid var(--hy-line);
-  padding: 28px 0 32px;
+body.home-page.home-yonasun .hy-bento-wide .hy-bento-body {
+  padding-bottom: clamp(26px, 3.2vw, 38px);
+  justify-content: center;
+}
+
+/* Peeking Device Mockups (MacBook Pro + iPhone Pro Hardware Frames) */
+body.home-page.home-yonasun .hy-device-mac {
+  position: relative;
+  padding: 6px 6px 0;
+  border-radius: 15px 15px 4px 4px;
+  background: linear-gradient(160deg, #32312f 0%, #171614 38%, #0f0e0d 100%);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.24) inset,
+    0 0 0 1.25px rgba(22, 21, 19, 0.42),
+    0 20px 42px rgba(22, 21, 19, 0.2),
+    0 5px 14px rgba(22, 21, 19, 0.1);
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.34s ease;
+}
+
+body.home-page.home-yonasun .hy-mac-screen {
+  position: relative;
+  border-radius: 9px 9px 0 0;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.72);
+}
+
+body.home-page.home-yonasun .hy-mac-menubar {
+  position: relative;
+  height: 13px;
+  background: linear-gradient(180deg, #f4f2ee 0%, #ebe8e1 100%);
+  border-bottom: 1px solid rgba(22, 21, 19, 0.08);
+}
+
+body.home-page.home-yonasun .hy-mac-menubar::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 3.5px;
+  border-radius: 999px;
+  background: rgba(22, 21, 19, 0.22);
+  box-shadow: 42px 0 0 -0.5px rgba(22, 21, 19, 0.14);
+}
+
+body.home-page.home-yonasun .hy-mac-menubar::after {
+  content: "";
+  position: absolute;
+  right: 9px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 3.5px;
+  border-radius: 999px;
+  background: rgba(22, 21, 19, 0.22);
+  box-shadow: -30px 0 0 -0.5px rgba(22, 21, 19, 0.14);
+}
+
+body.home-page.home-yonasun .hy-mac-notch {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 10px;
+  border-radius: 0 0 5px 5px;
+  background: #11100f;
+}
+
+body.home-page.home-yonasun .hy-mac-notch::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3.5px;
+  height: 3.5px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 35%, #3a4f6b 0%, #151c27 55%, #07090d 100%);
+  box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.12);
+}
+
+body.home-page.home-yonasun .hy-device-mac img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body.home-page.home-yonasun .hy-device-phone {
+  position: relative;
+  padding: 6px;
+  border-radius: 28px;
+  background: linear-gradient(155deg, #43403c 0%, #201f1d 32%, #131210 72%, #292724 100%);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.3) inset,
+    0 0 0 1.25px rgba(22, 21, 19, 0.45),
+    0 22px 44px rgba(22, 21, 19, 0.25),
+    0 6px 14px rgba(22, 21, 19, 0.12);
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.34s ease;
+}
+
+/* iPhone side hardware buttons (volume rocker + power button) */
+body.home-page.home-yonasun .hy-device-phone::before {
+  content: "";
+  position: absolute;
+  left: -2.5px;
+  top: 21%;
+  width: 2.5px;
+  height: 20px;
+  border-radius: 2px 0 0 2px;
+  background: linear-gradient(180deg, #524e49 0%, #242220 100%);
+  box-shadow: 0 25px 0 #2d2b28;
+}
+
+body.home-page.home-yonasun .hy-device-phone::after {
+  content: "";
+  position: absolute;
+  right: -2.5px;
+  top: 25%;
+  width: 2.5px;
+  height: 30px;
+  border-radius: 0 2px 2px 0;
+  background: linear-gradient(180deg, #524e49 0%, #242220 100%);
+}
+
+body.home-page.home-yonasun .hy-phone-screen {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #0d0d0c;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.78),
+    0 0 0 0.5px rgba(255, 255, 255, 0.12) inset;
+}
+
+body.home-page.home-yonasun .hy-phone-island {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 29%;
+  height: 9.5px;
+  border-radius: 999px;
+  background: #0b0b0a;
+  z-index: 3;
+  box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.1);
+}
+
+body.home-page.home-yonasun .hy-phone-island::after {
+  content: "";
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 35%, #374a66 0%, #141a24 60%, #06080b 100%);
+}
+
+body.home-page.home-yonasun .hy-device-phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Visual Stages — Tight Gap Below Actions & Meta */
+body.home-page.home-yonasun .hy-bento-stage {
+  position: relative;
+  margin-top: 16px;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Wide Stage: Mac/iPad landscape booth + iPhone 4-cut editor */
+body.home-page.home-yonasun .hy-stage-wide {
+  margin-top: 0;
+  min-height: 312px;
+}
+
+body.home-page.home-yonasun .hy-stage-wide .hy-device-mac {
+  position: absolute;
+  right: 0;
+  bottom: -18px;
+  width: 78%;
+  max-width: 374px;
+  z-index: 1;
+  transform: rotate(1.4deg);
+}
+
+body.home-page.home-yonasun .hy-stage-wide .hy-device-phone {
+  position: absolute;
+  left: 4px;
+  bottom: -66px;
+  width: 170px;
+  z-index: 2;
+  transform: rotate(-2.4deg);
+}
+
+/* Mac + iOS Stage (EverScene, Detective's Recorder) */
+body.home-page.home-yonasun .hy-stage-mac-ios {
+  height: 228px;
+}
+
+body.home-page.home-yonasun .hy-stage-mac-ios .hy-device-mac {
+  position: absolute;
+  left: 0;
+  bottom: -12px;
+  width: 82%;
+  max-width: 386px;
+  z-index: 1;
+  transform: rotate(-0.8deg);
+}
+
+body.home-page.home-yonasun .hy-stage-mac-ios .hy-device-phone {
+  position: absolute;
+  right: 2px;
+  bottom: -82px;
+  width: 138px;
+  z-index: 2;
+  transform: rotate(2.2deg);
+}
+
+/* Mac-Main Stage (Spark Catcher — Mac desktop is hero centerpiece) */
+body.home-page.home-yonasun .hy-stage-mac-main {
+  height: 228px;
+}
+
+body.home-page.home-yonasun .hy-stage-mac-main .hy-device-mac {
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 83%;
+  max-width: 392px;
+  z-index: 2;
+  transform: rotate(-0.6deg);
+}
+
+body.home-page.home-yonasun .hy-stage-mac-main .hy-device-phone {
+  position: absolute;
+  right: 0;
+  bottom: -90px;
+  width: 132px;
+  z-index: 1;
+  transform: rotate(3.2deg);
+}
+
+/* Dual iPhone Stage (Veruma, Peekaboo Cam, Mandarana) */
+body.home-page.home-yonasun .hy-stage-dual-phone {
+  height: 228px;
   display: flex;
-  flex-direction: column;
-  min-width: 0;
+  justify-content: center;
+  align-items: flex-start;
 }
 
-body.home-page.home-yonasun .hy-app-item-head {
-  display: flex;
-  align-items: center;
-  gap: 16px;
+body.home-page.home-yonasun .hy-stage-dual-phone .hy-device-phone:first-child {
+  position: relative;
+  width: 184px;
+  z-index: 2;
+  transform: translateY(2px) rotate(-2.2deg);
 }
 
-body.home-page.home-yonasun .hy-app-item-head-copy {
-  min-width: 0;
+body.home-page.home-yonasun .hy-stage-dual-phone .hy-device-phone:last-child {
+  position: relative;
+  width: 168px;
+  margin-left: -24px;
+  z-index: 1;
+  transform: translateY(20px) rotate(3.8deg);
+}
+
+/* Subtle Hover Lift */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  body.home-page.home-yonasun .hy-bento-card:hover .hy-stage-wide .hy-device-mac {
+    transform: translateY(-7px) rotate(2deg);
+  }
+  body.home-page.home-yonasun .hy-bento-card:hover .hy-stage-wide .hy-device-phone {
+    transform: translateY(-12px) rotate(-1.4deg);
+  }
+  body.home-page.home-yonasun .hy-bento-card:hover .hy-stage-mac-ios .hy-device-mac {
+    transform: translateY(-7px) rotate(-0.3deg);
+  }
+  body.home-page.home-yonasun .hy-bento-card:hover .hy-stage-mac-ios .hy-device-phone {
+    transform: translateY(-11px) rotate(3deg);
+  }
+  body.home-page.home-yonasun .hy-bento-card:hover .hy-stage-mac-main .hy-device-mac {
+    transform: translateY(-8px) rotate(0deg);
+  }
+  body.home-page.home-yonasun .hy-bento-card:hover .hy-stage-mac-main .hy-device-phone {
+    transform: translateY(-6px) rotate(4.2deg);
+  }
+  body.home-page.home-yonasun .hy-bento-card:hover .hy-stage-dual-phone .hy-device-phone:first-child {
+    transform: translateY(-8px) rotate(-1.2deg);
+  }
+  body.home-page.home-yonasun .hy-bento-card:hover .hy-stage-dual-phone .hy-device-phone:last-child {
+    transform: translateY(10px) rotate(5deg);
+  }
 }
 
 /* 3. Studio Introduction Section */
@@ -914,6 +1292,22 @@ body.home-page.home-yonasun .policy-notice-close:focus-visible {
     grid-template-columns: 1fr;
     gap: 18px;
   }
+
+  body.home-page.home-yonasun .hy-bento-wide {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  body.home-page.home-yonasun .hy-bento-wide .hy-bento-body {
+    padding-bottom: 0;
+  }
+
+  body.home-page.home-yonasun .hy-stage-wide {
+    min-height: 260px;
+    max-width: 480px;
+    width: 100%;
+    margin: 2px auto 0;
+  }
 }
 
 @media (max-width: 840px) {
@@ -925,8 +1319,15 @@ body.home-page.home-yonasun .policy-notice-close:focus-visible {
     display: inline-flex;
   }
 
-  body.home-page.home-yonasun .hy-app-grid {
+  body.home-page.home-yonasun .hy-bento-grid {
     grid-template-columns: 1fr;
+  }
+
+  body.home-page.home-yonasun .hy-stage-mac-ios,
+  body.home-page.home-yonasun .hy-stage-mac-main {
+    max-width: 480px;
+    width: 100%;
+    margin-inline: auto;
   }
 
   body.home-page.home-yonasun .hy-help-grid {
@@ -1011,21 +1412,113 @@ body.home-page.home-yonasun .policy-notice-close:focus-visible {
     width: 174px;
   }
 
-  body.home-page.home-yonasun .hy-app-featured {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 20px;
-    border-radius: 20px;
+  body.home-page.home-yonasun .hy-bento-card {
+    padding: 20px 18px 0;
+    border-radius: 22px;
   }
 
-  body.home-page.home-yonasun .hy-app-featured .hy-app-icon {
-    width: 68px;
-    height: 68px;
-    border-radius: 17px;
+  body.home-page.home-yonasun .hy-bento-wide {
+    padding: 22px 18px 0;
   }
 
-  body.home-page.home-yonasun .hy-app-item {
-    padding: 24px 0 26px;
+  body.home-page.home-yonasun .hy-bento-wide .hy-app-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+  }
+
+  body.home-page.home-yonasun .hy-bento-card .hy-btn-sm {
+    min-height: 35px;
+    padding: 6px 11px;
+    font-size: 0.8rem;
+  }
+
+  body.home-page.home-yonasun .hy-device-mac {
+    padding: 5px 5px 0;
+    border-radius: 13px 13px 4px 4px;
+  }
+
+  body.home-page.home-yonasun .hy-mac-screen {
+    border-radius: 8px 8px 0 0;
+  }
+
+  body.home-page.home-yonasun .hy-mac-menubar {
+    height: 11px;
+  }
+
+  body.home-page.home-yonasun .hy-mac-notch {
+    width: 44px;
+    height: 8.5px;
+  }
+
+  body.home-page.home-yonasun .hy-device-phone {
+    padding: 5px;
+    border-radius: 23px;
+  }
+
+  body.home-page.home-yonasun .hy-phone-screen {
+    border-radius: 18px;
+  }
+
+  body.home-page.home-yonasun .hy-phone-island {
+    top: 4px;
+    height: 8px;
+  }
+
+  body.home-page.home-yonasun .hy-bento-stage {
+    margin-top: 14px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-wide {
+    min-height: 196px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-wide .hy-device-mac {
+    width: 78%;
+    bottom: -14px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-wide .hy-device-phone {
+    width: 124px;
+    bottom: -62px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-mac-ios,
+  body.home-page.home-yonasun .hy-stage-mac-main {
+    height: 174px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-mac-ios .hy-device-mac {
+    width: 82%;
+    bottom: -8px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-mac-ios .hy-device-phone {
+    width: 108px;
+    bottom: -68px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-mac-main .hy-device-mac {
+    width: 84%;
+    bottom: -6px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-mac-main .hy-device-phone {
+    width: 102px;
+    bottom: -76px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-dual-phone {
+    height: 204px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-dual-phone .hy-device-phone:first-child {
+    width: 152px;
+  }
+
+  body.home-page.home-yonasun .hy-stage-dual-phone .hy-device-phone:last-child {
+    width: 138px;
+    margin-left: -20px;
   }
 
   body.home-page.home-yonasun .home-footer-band {
@@ -1036,6 +1529,9 @@ body.home-page.home-yonasun .policy-notice-close:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   body.home-page.home-yonasun .hy-actor-body,
   body.home-page.home-yonasun .hy-btn,
+  body.home-page.home-yonasun .hy-device-mac,
+  body.home-page.home-yonasun .hy-device-phone,
+  body.home-page.home-yonasun .hy-bento-card,
   body.link-hub-page.link-hub-yonasun .hy-actor-body {
     transition: none;
   }

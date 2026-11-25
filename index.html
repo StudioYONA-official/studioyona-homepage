@@ -10,9 +10,9 @@
     <link rel="preload" href="/assets/fonts/PretendardSite.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/PlayfairDisplay-latin-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
-    <link rel="stylesheet" href="/assets/home-yonasun.css?v=20261124c" />
+    <link rel="stylesheet" href="/assets/home-yonasun.css?v=20261125e" />
     <script defer src="/assets/site.js?v=20260830a"></script>
-    <script defer src="/assets/home-yonasun.js?v=20261124c"></script>
+    <script defer src="/assets/home-yonasun.js?v=20261125b"></script>
   </head>
   <body
     class="home-page home-yonasun"
@@ -244,16 +244,20 @@
             <p class="hy-section-desc">Apps we built to solve everyday problems of our own.</p>
           </header>
 
-          <div data-lang-block="ko">
-            <article class="hy-app-featured">
-              <div class="hy-app-icon-wrap" aria-hidden="true">
-                <img class="hy-app-icon" src="/assets/app-icons/edsn-frame.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
-              </div>
-              <div class="hy-app-copy">
-                <p class="hy-app-category">Photo Booth</p>
-                <h3 class="hy-app-title">
-                  EDSN Frame<span class="hy-app-sub">(어디서나 프레임)</span>
-                </h3>
+          <div class="hy-bento-grid" data-lang-block="ko">
+            <article class="hy-bento-card hy-bento-wide hy-tone-edsn">
+              <div class="hy-bento-body">
+                <div class="hy-app-item-head">
+                  <div class="hy-app-icon-wrap" aria-hidden="true">
+                    <img class="hy-app-icon" src="/assets/app-icons/edsn-frame.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
+                  </div>
+                  <div class="hy-app-item-head-copy">
+                    <p class="hy-app-category">Photo Booth</p>
+                    <h3 class="hy-app-title">
+                      EDSN Frame<span class="hy-app-sub">(어디서나 프레임)</span>
+                    </h3>
+                  </div>
+                </div>
                 <p class="hy-app-text">
                   당신만의 포토부스를 운영하세요. 무료로 촬영하고 QR로 공유하세요. 이벤트를 위한 포토부스를 설치해보세요.
                 </p>
@@ -263,8 +267,9 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/ko/apps/edsn-frame/">앱 소개 보기</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/edsn-frame/id6762376094" rel="noopener noreferrer">App Store</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://play.google.com/store/apps/details?id=kr.co.studioyona.edsnframe" rel="noopener noreferrer">Google Play</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/edsn-frame/id6762376094" rel="noopener noreferrer">App Store (iOS)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/edsn-frame/id6762376094?platform=mac" rel="noopener noreferrer">App Store (Mac)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://play.google.com/store/apps/details?id=kr.co.studioyona.edsnframe" rel="noopener noreferrer">Google Play (Android)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/ko/apps/edsn-frame/#guide">이용 가이드</a>
@@ -272,10 +277,24 @@
                   <a class="hy-meta-link" href="/ko/apps/edsn-frame/legal/terms/">이용약관</a>
                 </div>
               </div>
+              <div class="hy-bento-stage hy-stage-wide" aria-hidden="true">
+                <div class="hy-device-mac">
+                  <div class="hy-mac-screen">
+                    <div class="hy-mac-menubar"><span class="hy-mac-notch"></span></div>
+                    <img src="/assets/screenshots/home-showcase/edsn-wide-ko.webp" alt="" loading="lazy" decoding="async" width="1080" height="810" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <span class="hy-phone-island"></span>
+                    <img src="/assets/screenshots/home-showcase/edsn-ios-1-ko.webp" alt="" loading="lazy" decoding="async" width="720" height="1564" />
+                  </div>
+                </div>
+              </div>
             </article>
 
-            <div class="hy-app-grid">
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-everscene">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/everscene.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
@@ -294,17 +313,33 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/ko/apps/everscene/">앱 소개 보기</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/%EC%98%81%EB%A6%AC%ED%95%98%EB%8B%A4-%EC%98%81%EC%83%81%EC%9D%84-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8B%A4/id6822711834" rel="noopener noreferrer">App Store</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/%EC%98%81%EB%A6%AC%ED%95%98%EB%8B%A4-%EC%98%81%EC%83%81%EC%9D%84-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8B%A4/id6822711834?platform=mac" rel="noopener noreferrer">Mac App Store</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&amp;hl=ko" rel="noopener noreferrer">Google Play</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/%EC%98%81%EB%A6%AC%ED%95%98%EB%8B%A4-%EC%98%81%EC%83%81%EC%9D%84-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8B%A4/id6822711834" rel="noopener noreferrer">App Store (iOS)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/%EC%98%81%EB%A6%AC%ED%95%98%EB%8B%A4-%EC%98%81%EC%83%81%EC%9D%84-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8B%A4/id6822711834?platform=mac" rel="noopener noreferrer">App Store (Mac)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&amp;hl=ko" rel="noopener noreferrer">Google Play (Android)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/ko/apps/everscene/legal/privacy/">개인정보처리방침</a>
                   <a class="hy-meta-link" href="/ko/apps/everscene/legal/terms/">이용약관</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-mac-ios" aria-hidden="true">
+                <div class="hy-device-mac">
+                  <div class="hy-mac-screen">
+                    <div class="hy-mac-menubar"><span class="hy-mac-notch"></span></div>
+                    <img src="/assets/screenshots/home-showcase/everscene-mac-ko.webp?v=20261125d" alt="" loading="lazy" decoding="async" width="1120" height="700" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <span class="hy-phone-island"></span>
+                    <img src="/assets/screenshots/home-showcase/everscene-ios-ko.webp?v=20261125e" alt="" loading="lazy" decoding="async" width="640" height="1391" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-veruma">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/veruma.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
@@ -323,21 +358,35 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/ko/apps/veruma/">앱 소개 보기</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/veruma/id6781758851" rel="noopener noreferrer">App Store</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/veruma/id6781758851" rel="noopener noreferrer">App Store (iOS)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/ko/apps/veruma/legal/privacy/">개인정보처리방침</a>
                   <a class="hy-meta-link" href="/ko/apps/veruma/legal/terms/">이용약관</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-dual-phone" aria-hidden="true">
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/veruma-ios-1-ko.webp" alt="" loading="lazy" decoding="async" width="680" height="1490" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/veruma-ios-2-ko.webp" alt="" loading="lazy" decoding="async" width="680" height="1481" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-spark">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/spark-catcher.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
                   </div>
                   <div class="hy-app-item-head-copy">
-                    <p class="hy-app-category">Quick Capture</p>
+                    <p class="hy-app-category">Quick Capture · Mac &amp; iOS</p>
                     <h3 class="hy-app-title">Spark Catcher</h3>
                   </div>
                 </div>
@@ -350,15 +399,32 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/ko/apps/spark-catcher/">앱 소개 보기</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/spark-catcher-%EA%B0%80%EC%9E%A5-%EB%B9%A0%EB%A5%B8-%EB%A9%94%EB%AA%A8-%ED%95%A0%EC%9D%BC-%EA%B4%80%EB%A6%AC/id6798179550" rel="noopener noreferrer">App Store</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/spark-catcher-%EA%B0%80%EC%9E%A5-%EB%B9%A0%EB%A5%B8-%EB%A9%94%EB%AA%A8-%ED%95%A0%EC%9D%BC-%EA%B4%80%EB%A6%AC/id6798179550?platform=mac" rel="noopener noreferrer">App Store (Mac)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/spark-catcher-%EA%B0%80%EC%9E%A5-%EB%B9%A0%EB%A5%B8-%EB%A9%94%EB%AA%A8-%ED%95%A0%EC%9D%BC-%EA%B4%80%EB%A6%AC/id6798179550" rel="noopener noreferrer">App Store (iOS)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/ko/apps/spark-catcher/legal/privacy/">개인정보처리방침</a>
                   <a class="hy-meta-link" href="/ko/apps/spark-catcher/legal/terms/">이용약관</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-mac-main" aria-hidden="true">
+                <div class="hy-device-mac">
+                  <div class="hy-mac-screen">
+                    <div class="hy-mac-menubar"><span class="hy-mac-notch"></span></div>
+                    <img src="/assets/screenshots/home-showcase/spark-mac-ko.webp" alt="" loading="lazy" decoding="async" width="1120" height="700" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <span class="hy-phone-island"></span>
+                    <img src="/assets/screenshots/home-showcase/spark-ios-ko.webp" alt="" loading="lazy" decoding="async" width="640" height="1391" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-detective">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/detective-recorder-512.webp" alt="" loading="lazy" decoding="async" width="512" height="512" />
@@ -377,15 +443,31 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/ko/apps/detective-recorder/">앱 소개 보기</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/detective-recorder/id6771743543" rel="noopener noreferrer">App Store</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/detective-recorder/id6771743543" rel="noopener noreferrer">App Store (iOS)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/detective-recorder/id6771743543?platform=mac" rel="noopener noreferrer">App Store (Mac)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/ko/apps/detective-recorder/legal/privacy/">개인정보처리방침</a>
                   <a class="hy-meta-link" href="/ko/apps/detective-recorder/legal/terms/">이용약관</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-mac-ios" aria-hidden="true">
+                <div class="hy-device-mac">
+                  <div class="hy-mac-screen">
+                    <div class="hy-mac-menubar"><span class="hy-mac-notch"></span></div>
+                    <img src="/assets/screenshots/home-showcase/detective-mac-ko.webp" alt="" loading="lazy" decoding="async" width="1120" height="703" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/detective-ios-ko.webp" alt="" loading="lazy" decoding="async" width="552" height="1200" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-peekaboo">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/peekaboo-cam.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
@@ -404,15 +486,29 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/ko/apps/peekaboo-cam/">앱 소개 보기</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/peekaboo-camera/id6771409573" rel="noopener noreferrer">App Store</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/peekaboo-camera/id6771409573" rel="noopener noreferrer">App Store (iOS)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/ko/apps/peekaboo-cam/legal/privacy/">개인정보처리방침</a>
                   <a class="hy-meta-link" href="/ko/apps/peekaboo-cam/legal/terms/">이용약관</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-dual-phone" aria-hidden="true">
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/peekaboo-ios-1-ko.webp?v=20261125e" alt="" loading="lazy" decoding="async" width="553" height="1200" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/peekaboo-ios-2-ko.webp" alt="" loading="lazy" decoding="async" width="553" height="1200" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-mandarana">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/mandarana.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
@@ -436,18 +532,34 @@
                   <a class="hy-meta-link" href="/ko/apps/mandarana/legal/privacy/">개인정보처리방침</a>
                   <a class="hy-meta-link" href="/ko/apps/mandarana/legal/terms/">이용약관</a>
                 </div>
-              </article>
-            </div>
+              </div>
+              <div class="hy-bento-stage hy-stage-dual-phone" aria-hidden="true">
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/mandarana-ios-1-ko.webp?v=20261125e" alt="" loading="lazy" decoding="async" width="640" height="1393" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/mandarana-ios-2-ko.webp?v=20261125e" alt="" loading="lazy" decoding="async" width="640" height="1393" />
+                  </div>
+                </div>
+              </div>
+            </article>
           </div>
 
-          <div data-lang-block="en" hidden>
-            <article class="hy-app-featured">
-              <div class="hy-app-icon-wrap" aria-hidden="true">
-                <img class="hy-app-icon" src="/assets/app-icons/edsn-frame.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
-              </div>
-              <div class="hy-app-copy">
-                <p class="hy-app-category">Photo Booth</p>
-                <h3 class="hy-app-title">EDSN Frame</h3>
+          <div class="hy-bento-grid" data-lang-block="en" hidden>
+            <article class="hy-bento-card hy-bento-wide hy-tone-edsn">
+              <div class="hy-bento-body">
+                <div class="hy-app-item-head">
+                  <div class="hy-app-icon-wrap" aria-hidden="true">
+                    <img class="hy-app-icon" src="/assets/app-icons/edsn-frame.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
+                  </div>
+                  <div class="hy-app-item-head-copy">
+                    <p class="hy-app-category">Photo Booth</p>
+                    <h3 class="hy-app-title">EDSN Frame</h3>
+                  </div>
+                </div>
                 <p class="hy-app-text">
                   Run your own photo booth anywhere. Shoot for free, share instantly via QR code, or set up a self-serve booth for your next event.
                 </p>
@@ -457,8 +569,9 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/en/apps/edsn-frame/">View app</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/edsn-frame/id6762376094" rel="noopener noreferrer">App Store</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://play.google.com/store/apps/details?id=kr.co.studioyona.edsnframe" rel="noopener noreferrer">Google Play</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/edsn-frame/id6762376094" rel="noopener noreferrer">App Store (iOS)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/edsn-frame/id6762376094?platform=mac" rel="noopener noreferrer">App Store (Mac)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://play.google.com/store/apps/details?id=kr.co.studioyona.edsnframe" rel="noopener noreferrer">Google Play (Android)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/en/apps/edsn-frame/#guide">Usage guide</a>
@@ -466,10 +579,24 @@
                   <a class="hy-meta-link" href="/en/apps/edsn-frame/legal/terms/">Terms</a>
                 </div>
               </div>
+              <div class="hy-bento-stage hy-stage-wide" aria-hidden="true">
+                <div class="hy-device-mac">
+                  <div class="hy-mac-screen">
+                    <div class="hy-mac-menubar"><span class="hy-mac-notch"></span></div>
+                    <img src="/assets/screenshots/home-showcase/edsn-wide-en.webp" alt="" loading="lazy" decoding="async" width="1080" height="810" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <span class="hy-phone-island"></span>
+                    <img src="/assets/screenshots/home-showcase/edsn-ios-1-en.webp" alt="" loading="lazy" decoding="async" width="720" height="1564" />
+                  </div>
+                </div>
+              </div>
             </article>
 
-            <div class="hy-app-grid">
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-everscene">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/everscene.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
@@ -488,17 +615,33 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/en/apps/everscene/">View app</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/everscene-video-cleanup/id6822711834" rel="noopener noreferrer">App Store</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/everscene-video-cleanup/id6822711834?platform=mac" rel="noopener noreferrer">Mac App Store</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&amp;hl=en" rel="noopener noreferrer">Google Play</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/everscene-video-cleanup/id6822711834" rel="noopener noreferrer">App Store (iOS)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/everscene-video-cleanup/id6822711834?platform=mac" rel="noopener noreferrer">App Store (Mac)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&amp;hl=en" rel="noopener noreferrer">Google Play (Android)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/en/apps/everscene/legal/privacy/">Privacy Policy</a>
                   <a class="hy-meta-link" href="/en/apps/everscene/legal/terms/">Terms</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-mac-ios" aria-hidden="true">
+                <div class="hy-device-mac">
+                  <div class="hy-mac-screen">
+                    <div class="hy-mac-menubar"><span class="hy-mac-notch"></span></div>
+                    <img src="/assets/screenshots/home-showcase/everscene-mac-en.webp?v=20261125d" alt="" loading="lazy" decoding="async" width="1120" height="700" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <span class="hy-phone-island"></span>
+                    <img src="/assets/screenshots/home-showcase/everscene-ios-en.webp?v=20261125e" alt="" loading="lazy" decoding="async" width="640" height="1391" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-veruma">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/veruma.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
@@ -517,21 +660,35 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/en/apps/veruma/">View app</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/veruma/id6781758851" rel="noopener noreferrer">App Store</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/kr/app/veruma/id6781758851" rel="noopener noreferrer">App Store (iOS)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/en/apps/veruma/legal/privacy/">Privacy Policy</a>
                   <a class="hy-meta-link" href="/en/apps/veruma/legal/terms/">Terms</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-dual-phone" aria-hidden="true">
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/veruma-ios-1-en.webp" alt="" loading="lazy" decoding="async" width="680" height="1490" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/veruma-ios-2-en.webp" alt="" loading="lazy" decoding="async" width="680" height="1481" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-spark">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/spark-catcher.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
                   </div>
                   <div class="hy-app-item-head-copy">
-                    <p class="hy-app-category">Quick Capture</p>
+                    <p class="hy-app-category">Quick Capture · Mac &amp; iOS</p>
                     <h3 class="hy-app-title">Spark Catcher</h3>
                   </div>
                 </div>
@@ -544,15 +701,32 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/en/apps/spark-catcher/">View app</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/spark-catcher-notes-tasks/id6798179550" rel="noopener noreferrer">App Store</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/spark-catcher-notes-tasks/id6798179550?platform=mac" rel="noopener noreferrer">App Store (Mac)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/spark-catcher-notes-tasks/id6798179550" rel="noopener noreferrer">App Store (iOS)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/en/apps/spark-catcher/legal/privacy/">Privacy Policy</a>
                   <a class="hy-meta-link" href="/en/apps/spark-catcher/legal/terms/">Terms</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-mac-main" aria-hidden="true">
+                <div class="hy-device-mac">
+                  <div class="hy-mac-screen">
+                    <div class="hy-mac-menubar"><span class="hy-mac-notch"></span></div>
+                    <img src="/assets/screenshots/home-showcase/spark-mac-en.webp" alt="" loading="lazy" decoding="async" width="1120" height="700" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <span class="hy-phone-island"></span>
+                    <img src="/assets/screenshots/home-showcase/spark-ios-en.webp" alt="" loading="lazy" decoding="async" width="640" height="1391" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-detective">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/detective-recorder-512.webp" alt="" loading="lazy" decoding="async" width="512" height="512" />
@@ -571,15 +745,31 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/en/apps/detective-recorder/">View app</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/detective-recorder/id6771743543" rel="noopener noreferrer">App Store</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/detective-recorder/id6771743543" rel="noopener noreferrer">App Store (iOS)</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/detective-recorder/id6771743543?platform=mac" rel="noopener noreferrer">App Store (Mac)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/en/apps/detective-recorder/legal/privacy/">Privacy Policy</a>
                   <a class="hy-meta-link" href="/en/apps/detective-recorder/legal/terms/">Terms</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-mac-ios" aria-hidden="true">
+                <div class="hy-device-mac">
+                  <div class="hy-mac-screen">
+                    <div class="hy-mac-menubar"><span class="hy-mac-notch"></span></div>
+                    <img src="/assets/screenshots/home-showcase/detective-mac-en.webp" alt="" loading="lazy" decoding="async" width="1120" height="703" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/detective-ios-en.webp" alt="" loading="lazy" decoding="async" width="552" height="1200" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-peekaboo">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/peekaboo-cam.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
@@ -598,15 +788,29 @@
                 </ul>
                 <div class="hy-app-actions">
                   <a class="hy-btn hy-btn-ink hy-btn-sm" href="/en/apps/peekaboo-cam/">View app</a>
-                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/peekaboo-camera/id6771409573" rel="noopener noreferrer">App Store</a>
+                  <a class="hy-btn hy-btn-outline hy-btn-sm" href="https://apps.apple.com/us/app/peekaboo-camera/id6771409573" rel="noopener noreferrer">App Store (iOS)</a>
                 </div>
                 <div class="hy-app-meta-links">
                   <a class="hy-meta-link" href="/en/apps/peekaboo-cam/legal/privacy/">Privacy Policy</a>
                   <a class="hy-meta-link" href="/en/apps/peekaboo-cam/legal/terms/">Terms</a>
                 </div>
-              </article>
+              </div>
+              <div class="hy-bento-stage hy-stage-dual-phone" aria-hidden="true">
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/peekaboo-ios-1-en.webp?v=20261125e" alt="" loading="lazy" decoding="async" width="553" height="1200" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/peekaboo-ios-2-en.webp" alt="" loading="lazy" decoding="async" width="553" height="1200" />
+                  </div>
+                </div>
+              </div>
+            </article>
 
-              <article class="hy-app-item">
+            <article class="hy-bento-card hy-tone-mandarana">
+              <div class="hy-bento-body">
                 <div class="hy-app-item-head">
                   <div class="hy-app-icon-wrap" aria-hidden="true">
                     <img class="hy-app-icon" src="/assets/app-icons/mandarana.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
@@ -630,8 +834,20 @@
                   <a class="hy-meta-link" href="/ko/apps/mandarana/legal/privacy/">Privacy Policy (Korean)</a>
                   <a class="hy-meta-link" href="/ko/apps/mandarana/legal/terms/">Terms (Korean)</a>
                 </div>
-              </article>
-            </div>
+              </div>
+              <div class="hy-bento-stage hy-stage-dual-phone" aria-hidden="true">
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/mandarana-ios-1-ko.webp?v=20261125e" alt="" loading="lazy" decoding="async" width="640" height="1393" />
+                  </div>
+                </div>
+                <div class="hy-device-phone">
+                  <div class="hy-phone-screen">
+                    <img src="/assets/screenshots/home-showcase/mandarana-ios-2-ko.webp?v=20261125e" alt="" loading="lazy" decoding="async" width="640" height="1393" />
+                  </div>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
