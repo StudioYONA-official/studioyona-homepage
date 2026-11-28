@@ -4,6 +4,8 @@
 
 ## Unreleased
 
+- 2026년 11월 28일 홈의 어디서나 프레임 앱 카드와 한·영 상세 소개에 웹 포토부스 체험 링크를 추가하고, 상세 소개의 App Store 링크를 iOS·Mac으로 구분했다.
+
 - 2026년 11월 26일 노치 다이스 개인정보처리방침·이용약관의 한·영 전문과 언어 선택 페이지에 iPhone용 앱의 적용 범위를 추가했다. iPhone 관련 사항은 서비스 개시일부터 적용한다.
 
 - 2026년 11월 25일 홈페이지 메인(`index.html`)과 공식 링크 모음(`/go/`)을 YONASUN 빼꼼 히어로 중심으로 전면 리디자인했다(`assets/home-yonasun.css`, `assets/home-yonasun.js`, `assets/yonasun/{yo,na,sun}/` 웹 파생 SVG). 안 반짝이는 점눈·웃는 기본 표정(`default_dot_smile.svg`)과 탭 반응 상호작용(요↔나, 나↔썬, 썬↔요)을 적용했고, 메인 `#apps` 순서를 `/go/`와 동일하게 정렬했다. `/go/`에도 동일한 요나썬 히어로와 따뜻한 종이 배경(`#fffdf8` / `#f7f3e9`), 수정된 한·영 앱 카피, 각 앱의 `자세히보기`(`Details`) 버튼 및 영리하다 Google Play 링크를 추가했다. `assets/site.css`·`assets/site.js`와 공용 페이지는 건드리지 않고 격리 적용했다.
