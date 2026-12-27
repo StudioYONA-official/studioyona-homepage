@@ -8,7 +8,12 @@
 
   const getLanguage = () => {
     const search = new URLSearchParams(window.location.search);
-    return search.get("lang") === "en" ? "en" : "ko";
+    if (search.get("lang") === "en") return "en";
+    if (search.get("lang") === "ko") return "ko";
+    if (window.location.pathname.startsWith("/en/") || document.documentElement.lang === "en") {
+      return "en";
+    }
+    return "ko";
   };
 
   const setLanguageUrl = (lang) => {
