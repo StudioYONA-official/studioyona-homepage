@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Core Pages -->
+  <url>
+    <loc>https://www.studioyona.co.kr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/about/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/contact/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/go/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Released App Detail Pages (KO / EN) -->
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/edsn-frame/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/edsn-frame/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/edsn-frame/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/edsn-frame/" />
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/edsn-frame/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/edsn-frame/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/edsn-frame/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/edsn-frame/" />
+  </url>
+
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/everscene/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/everscene/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/everscene/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/everscene/" />
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/everscene/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/everscene/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/everscene/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/everscene/" />
+  </url>
+
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/veruma/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/veruma/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/veruma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/veruma/" />
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/veruma/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/veruma/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/veruma/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/veruma/" />
+  </url>
+
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/spark-catcher/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/spark-catcher/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/spark-catcher/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/spark-catcher/" />
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/spark-catcher/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/spark-catcher/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/spark-catcher/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/spark-catcher/" />
+  </url>
+
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/detective-recorder/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/detective-recorder/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/detective-recorder/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/detective-recorder/" />
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/detective-recorder/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/detective-recorder/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/detective-recorder/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/detective-recorder/" />
+  </url>
+
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/peekaboo-cam/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/peekaboo-cam/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/peekaboo-cam/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/peekaboo-cam/" />
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/peekaboo-cam/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/peekaboo-cam/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/peekaboo-cam/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/peekaboo-cam/" />
+  </url>
+
+  <!-- App Support Pages -->
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/everscene/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/everscene/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/veruma/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/veruma/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/spark-catcher/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/spark-catcher/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/peekaboo-cam/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/peekaboo-cam/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/notch-dice/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/notch-dice/support/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Current Legal Pages (Released Apps) -->
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/edsn-frame/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/edsn-frame/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/edsn-frame/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/edsn-frame/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/everscene/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/everscene/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/everscene/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/everscene/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/veruma/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/veruma/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/veruma/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/veruma/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/spark-catcher/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/spark-catcher/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/spark-catcher/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/spark-catcher/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/detective-recorder/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/detective-recorder/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/detective-recorder/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/detective-recorder/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/peekaboo-cam/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/peekaboo-cam/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/peekaboo-cam/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/peekaboo-cam/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/notch-dice/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/apps/notch-dice/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/notch-dice/legal/privacy/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/apps/notch-dice/legal/terms/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <!-- Latest Legal Update Notice -->
+  <url>
+    <loc>https://www.studioyona.co.kr/ko/legal/update-2026-12-27/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.studioyona.co.kr/en/legal/update-2026-12-27/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.4</priority>
+  </url>
+</urlset>

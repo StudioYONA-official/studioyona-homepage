@@ -6,10 +6,75 @@
     <title>EDSN Frame | Studio YONA</title>
     <meta
       name="description"
-      content="EDSN Frame(어디서나 프레임) — 1·2·4·6·9컷 촬영과 앨범 불러오기·촬영 영상을 함께 남기는 내 손안의 네컷 스튜디오이자, 태블릿 하나로 QR 전송·자동 인쇄 부스를 운영하는 셀프 포토부스 앱."
+      content="EDSN Frame(어디서나 프레임) — 1·2·4·6·9컷 무료 촬영, 컷별 재촬영, 사진·영상 동시 저장, 나만의 프레임, 4단계 설정 무료 행사·매장 모드(QR·인쇄)를 지원하는 포토부스 앱."
     />
     <link rel="canonical" href="https://www.studioyona.co.kr/ko/apps/edsn-frame/" />
+    <link rel="alternate" hreflang="ko" href="https://www.studioyona.co.kr/ko/apps/edsn-frame/" />
+    <link rel="alternate" hreflang="en" href="https://www.studioyona.co.kr/en/apps/edsn-frame/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.studioyona.co.kr/en/apps/edsn-frame/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Studio YONA" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://www.studioyona.co.kr/ko/apps/edsn-frame/" />
+    <meta property="og:title" content="어디서나 프레임 (EDSN Frame) | Studio YONA" />
+    <meta property="og:description" content="1·2·4·6·9컷 무료 촬영, 컷별 재촬영, 사진·영상 동시 저장, 나만의 프레임, 4단계 설정 무료 행사·매장 모드(QR·인쇄)를 지원하는 포토부스 앱." />
+    <meta property="og:image" content="https://www.studioyona.co.kr/assets/app-icons/edsn-frame.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="어디서나 프레임 (EDSN Frame) | Studio YONA" />
+    <meta name="twitter:description" content="1·2·4·6·9컷 무료 촬영, 컷별 재촬영, 나만의 프레임, 4단계 무료 행사·매장 모드 지원 포토부스 앱." />
+    <meta name="twitter:image" content="https://www.studioyona.co.kr/assets/app-icons/edsn-frame.png" />
     <link rel="icon" href="/assets/studio-yona-mark.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "어디서나 프레임 (EDSN Frame)",
+            "operatingSystem": "iOS, iPadOS, macOS, Android",
+            "applicationCategory": "PhotographyApplication",
+            "url": "https://www.studioyona.co.kr/ko/apps/edsn-frame/",
+            "image": "https://www.studioyona.co.kr/assets/app-icons/edsn-frame.png",
+            "publisher": { "@type": "Organization", "name": "Studio YONA" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+            "sameAs": [
+              "https://apps.apple.com/kr/app/edsn-frame/id6762376094",
+              "https://play.google.com/store/apps/details?id=kr.co.studioyona.edsnframe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "촬영이나 저장에 횟수 제한이 있나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "아니요. 최신 버전(3.0 이상)에서는 로그인 없이도 기본 촬영과 저장을 횟수 제한 없이 무료로 이용할 수 있습니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "행사 모드에서는 어떤 것을 설정할 수 있나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "행사·매장 모드는 ① 프레임 지정 → ② 사진 전달 → ③ 관리자 PIN → ④ 손님 미리보기 4단계로 준비하며, 프레임 디자인, 컷 수, 카운트다운, 카메라, 하단 문구, 편집 허용 여부, 자동 복귀 시간과 QR·인쇄 전달 방식을 설정할 수 있습니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Pro 멤버십과 유료 상품은 어떻게 구성되어 있나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "EDSN Frame Pro는 월간 구독과 1회 구매 상품으로 제공되며, 공개 프리미엄 프레임 팩(단색·그라디언트·그래픽), 유료 사진 보정·특수효과, 나만의 커스텀 프레임 편집, 광고 스킵 혜택을 함께 쓸 수 있습니다."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
     <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
     <script defer src="/assets/site.js?v=20260730a"></script>
   </head>
@@ -32,8 +97,8 @@
     </header>
 
     <div class="menu-overlay" id="app-menu-edsn-ko" hidden data-menu>
-      <button class="menu-backdrop" type="button" aria-label="Close menu" data-menu-close></button>
-      <aside class="menu-sheet" aria-label="Site navigation">
+      <button class="menu-backdrop" type="button" aria-label="메뉴 닫기" data-menu-close></button>
+      <aside class="menu-sheet" aria-label="사이트 메뉴">
         <div class="menu-sheet-top">
           <p class="menu-kicker">Studio YONA</p>
           <button class="menu-close" type="button" data-menu-close>닫기</button>
@@ -53,13 +118,13 @@
         <section class="hero hero-band">
           <div class="hero-band-inner">
             <div>
-              <span class="eyebrow">내 폰과 태블릿이 곧 네컷 포토부스</span>
+              <span class="eyebrow">내 폰과 태블릿이 네컷 포토부스</span>
               <h1 class="app-lockup">
                 <span class="app-lockup-main no-break">EDSN Frame</span>
                 <span class="app-lockup-sub no-break">(어디서나 프레임)</span>
               </h1>
               <p class="lead">
-                시간에 쫓겨 찍는 거리 포토부스 대신, 마음에 안 드는 컷만 몇 번이든 다시 찍거나 사진첩의 여행 사진으로 네컷 프레임을 만들 수 있습니다. 결혼식·파티·팝업 행사에서는 태블릿을 거치해 두고 QR 전송과 현장 인쇄가 되는 셀프 포토부스로 바로 운영해 보세요.
+                눈을 감은 한 컷만 다시 찍거나 사진첩의 사진·영상을 불러와 네컷 프레임을 만들 수 있습니다. 결혼식·파티·팝업 행사에서는 태블릿을 세워 두고 4단계 설정만으로 QR 전달과 현장 인쇄가 되는 셀프 포토부스를 바로 열 수 있습니다.
               </p>
               <div class="hero-actions">
                 <a class="button secondary" href="https://edsn-frame-side-quest.studioyona.chatgpt.site/" target="_blank" rel="noopener noreferrer">체험해보기</a>
@@ -70,16 +135,16 @@
                 <a class="button secondary" href="/ko/apps/edsn-frame/legal/privacy/">개인정보처리방침</a>
                 <a class="button secondary" href="/ko/apps/edsn-frame/legal/terms/">이용약관</a>
               </div>
-              <div class="meta" aria-label="App meta">
+              <div class="meta" aria-label="앱 정보">
                 <span class="pill">iPhone · iPad · Mac · Android</span>
-                <span class="pill">개인 촬영 · 무료 행사 모드</span>
-                <span class="pill">한국어 · English</span>
+                <span class="pill">무제한 무료 촬영 · 무료 행사 모드</span>
+                <span class="pill">10개 언어 지원</span>
               </div>
             </div>
-            <aside class="hero-summary" aria-label="App summary">
+            <aside class="hero-summary" aria-label="앱 요약">
               <div class="detail-block">
                 <div class="detail-label">핵심 기능</div>
-                <div class="detail-value">1~9컷 자유 재촬영, 촬영 영상 함께 저장, 셀프 행사 모드</div>
+                <div class="detail-value">1~9컷 무료 촬영·재촬영, 사진·영상 동시 저장, 4단계 셀프 행사 모드</div>
               </div>
               <div class="detail-block">
                 <div class="detail-label">지원 환경</div>
@@ -95,13 +160,13 @@
 
         <section class="band band-dark band-statement">
           <div class="band-inner" data-rise>
-            <span class="band-label">어디서나 프레임의 방식</span>
+            <span class="band-label">특징</span>
             <h2 class="band-title">아쉬운 컷만 다시 찍고, 행사 날엔 태블릿 포토부스로</h2>
-            <p class="band-lede">거리 포토부스에서는 카운트다운에 쫓겨 찍다가 한 컷만 눈을 감아도 처음부터 다시 찍어야 합니다. 어디서나 프레임에서는 아쉬운 컷만 골라 다시 찍거나 앨범 속 사진·영상을 불러와 프레임을 만들고, 촬영 과정의 짧은 영상도 함께 저장합니다. 행사 날에는 기기 대여 없이 가지고 있는 태블릿을 셀프 포토부스로 쓸 수 있습니다.</p>
+            <p class="band-lede">기본 촬영과 저장은 횟수 제한 없이 무료입니다. 한 컷만 마음에 안 들 때 처음부터 다시 찍지 않고 그 컷만 골라 다시 찍을 수 있고, 촬영 과정의 짧은 영상도 함께 저장됩니다. 행사 날에는 기기를 빌리지 않고 가지고 있는 태블릿을 셀프 포토부스로 쓸 수 있습니다.</p>
             <ul class="facts facts-plain" data-rise-group>
-              <li><span>1·2·4·6·9컷과 컬러 헌트·릴 스토리 스페셜 프레임, 컷별 무제한 재촬영</span></li>
+              <li><span>1·2·4·6·9컷(15개 규격)과 컬러 헌트·릴 스토리 스페셜 프레임, 컷별 재촬영</span></li>
               <li><span>네컷 사진과 촬영 영상 함께 저장, 사진첩 사진·영상 불러오기</span></li>
-              <li><span>관리자 PIN 잠금, 자동 복귀, QR 다운로드, 2장 배치 인쇄가 되는 무료 행사 모드</span></li>
+              <li><span>프레임 지정 → 사진 전달 → 관리자 PIN → 손님 미리보기 4단계 무료 행사 모드</span></li>
             </ul>
             <div class="band-cta">
               <a class="button primary" href="#guide">이용 가이드 보기</a>
@@ -114,8 +179,8 @@
             <div class="scene">
               <div class="scene-pin">
                 <span class="band-label">촬영 흐름</span>
-                <h2 class="band-title">컷 수 선택부터 저장·전달까지</h2>
-                <p class="band-lede">행사장을 찾은 손님도 따로 설명 듣지 않고 화면 안내만 보고 촬영부터 QR 저장까지 마칠 수 있습니다.</p>
+                <h2 class="band-title">레이아웃 선택부터 저장·전달까지</h2>
+                <p class="band-lede">행사장을 찾은 손님도 따로 설명 듣지 않고 화면 안내만 따라 촬영부터 QR 저장까지 마칠 수 있습니다.</p>
                 <ol class="scene-rail">
                   <li><span>컷 수와 레이아웃 선택</span></li>
                   <li><span>촬영·재촬영·앨범 불러오기</span></li>
@@ -128,19 +193,19 @@
                   <span class="scene-index">01</span>
                   <img src="/assets/screenshots/edsn-frame/ko-01-start.jpg" alt="컷 수와 프레임을 고르는 EDSN Frame 촬영 설정 화면" width="644" height="1400" />
                   <h3>1~9컷과 스페셜 레이아웃</h3>
-                  <p>1·2·4·6·9컷 가로·세로(좁은 폭·넓은 폭)는 물론, 제시된 색에 맞춰 찍는 컬러 헌트(3컷)와 영화 필름 느낌의 릴 스토리(3·5·8컷) 중에서 고릅니다.</p>
+                  <p>1·2·4·6·9컷 가로·세로(좁게·넓게) 15개 규격은 물론, 제시된 색에 맞춰 찍는 컬러 헌트(3컷)와 영화 필름 느낌의 릴 스토리(3·5·8컷) 중에서 고릅니다.</p>
                 </article>
                 <article class="scene-step">
                   <span class="scene-index">02</span>
                   <img src="/assets/screenshots/edsn-frame/ko-02-capture.jpg" alt="카운트다운과 함께 사진을 찍는 EDSN Frame 촬영 화면" width="644" height="1400" />
                   <h3>아쉬운 컷만 재촬영, 앨범 불러오기</h3>
-                  <p>전체를 다 지우지 않고 마음에 들지 않는 한 컷만 다시 찍을 수 있습니다. 직접 찍는 대신 사진첩에 있는 여행 사진이나 영상을 불러와 채워도 됩니다.</p>
+                  <p>전체를 다 지우지 않고 마음에 들지 않는 한 컷만 다시 찍을 수 있습니다. 직접 찍는 대신 사진첩에 있는 사진이나 영상을 불러와 채워도 됩니다.</p>
                 </article>
                 <article class="scene-step">
                   <span class="scene-index">03</span>
                   <img src="/assets/screenshots/edsn-frame/ko-03-result.jpg" alt="프레임 색상과 문구를 다듬는 EDSN Frame 결과 화면" width="644" height="1400" />
                   <h3>프레임 꾸미기와 컷별 보정</h3>
-                  <p>단색, 그라디언트, 그래픽 프레임이나 직접 만든 커스텀 프레임을 입히고, 컷마다 필터·밝기·대비·색온도와 하단 문구·날짜를 조절합니다.</p>
+                  <p>단색, 그라디언트, 그래픽 프레임이나 직접 만든 나만의 프레임을 입히고, 컷마다 필터·세부 보정·특수효과와 하단 문구·날짜를 조절합니다.</p>
                 </article>
                 <article class="scene-step">
                   <span class="scene-index">04</span>
@@ -159,12 +224,12 @@
             <div class="split">
               <div>
                 <h2 class="band-title">개인 촬영과 셀프 행사 부스를 한 앱으로</h2>
-                <p class="band-lede">집이나 여행지에서 쓰는 편집 기능과 행사 현장에 필요한 잠금·전달 기능을 함께 넣었습니다.</p>
-                <ul class="cases cases-plain" data-rise-group>
-                  <li><p><strong>컷별 필터와 색감 보정</strong> — 전체 컷에 한 번에 적용하거나 특정 컷만 골라 필터, 밝기, 대비, 채도, 색온도, 흐림을 따로 맞출 수 있습니다.</p></li>
-                  <li><p><strong>나만의 커스텀 프레임(최대 15개 저장)</strong> — 직접 그린 이미지, 브랜드 로고, 웨딩·행사 문구를 조합해 전용 프레임을 만들어 두고 씁니다.</p></li>
-                  <li><p><strong>무료 행사·매장 모드</strong> — 4자리 관리자 PIN으로 설정을 잠그고, 촬영 후 30~120초 뒤 처음 화면으로 자동 복귀합니다. 좁은 스트립 2장 모아 찍기 인쇄와 QR 전달을 지원합니다.</p></li>
-                  <li><p><strong>로그인 없이 바로 시작</strong> — 회원가입 없이 바로 찍을 수 있고, 출석과 업적 보상으로 모은 포인트로 추가 프레임을 열 수 있습니다.</p></li>
+                <p class="band-lede">일상 편집 기능과 행사 현장에 필요한 잠금·전달 기능을 함께 담았습니다.</p>
+                <ul class="cases" data-rise-group>
+                  <li><strong>컷별 필터·보정과 즐겨찾기</strong><p>전체 컷에 한 번에 적용하거나 특정 컷만 골라 필터, 밝기·대비·채도·색온도·흐림, 특수효과를 따로 조절합니다. 자주 쓰는 프레임 디자인은 하트로 즐겨찾기해 두고 바로 꺼내 씁니다.</p></li>
+                  <li><strong>나만의 커스텀 프레임(15개 규격)</strong><p>직접 그린 이미지, 브랜드 로고, 웨딩·행사 문구를 조합해 1·2·4·6·9컷 15개 규격의 커스텀 프레임을 만들고 계정에 보관해 반복 편집할 수 있습니다.</p></li>
+                  <li><strong>4단계 무료 행사·매장 모드</strong><p>프레임 지정 → 사진 전달 → 관리자 PIN → 손님 미리보기 4단계로 부스를 엽니다. 촬영 후 30~120초 뒤 자동 복귀하며, 좁은 스트립 2장 배치 인쇄와 QR 전달을 지원합니다.</p></li>
+                  <li><strong>로그인 없이 무제한 무료 촬영</strong><p>회원가입 없이 바로 촬영하고 저장할 수 있습니다. 출석과 업적으로 모은 포인트로 추가 프레임 팩을 영구 소장할 수 있습니다.</p></li>
                 </ul>
               </div>
               <div class="split-media"><img src="/assets/screenshots/edsn-frame/ko-03-result.jpg" alt="EDSN Frame 결과 화면" loading="lazy" width="644" height="1400" /></div>
@@ -174,11 +239,11 @@
 
         <section class="band band-dark">
           <div class="band-inner" data-rise>
-            <span class="band-label">활용 장면</span>
-            <h2 class="band-title">주요 활용처</h2>
+            <span class="band-label">활용 예시</span>
+            <h2 class="band-title">이런 자리에 잘 맞습니다</h2>
             <ul class="cases" data-rise-group>
-              <li><strong>결혼식·돌잔치·생일 파티</strong><p>비싼 포토부스 기기를 빌리는 대신 아이패드나 공기계를 삼각대에 세워 두고, 하객이 직접 찍어 QR 코드나 인화지로 받아 가는 포토존을 만듭니다.</p></li>
-              <li><strong>팝업 스토어·카페·학교 축제</strong><p>매장 로고나 축제 이름을 넣은 커스텀 프레임과 포토 프린터를 연결해 방문객에게 현장 기념 사진을 건넵니다.</p></li>
+              <li><strong>결혼식·돌잔치·생일 파티</strong><p>포토부스 기기를 빌리는 대신 아이패드나 공기계를 삼각대에 세워 두고, 하객이 직접 찍어 QR 코드나 인화지로 받아 가는 포토존을 만듭니다.</p></li>
+              <li><strong>팝업 스토어·카페·학교 축제</strong><p>매장 로고나 축제 이름을 넣은 나만의 프레임과 포토 프린터를 연결해 방문객에게 현장 기념 사진을 건넵니다.</p></li>
               <li><strong>여행지·캠핑장·호캉스</strong><p>숙소나 바닷가에서 촬영 영상까지 함께 남는 네컷을 찍거나, 여행 내내 찍은 베스트 컷을 골라 4컷·9컷 프레임 한 장으로 묶어 둡니다.</p></li>
               <li><strong>집에서 남기는 가족 기념일</strong><p>낯선 부스 조명에 놀라는 아이나 반려동물과도 집에서 편하게 찍고, 해마다 같은 프레임으로 성장을 남깁니다.</p></li>
             </ul>
@@ -191,7 +256,7 @@
               <span class="eyebrow">FAQ</span>
               <h2>어디서나 프레임 자주 묻는 질문</h2>
               <p>
-                촬영 레이아웃부터 행사·매장 모드 준비물, QR 전달, 프린터 2장 배치 인쇄, 멤버십과 포인트까지 한곳에 정리했습니다.
+                촬영 레이아웃부터 4단계 행사·매장 모드 준비, QR 전달, 프린터 2장 배치 인쇄, Pro 멤버십과 포인트까지 한곳에 정리했습니다.
                 왼쪽 목차를 누르면 원하는 답변으로 바로 이동합니다.
               </p>
             </div>
@@ -202,16 +267,16 @@
                 <ol>
                   <li><a href="#guide-about"><span>01</span><strong>어떤 앱인가요?</strong><small>앱 소개</small></a></li>
                   <li><a href="#guide-capture-frames"><span>02</span><strong>어떤 프레임이 있나요?</strong><small>1~9컷·스페셜</small></a></li>
-                  <li><a href="#guide-frame-designs"><span>03</span><strong>프레임 디자인은?</strong><small>단색·그래픽·커스텀</small></a></li>
+                  <li><a href="#guide-frame-designs"><span>03</span><strong>프레임 디자인은?</strong><small>단색·그래픽·나만의 프레임</small></a></li>
                   <li><a href="#guide-filters"><span>04</span><strong>필터와 보정은?</strong><small>컷별 편집</small></a></li>
                   <li><a href="#guide-events"><span>05</span><strong>단체 행사에서 쓸 수 있나요?</strong><small>셀프 포토부스 운영</small></a></li>
-                  <li><a href="#guide-event-settings"><span>06</span><strong>행사 모드 설정은?</strong><small>잠금·자동 복귀 안내</small></a></li>
-                  <li><a href="#guide-send-photos"><span>07</span><strong>손님에게 전송하려면?</strong><small>QR, 프린트</small></a></li>
+                  <li><a href="#guide-event-settings"><span>06</span><strong>행사 모드 설정은?</strong><small>4단계 준비·PIN 잠금</small></a></li>
+                  <li><a href="#guide-send-photos"><span>07</span><strong>손님에게 전송하려면?</strong><small>QR·인쇄</small></a></li>
                   <li><a href="#guide-qr-entitlement"><span>08</span><strong>QR 전송권한이란?</strong><small>잔여 횟수</small></a></li>
                   <li><a href="#guide-print"><span>09</span><strong>출력할 수 있나요?</strong><small>프린터 연결</small></a></li>
                   <li><a href="#guide-custom-frame"><span>10</span><strong>프레임 제작 의뢰?</strong><small>메일 문의</small></a></li>
-                  <li><a href="#guide-subscriptions"><span>11</span><strong>구독권 차이는?</strong><small>멤버십 비교</small></a></li>
-                  <li><a href="#guide-film"><span>12</span><strong>필름은 어떻게 얻나요?</strong><small>출석·광고·구매</small></a></li>
+                  <li><a href="#guide-subscriptions"><span>11</span><strong>Pro 멤버십과 유료 상품은?</strong><small>Pro·슬롯·QR</small></a></li>
+                  <li><a href="#guide-film"><span>12</span><strong>촬영 횟수 제한이 있나요?</strong><small>무제한 무료 촬영</small></a></li>
                   <li><a href="#guide-points"><span>13</span><strong>업적과 포인트란?</strong><small>보상 구조</small></a></li>
                   <li><a href="#guide-earn-points"><span>14</span><strong>포인트를 많이 얻으려면?</strong><small>매일 챙기는 팁</small></a></li>
                   <li><a href="#guide-secret-achievement"><span>15</span><strong>비밀 업적이란?</strong><small>숨겨진 목표</small></a></li>
@@ -222,36 +287,37 @@
                 <section class="guide-step-card" id="guide-about">
                   <span class="guide-step-number">01</span>
                   <h3>어디서나 프레임은 어떤 앱인가요?</h3>
-                  <p>스마트폰, 태블릿, Mac을 네컷 포토부스로 바꿔 주는 앱입니다. 1·2·4·6·9컷 사진과 촬영 과정의 메이킹 영상을 함께 남기거나 앨범 속 사진·영상을 불러와 프레임을 만들 수 있습니다. 결혼식·돌잔치·학교 축제·팝업 매장에서는 전용 기기를 대여하지 않고도 QR 다운로드와 현장 인쇄가 되는 무인 포토부스를 운영할 수 있습니다.</p>
+                  <p>스마트폰, 태블릿, Mac을 네컷 포토부스로 쓰는 앱입니다. 1·2·4·6·9컷 사진과 촬영 과정의 영상을 함께 남기거나 앨범 속 사진·영상을 불러와 프레임을 만들 수 있습니다. 결혼식·돌잔치·학교 축제·팝업 매장에서는 전용 기기를 빌리지 않고도 QR 다운로드와 현장 인쇄가 되는 셀프 포토부스를 운영할 수 있습니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-capture-frames">
                   <span class="guide-step-number">02</span>
                   <h3>어떤 프레임으로 촬영할 수 있나요?</h3>
-                  <p>일반 프레임은 1·2·4·6·9컷을 세로·가로 방향과 좁은 폭·넓은 폭으로 조합할 수 있습니다. 여기에 제시된 색상에 맞춰 찍는 3컷 ‘컬러 헌트’와 영화 필름처럼 이어지는 3·5·8컷 ‘릴 스토리’ 스페셜 프레임을 함께 제공합니다.</p>
+                  <p>일반 프레임은 1·2·4·6·9컷을 세로·가로 방향과 좁게·넓게 폭으로 조합한 15개 규격을 지원합니다. 여기에 제시된 색상에 맞춰 찍는 3컷 ‘컬러 헌트’와 영화 필름처럼 이어지는 3·5·8컷 ‘릴 스토리’ 스페셜 프레임을 함께 제공합니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-frame-designs">
                   <span class="guide-step-number">03</span>
                   <h3>프레임 디자인에는 무엇이 있나요?</h3>
-                  <p>단색, 그라디언트, 시즌·테마별 그래픽 프레임을 제공합니다. 기본 단색 6종은 무료로 열려 있고, 추가 프레임은 출석·업적으로 모은 포인트나 멤버십으로 열 수 있습니다. ‘나만의 프레임’ 빌더를 쓰면 직접 디자인한 이미지나 행사·브랜드 로고를 넣어 최대 15개까지 커스텀 프레임을 저장해 둘 수 있습니다.</p>
+                  <p>단색, 그라디언트, 테마별 그래픽 프레임을 제공합니다. 기본 단색은 무료로 열려 있고, 추가 프레임 팩은 출석·업적으로 모은 포인트로 영구 소장하거나 Pro 멤버십으로 바로 쓸 수 있습니다. 마음에 드는 개별 디자인은 하트로 즐겨찾기해 마이페이지에서 바로 꺼내 씁니다.</p>
+                  <p>‘나만의 프레임’에서는 배경 이미지, 장식, 행사·브랜드 로고를 조합해 15개 규격의 커스텀 프레임을 만들고 계정 슬롯에 보관해 반복 편집할 수 있습니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-filters">
                   <span class="guide-step-number">04</span>
                   <h3>필터나 보정 기능을 사용하려면 어떻게 해야 하나요?</h3>
-                  <p>촬영 직후 결과 화면에서 필터와 5가지 세부 조명·색감 슬라이더(밝기·대비·채도·색온도·흐림)를 바로 조절할 수 있습니다. 전체 컷에 한 번에 적용하거나 특정 컷만 눌러 따로 보정할 수 있으며, 하단 문구의 글꼴·크기·위치·정렬과 날짜 스탬프 표시도 같은 화면에서 바꿉니다.</p>
+                  <p>촬영 직후 결과 화면에서 필터, 5가지 세부 보정(밝기·대비·채도·색온도·흐림), 특수효과를 조절할 수 있습니다. 전체 컷에 한 번에 적용하거나 특정 컷만 눌러 따로 보정할 수 있으며, 하단 문구의 글꼴·크기·위치·정렬과 날짜 스탬프 표시도 같은 화면에서 바꿉니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-events">
                   <span class="guide-step-number">05</span>
                   <h3>단체 행사에서 사용할 수 있나요?</h3>
-                  <p>행사/매장 모드를 켜면 결혼식, 돌잔치, 학교·동아리 축제, 팝업 스토어에서 무인 포토부스처럼 운영할 수 있습니다. 운영자가 관리자 홈에서 프레임과 촬영 순서를 정해 두면 손님은 화면 안내만 따라 찍고 QR 코드나 인쇄물로 사진을 받아 갑니다.</p>
-                  <p>행사/매장 모드와 인쇄 연동 기능 자체는 무료이며, 저장·전달에 쓰이는 필름이나 QR 전송 횟수만 준비하면 됩니다.</p>
+                  <p>무료 행사·매장 모드를 켜면 결혼식, 돌잔치, 학교·동아리 축제, 팝업 스토어에서 셀프 포토부스로 운영할 수 있습니다. 운영자가 4단계 설정을 마쳐 두면 손님은 화면 안내만 따라 찍고 QR 코드나 인쇄물로 사진을 받아 갑니다.</p>
+                  <p>행사·매장 모드 진입과 프린터 인쇄는 모두 무료이며(인쇄 횟수 차감 없음), QR 전달을 쓸 때만 QR 전송 잔여 횟수를 준비하면 됩니다. 다만 방문객에게 촬영 요금을 직접 받는 유료 포토부스 영업은 별도 서면 허락이 필요합니다.</p>
                   <h4>현장 준비 체크리스트</h4>
                   <ul>
                     <li>앱이 설치된 촬영용 폰·태블릿, 충전 케이블이나 보조 배터리, 거치대 또는 삼각대</li>
-                    <li>QR 전달 사용 시 안정적인 Wi-Fi·핫스팟, Apple 또는 Google 계정 연결, 여유 있는 포토부스 필름 및 QR 전송 잔여 횟수</li>
+                    <li>QR 전달 사용 시 안정적인 Wi-Fi·핫스팟, Apple 또는 Google 계정 연결, 여유 있는 QR 전송 잔여 횟수</li>
                     <li>현장 인쇄 사용 시 사진 인화용 프린터를 미리 앱과 연결해 테스트 인쇄 마쳐 두기</li>
                     <li>첫 손님을 맞기 전 운영진이 손님 동선 그대로 촬영부터 수신까지 한 번 끝까지 테스트해 보시길 권합니다.</li>
                   </ul>
@@ -259,80 +325,74 @@
 
                 <section class="guide-step-card" id="guide-event-settings">
                   <span class="guide-step-number">06</span>
-                  <h3>행사모드에서는 어떤 것을 설정할 수 있나요?</h3>
-                  <p>프레임 디자인, 프레임 폭, 컷 수, 카운트다운, 사용할 카메라, 하단 문구의 글꼴과 크기·위치·정렬, 결과 편집을 어디까지 허용할지, 전달 방식, 자동 복귀 시간 등을 조정할 수 있습니다. 운영자가 정한 프레임과 컷 수는 촬영 중에 바뀌지 않습니다.</p>
-                  <p>보안을 위해 숫자 4자리로 이루어진 관리자 PIN을 설정할 수 있습니다. 촬영 중에 설정을 바꾸거나 관리자 홈으로 돌아가려면 PIN이나 기기 인증이 필요해서, 손님이 설정을 마음대로 바꿀 수 없도록 방지합니다.</p>
-                  <p>촬영 후 자동 복귀는 30초에서 120초 사이로 정할 수 있습니다. 손님이 QR을 스캔해 저장할 시간을 생각하면 너무 짧게 잡지 않는 편이 좋습니다. 결과 편집을 허용했다면 편집 시간은 5초에서 60초 사이로 정합니다. 줄이 길면 짧게, 여유가 있으면 길게 두세요.</p>
-                  <p>행사모드에서 촬영한 사진은 기기에 저장되지 않으며, QR이나 프린트, 혹은 두 가지 방법을 모두 사용하여 전달할 수 있습니다. 전달 경로가 하나도 준비되지 않으면 촬영을 시작할 수 없으니, 관리자 홈의 준비 상태 표시로 무엇이 막혀 있는지 먼저 확인하세요.</p>
+                  <h3>행사 모드에서는 어떤 것을 설정할 수 있나요?</h3>
+                  <p>행사·매장 모드는 <strong>① 프레임 지정 → ② 사진 전달 → ③ 관리자 PIN → ④ 손님 미리보기</strong> 4단계로 준비합니다. 새 행사는 세로 4컷 넓게 2(와이드 2), 손님 편집 끔 상태로 시작하며, 프레임 디자인(단색·그라디언트·그래픽·나만의 프레임), 컷 수, 카운트다운, 카메라, 하단 문구, 편집 허용 여부와 자동 복귀 시간을 조정할 수 있습니다.</p>
+                  <p>손님은 촬영 전에 가로·세로 방향을 전환해 찍을 수 있으며, 다음 손님에게는 운영자가 정한 기본 방향이 다시 적용됩니다. 설정을 바꾸거나 관리자 홈으로 돌아가려면 4자리 관리자 PIN이나 기기 인증이 필요해 손님이 설정을 임의로 바꾸는 일을 막아 줍니다.</p>
+                  <p>촬영 후 자동 복귀 시간은 30~120초, 결과 편집을 허용한 경우 편집 시간은 5~60초 사이로 설정합니다. 행사 모드에서 촬영한 사진은 부스 기기에 남지 않으며, QR·인쇄 중 하나 이상이 준비돼 있어야 촬영을 시작할 수 있습니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-send-photos">
                   <span class="guide-step-number">07</span>
-                  <h3>손님에게 사진을 전송하려면 어떻게 해야하나요?</h3>
-                  <p>가장 간단한 방법은 QR 코드입니다. 결과가 나오면 손님이 휴대폰 카메라로 QR을 스캔해서 사진을 열고 저장합니다. QR 링크는 24시간 동안 유효하며, 3회까지 다운로드 가능합니다.</p>
-                  <p>행사 전에 관리자 홈에서 QR 전달 준비 상태를 확인하세요. QR은 Apple 또는 Google 계정 연결과 인터넷 연결, QR 잔여 횟수가 모두 있어야 동작합니다. 테스트로 한 번 찍은 다음 다른 휴대폰으로 QR을 스캔해 사진이 열리는지 직접 확인해 보는 편이 안전합니다.</p>
-                  <p>현장에서는 손님이 사진을 저장한 것까지 보고 다음 손님으로 넘기세요. 한번 종료한 사진은 다시 불러올 수 없습니다.</p>
+                  <h3>손님에게 사진을 전송하려면 어떻게 해야 하나요?</h3>
+                  <p>가장 간단한 방법은 QR 코드입니다. 결과가 나오면 손님이 휴대폰 카메라로 QR을 스캔해 사진을 열고 저장합니다. QR 링크는 24시간 동안 유효하며 최대 3회까지 다운로드할 수 있습니다.</p>
+                  <p>행사 전에 QR 전달 준비 상태를 확인하세요. QR 전달은 Apple 또는 Google 계정 연결, 인터넷 연결, QR 잔여 횟수가 모두 있어야 동작합니다. 테스트로 한 번 찍은 뒤 다른 휴대폰으로 스캔해 사진이 열리는지 확인해 두는 편이 안전합니다.</p>
+                  <p>현장에서는 손님이 사진을 저장한 것까지 확인한 뒤 다음 손님으로 넘기세요. 한 번 종료한 사진은 다시 불러올 수 없습니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-qr-entitlement">
                   <span class="guide-step-number">08</span>
                   <h3>QR 코드 전송권한은 무엇인가요?</h3>
-                  <p>사진을 QR 코드로 보낼 때 하나씩 차감되는 잔여 횟수입니다. Apple 또는 Google 계정을 연결하면 처음 5회를 무료로 드리고, 더 필요하면 상점에서 20회, 100회, 500회, 1,500회 팩으로 구매할 수 있습니다. 별도 구독은 필요 없습니다.</p>
-                  <p>행사 모드뿐 아니라 개인 촬영에서도 QR을 만들 수 있습니다. QR 전달을 쓰는 설정에서 잔여 횟수가 0이면 촬영 자체를 시작할 수 없으니 행사 규모를 보고 여유 있게 준비하세요. 잔여 횟수는 서버에서 확인하기 때문에 인터넷 연결도 함께 필요합니다.</p>
+                  <p>사진을 QR 코드로 보낼 때 1회씩 차감되는 잔여 횟수입니다. Apple 또는 Google 계정에 연결된 개인·행사 공용 잔액으로 관리되며, 계정 연결 시 최초 무료 제공분 외에 상점에서 20회·100회·500회·1,500회 팩으로 구매할 수 있습니다. 별도 구독은 필요 없습니다.</p>
+                  <p>QR 전달을 켠 행사 모드에서 잔여 횟수가 0이면 촬영을 시작할 수 없으니 행사 규모에 맞춰 미리 준비하세요. 잔여 횟수는 서버에서 확인하므로 인터넷 연결이 필요합니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-print">
                   <span class="guide-step-number">09</span>
                   <h3>사진을 출력할 수 있나요?</h3>
-                  <p>사진을 출력하기 위해서는 사진 인화용 프린터가 따로 필요합니다.</p>
-                  <p>개인 촬영 시에는 내보내기 화면에서 공유 버튼을 누르고 프린트를 고르면 됩니다. 기기의 사진 앱에서 공유 버튼을 눌러도 같습니다. 행사 모드에서는 관리자 설정에서 프린터를 등록하고 자동 인쇄를 켜두면 촬영이 끝날 때마다 인쇄로 이어집니다. iPhone과 iPad는 저장된 프린터로 바로 보내고, Android는 시스템 인쇄 화면에서 운영자의 확인이 필요할 수 있습니다.</p>
-                  <p>프린터는 검색으로 고르거나 ID를 직접 입력합니다. 프린터 연결 후에 지금 인쇄 가능한 상태인지 확인하세요. 인쇄가 안 되는 상태라면 전원과 용지, 네트워크를 확인하고 다시 검색하세요. 용지에 맞춰 한 장 채우기와 2장 배치 중에서 고르거나 자동으로 맞추게 둘 수 있습니다. 좁은 프레임은 2장 배치를 추천합니다.</p>
+                  <p>사진을 출력하려면 사진 인화용 프린터가 필요합니다. 별도 인쇄 유료권이나 인쇄 횟수 차감은 없습니다.</p>
+                  <p>개인 촬영에서는 내보내기 화면이나 기기 사진 앱의 공유 버튼에서 프린트를 고르면 됩니다. 행사 모드에서는 사진 전달 단계에서 프린터를 등록하고 자동 인쇄를 켜 두면 촬영이 끝날 때마다 인쇄로 이어집니다. iPhone과 iPad는 저장된 프린터로 바로 보내며, Android는 시스템 인쇄 화면에서 운영자의 확인이 필요할 수 있습니다.</p>
+                  <p>프린터를 연결한 뒤 인쇄 가능한 상태인지 먼저 확인하세요. 용지에 맞춰 한 장 채우기, 2장 배치, 자동 맞춤 중에서 고를 수 있으며 좁은 프레임은 2장 배치를 추천합니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-custom-frame">
                   <span class="guide-step-number">10</span>
                   <h3>행사용 프레임을 별도 제작 의뢰할 수 있나요?</h3>
-                  <p>네, 메일로 문의해 주세요. 행사 날짜와 사용 목적, 넣고 싶은 문구, 로고와 색상, 컷 구성, QR 전달이나 인쇄가 필요한지를 함께 적어 주시면 확인이 빠릅니다.</p>
-                  <p><a href="mailto:studioyona.official@gmail.com">studioyona.official@gmail.com</a> 으로 보내주시면 됩니다.</p>
+                  <p>네, <a href="mailto:studioyona.official@gmail.com">studioyona.official@gmail.com</a>으로 문의해 주세요. 행사 날짜와 사용 목적, 넣고 싶은 문구, 로고·색상 방향, 컷 구성, QR 전달이나 인쇄 사용 여부를 함께 적어 주시면 빠르게 확인해 드립니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-subscriptions">
                   <span class="guide-step-number">11</span>
-                  <h3>각 구독권의 차이는 무엇인가요?</h3>
-                  <p>무제한 촬영은 포토부스 필름을, 무제한 컬러 프레임은 유료 단색·그라디언트 프레임을 구독 기간 동안 무제한으로 사용할 수 있습니다. 두 혜택을 합친 상품도 월간과 연간으로 있습니다.</p>
-                  <p>자주 찍는다면 무제한 촬영, 프레임 색상을 폭넓게 쓰고 싶다면 무제한 컬러 프레임이 맞습니다. 둘 다 필요하면 따로 사는 것보다 합본이 저렴합니다. 기한 없이 쓰고 싶다면 두 혜택을 함께 여는 1회 구매 상품이 있습니다. 구독이 아니므로 자동 갱신되지 않습니다.</p>
-                  <p>광고스킵도 1회 구매 상품입니다. 광고 보상을 받을 때 광고를 보지 않고 바로 받을 수 있습니다. 행사/매장 모드는 구독 대상이 아니고, QR로 전달할 때 필요한 잔여 횟수만 따로 사면 됩니다.</p>
-                  <p>월간과 연간 구독은 기간이 끝나기 24시간 전까지 취소하지 않으면 자동으로 갱신됩니다. 해지는 App Store 또는 Google Play의 구독 관리에서 직접 하셔야 하고, 앱에서 회원 탈퇴를 해도 구독은 취소되지 않습니다.</p>
+                  <h3>Pro 멤버십과 유료 상품은 어떻게 구성되어 있나요?</h3>
+                  <p><strong>EDSN Frame Pro</strong>는 월간 구독과 1회 구매 상품으로 제공됩니다. Pro를 이용하면 공개 프리미엄 프레임 팩(단색·그라디언트·그래픽), 유료 사진 보정·특수효과, 나만의 커스텀 프레임 편집, 광고 스킵 혜택을 함께 쓸 수 있습니다.</p>
+                  <p>월간 Pro는 구독 기간이 끝나기 최소 24시간 전까지 취소하지 않으면 자동 갱신되며, 1회 구매 Pro는 자동 갱신되지 않습니다. 구독 해지는 App Store 또는 Google Play의 구독 관리에서 직접 해야 하며, 앱에서 계정을 삭제해도 구독은 자동으로 해지되지 않습니다.</p>
+                  <p>Pro 없이도 필요한 항목만 따로 이용할 수 있습니다. 공개 프레임 팩은 포인트로 영구 소장할 수 있고, 나만의 프레임 슬롯이나 광고 스킵, 행사·개인용 QR 전송 횟수 팩은 별도로 구매할 수 있습니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-film">
                   <span class="guide-step-number">12</span>
-                  <h3>포토부스 필름은 어떻게 얻나요?</h3>
-                  <p>포토부스 필름은 결과물을 저장할 때 한 장씩 쓰이는 앱 안의 재화입니다. 촬영이나 불러오기만 하고 저장하지 않으면 차감되지 않고, 같은 결과물을 다시 찍지 않고 또 저장하는 경우에도 차감되지 않습니다.</p>
-                  <p>처음 설치하면 포토부스 필름 3장을 드립니다. 이후에는 출석 보상으로 하루 1장, 홈 화면의 광고 보상으로 하루 최대 2장을 받을 수 있습니다. 출석으로 받은 필름은 누적됩니다. 광고스킵을 가지고 있으면 같은 버튼으로 광고 없이 받을 수 있습니다.</p>
-                  <p>상점에서 살 수도 있습니다. 1장은 포인트로만, 5장과 10+1장 묶음은 포인트나 현금으로 구매 가능합니다. 현금 구매에는 Apple 또는 Google 계정 연결이 필요합니다. 무제한 촬영 멤버십을 쓰는 동안에는 필름이 무제한 제공됩니다.</p>
+                  <h3>촬영이나 저장에 횟수 제한이 있나요?</h3>
+                  <p>아니요. 최신 버전(3.0 이상)에서는 로그인 없이도 기본 촬영과 저장을 횟수 제한 없이 무료로 이용할 수 있습니다. 기존 2.x 버전에서 쓰이던 포토부스 필름 판매와 차감은 종료되었습니다(구버전 호환 계정은 기존 보유 정책에 따릅니다).</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-points">
                   <span class="guide-step-number">13</span>
                   <h3>업적과 포인트란 무엇인가요?</h3>
-                  <p>업적은 앱을 사용하며 하나씩 달성하는 목표이고, 포인트는 업적과 출석, 광고 보상으로 제공되는 앱 안의 재화입니다. 포인트로는 상점에서 프레임 팩이나 포토부스 필름처럼 포인트 상품을 구매할 수 있습니다.</p>
-                  <p>업적과 출석 보상은 홈 화면 오른쪽 위 업적 메뉴에서 받을 수 있습니다. 받을 보상이 있으면 버튼이 빨갛게 변합니다. 지금 가진 포인트와 적립·사용 내역은 홈이나 상점에서 볼 수 있습니다.</p>
+                  <p>업적은 앱을 사용하며 하나씩 달성하는 목표이고, 포인트는 업적과 출석, 광고 보상으로 받는 앱 안의 재화입니다. 모은 포인트로 상점에서 단색·그라디언트·그래픽 프레임 팩 등 포인트 상품을 영구 소장할 수 있습니다.</p>
+                  <p>업적과 출석 보상은 홈의 업적 탭에서 받을 수 있으며, 받을 보상이 있으면 알림 표시가 뜹니다. 보유 포인트와 적립·사용 내역은 마이페이지나 상점에서 확인할 수 있습니다.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-earn-points">
                   <span class="guide-step-number">14</span>
-                  <h3>포인트를 많이 얻으려면 어떻게 해야하나요?</h3>
-                  <p>출석과 광고, 업적 보상을 매일 챙기는 것이 가장 좋습니다. 결과물을 저장할 때도 하루 3회까지 저장 완료 포인트가 쌓입니다.</p>
-                  <p>출석 보상은 업적 메뉴에서 하루 한 번 받고 포인트와 포토부스 필름 1장이 함께 제공됩니다. 매일 새벽 4시(지역 시간 기준)에 초기화됩니다. 같은 화면에서 광고를 끝까지 보면 포인트가 지급됩니다. 광고 스킵 권한이 있으면 보상을 광고 시청 없이 바로 받을 수 있습니다. 업적 화면에서 완료된 목표의 보상도 잊지 말고 받으세요.</p>
-                  <p>친구 초대 보상도 있습니다. 친구가 내 초대 코드를 등록하고 Apple 또는 Google 계정을 연결하면 두 사람 모두 보상을 받습니다. 초대 보상은 한 기기당 한 번입니다. 기기 시간을 임의로 바꾸면 적립이 잠길 수 있으니 주의하세요.</p>
+                  <h3>포인트를 많이 얻으려면 어떻게 해야 하나요?</h3>
+                  <p>출석과 광고, 업적 보상을 꾸준히 챙기는 것이 가장 빠릅니다. 결과물을 저장할 때도 일일 한도 내에서 저장 완료 포인트가 쌓입니다.</p>
+                  <p>출석 보상은 업적 화면에서 하루 한 번 받을 수 있으며 매일 새벽 4시(지역 시간 기준)에 초기화됩니다. 광고를 끝까지 시청하면 포인트가 지급되며, Pro 또는 광고 스킵 권한이 있으면 광고 시청 없이 바로 받을 수 있습니다. 기기 시각을 임의로 바꾸면 적립이 제한될 수 있으니 주의하세요.</p>
                 </section>
 
                 <section class="guide-step-card" id="guide-secret-achievement">
                   <span class="guide-step-number">15</span>
                   <h3>비밀 업적이란 무엇인가요?</h3>
-                  <p>달성 방법을 숨겨 둔 업적입니다. 촬영하고 저장하다 보면 자연스럽게 열리는 것도 있고, 꽤 특이한 행동을 해야 열리는 것도 있습니다.</p>
-                  <p>잠겨 있는 동안에는 조건이 보이지 않고 달성한 뒤에 이름과 조건이 공개됩니다. 일부러 찾아다니기보다 촬영과 저장을 이어 가다 보면 하나씩 열립니다. 비밀 업적의 조건을 찾고 포인트를 얻어보세요.</p>
+                  <p>달성 조건을 숨겨 둔 업적입니다. 촬영하고 저장하다 보면 자연스럽게 열리는 것도 있고, 특이한 조합으로 시도해야 열리는 것도 있습니다.</p>
+                  <p>잠겨 있는 동안에는 조건이 보이지 않고 달성한 뒤에 이름과 조건이 공개됩니다. 촬영과 편집을 즐기다 보면 하나씩 열리며 보상으로 포인트를 받을 수 있습니다.</p>
                 </section>
               </div>
             </div>
