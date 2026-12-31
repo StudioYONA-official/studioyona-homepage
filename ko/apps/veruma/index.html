@@ -25,15 +25,80 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Veruma",
-      "operatingSystem": "iOS",
-      "applicationCategory": "PhotographyApplication",
-      "url": "https://www.studioyona.co.kr/ko/apps/veruma/",
-      "image": "https://www.studioyona.co.kr/assets/app-icons/veruma.png",
-      "publisher": { "@type": "Organization", "name": "Studio YONA" },
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-      "sameAs": ["https://apps.apple.com/kr/app/veruma/id6781758851"]
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Veruma",
+          "operatingSystem": "iOS",
+          "applicationCategory": "PhotographyApplication",
+          "url": "https://www.studioyona.co.kr/ko/apps/veruma/",
+          "image": "https://www.studioyona.co.kr/assets/app-icons/veruma.png",
+          "publisher": { "@type": "Organization", "name": "Studio YONA" },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+          "sameAs": ["https://apps.apple.com/kr/app/veruma/id6781758851"]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "찍고 나면 사진이 누렇게 뜨거나 어두운 곳이 억지로 밝아지는 게 싫은데, 기본 카메라와 뭐가 다른가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "기본 카메라는 촬영 직후 HDR과 선명도를 강하게 넣는 자동 후보정이 돌아갑니다. Veruma는 그런 후처리를 거치지 않고, 뷰파인더에 보이던 색감·밝기·화면 비율(4:3, 3:2, 1:1, 16:9)·전면 카메라 좌우 반전 그대로 사진과 동영상을 저장합니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "어떤 필터가 있고, 자주 쓰는 필터만 빠르게 바꿔 찍을 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "프레스코(Fresco)·황금빛(Gold Leaf) 같은 명화 톤부터 필름, 레트로, 구형 스마트폰(3GS·6S·XS), 특수효과(FX)까지 5개 계열의 필터를 제공합니다. 필터마다 강도 슬라이더와 빛 번짐(Mist·Soft) 스위치를 실시간으로 조절할 수 있고, 목록 순서 변경·숨김과 하트 즐겨찾기, ‘즐겨찾기만 보기’로 원하는 필터만 좌우 스와이프로 빠르게 넘겨 찍을 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "한 손으로 빠르게 조절하거나 수동(M) 촬영도 할 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 색온도(K), 화면 비율, 노출(EV), 줌 버튼을 누른 채 좌우로 끌면 별도 설정 창을 열지 않고도 햅틱 피드백과 함께 값이 바로 바뀝니다. 직접 수치를 맞추고 싶을 때는 수동(M) 모드를 켜서 셔터 속도, ISO, 수동 초점(포커스 피킹 포함)까지 조절할 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "64점 명화 셔터 버튼은 어떻게 쓰나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "고흐의 《별이 빛나는 밤》, 모네의 《수련》, 클림트의 《키스》, 호쿠사이의 《가나가와 해변의 높은 파도 아래》 등 64점의 명화를 셔터 버튼으로 쓸 수 있습니다. 찍을 때마다 순서대로나 무작위로 바뀌게 하거나, 마음에 드는 한 작품으로 고정해 둘 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "순간을 놓치지 않고 바로 켜거나, 필름 카메라처럼 날짜를 남길 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. iOS 제어 센터나 잠금 화면에 Veruma를 넣어 두면 언제든 바로 카메라를 켤 수 있습니다(무료). 사진 아래에 필름 스타일 날짜를 새길 수 있고, 동영상 촬영 시 내장 마이크와 연결된 외부 마이크 중 고를 수 있습니다. iPhone Duo 펼친 화면에서는 프리뷰 옆에서 필터를 바로 고를 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "결제 전에 유료 필터도 먼저 써 볼 수 있나요? 워터마크는 언제 붙나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 원본과 무료 필터 7종은 워터마크 없이 무료로 촬영할 수 있고, 유료(Pro) 필터도 결제 전에 상단 워터마크가 붙은 상태로 미리 찍어 보고 결정할 수 있습니다. Veruma Pro를 이용하면 워터마크가 사라집니다. 회원가입, 클라우드 업로드, 광고, 추적 도구는 없습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "무료 버전과 Veruma Pro의 차이는 무엇인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "무료 버전에서도 프리뷰 촬영, 원본 및 무료 필터 7종(워터마크 없음), 기본 명화 셔터, 제어 센터 빠른 실행을 쓸 수 있습니다. Veruma Pro에서는 5개 계열 전체 필터(워터마크 없음), 64점 전체 명화 셔터, 4K 프리뷰 촬영, 앱 아이콘 변경을 지원하며 월간·연간 구독 또는 1회 구매 중 고를 수 있습니다."
+              }
+            }
+          ]
+        }
+      ]
     }
   </script>
   <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
@@ -94,7 +159,7 @@
         <p class="band-lede">촬영 후 정지사진을 다시 보정하지 않고, 화면에 실시간으로 보이던 프리뷰 그대로 사진과 동영상을 저장합니다. 고른 화면 비율(4:3, 3:2, 1:1, 16:9), 전면 카메라 좌우 반전, 필터의 입자와 빛 번짐까지 눈으로 본 모습 그대로 남습니다.</p>
         <ul class="facts" data-rise-group>
           <li><b>프리뷰 그대로</b><span>화면에서 맞춘 색감, 비율(4:3, 3:2, 1:1, 16:9), 셀피 좌우 반전 그대로 저장</span></li>
-          <li><b>명화·필름 필터</b><span>프레스코, 골드리프, 후지풍, 레트로 필름, 구형 폰 느낌 필터와 빛 번짐 조절</span></li>
+          <li><b>명화·필름 필터</b><span>프레스코, 황금빛, 필름, 레트로, 구형 폰, FX 5개 계열 필터와 강도·빛 번짐(Mist·Soft) 조절</span></li>
           <li><b>명화 셔터 64종</b><span>《별이 빛나는 밤》, 《수련》 등 명화 64점을 셔터 버튼으로 사용</span></li>
         </ul>
       </div>
@@ -130,8 +195,8 @@
             <article class="scene-step">
               <span class="scene-index">03</span>
               <img src="/assets/screenshots/veruma/ko-03-filter.jpg" alt="Fresco 명화 필터가 적용된 Veruma 촬영 화면" width="646" height="1400" />
-              <h3>명화·필름·레트로 필터</h3>
-              <p>벽화 안료 느낌의 프레스코(Fresco)와 골드리프(Gold Leaf)부터 후지풍 색감, 필름 입자, 예전 스마트폰(3GS) 느낌까지 다양하게 고를 수 있습니다. 자주 쓰는 필터 8개를 레일에 담아 좌우로 넘겨 쓰고, 필터 강도와 빛 번짐(Mist·Soft)도 조절합니다.</p>
+              <h3>명화·필름·레트로·FX 필터</h3>
+              <p>벽화 안료 느낌의 프레스코(Fresco)와 황금빛(Gold Leaf)부터 필름, 레트로, 구형 스마트폰(3GS·6S·XS), 특수효과(FX)까지 5개 계열을 제공합니다. 원하는 필터를 즐겨찾기하고 ‘즐겨찾기만 보기’로 좌우 스와이프 전환하며, 필터 강도 슬라이더와 빛 번짐(Mist·Soft) 스위치도 바로 조절합니다.</p>
             </article>
             <article class="scene-step">
               <span class="scene-index">04</span>
@@ -154,7 +219,7 @@
             <ul class="cases" data-rise-group>
               <li><strong>버튼 드래그 조작과 수동(M) 모드</strong><p>색온도, 비율, 노출, 줌 버튼을 누른 채 끌면 눈금 창을 따로 열지 않고도 값을 바로 바꿀 수 있습니다. M 모드를 켜면 셔터 속도, ISO, 수동 초점(포커스 피킹)까지 직접 맞춥니다.</p></li>
               <li><strong>필름 날짜 각인, 외부 마이크, 제어 센터 실행</strong><p>사진 아래에 필름 카메라처럼 날짜를 새길 수 있고, 동영상을 찍을 때 내장 마이크와 연결된 외부 마이크 중 고를 수 있습니다. iOS 제어 센터에 넣어 두면 언제든 바로 카메라를 켤 수 있습니다(무료).</p></li>
-              <li><strong>Veruma Pro (구독 또는 1회 구매)</strong><p>무료 버전에서도 프리뷰 촬영과 기본 필터·명화 셔터를 워터마크 없이 쓸 수 있습니다. Veruma Pro에서는 전체 필터와 64점의 모든 명화 셔터, 4K 촬영, 앱 아이콘 변경을 지원하며 월간·연간 구독이나 1회 구매 중 고를 수 있습니다.</p></li>
+              <li><strong>Veruma Pro (구독 또는 1회 구매)</strong><p>무료 버전에서도 프리뷰 촬영과 원본·무료 필터 7종, 기본 명화 셔터를 워터마크 없이 쓸 수 있고 Pro 필터도 워터마크로 미리 찍어 볼 수 있습니다. Veruma Pro에서는 5개 계열 전체 필터(워터마크 없음), 64점 전체 명화 셔터, 4K 촬영, 앱 아이콘 변경을 지원하며 월간·연간 구독이나 1회 구매 중 고를 수 있습니다.</p></li>
             </ul>
           </div>
           <div class="split-media"><img src="/assets/screenshots/veruma/ko-01-capture.jpg" alt="Veruma 촬영 화면" loading="lazy" width="646" height="1400" /></div>
@@ -170,7 +235,23 @@
           <li><strong>노을과 역광</strong><p>해 질 녘 하늘 색감과 어두운 실루엣이 HDR 보정으로 뭉개지지 않게 남기고 싶을 때.</p></li>
           <li><strong>전시장·카페·야간 실내</strong><p>어두운 조명과 그림자가 과하게 밝아지지 않고 실제 공간 느낌 그대로 찍고 싶을 때.</p></li>
           <li><strong>인물과 거울 셀피</strong><p>과한 선명도 보정 없이 화면에서 본 좌우 반전과 부드러운 색감 그대로 남기고 싶을 때.</p></li>
-          <li><strong>일상과 여행</strong><p>제어 센터에서 바로 열어 즐겨찾는 필터 8개를 넘겨 가며 사진과 영상을 같은 톤으로 찍을 때.</p></li>
+          <li><strong>일상과 여행</strong><p>제어 센터에서 바로 열어 즐겨찾기한 필터만 좌우로 넘겨 가며 사진과 영상을 같은 톤으로 찍을 때.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="faq">
+      <div class="band-inner" data-rise>
+        <span class="band-label">FAQ</span>
+        <h2 class="band-title">자주 묻는 질문</h2>
+        <ul class="cases" data-rise-group>
+          <li><strong>찍고 나면 사진이 누렇게 뜨거나 어두운 곳이 억지로 밝아지는 게 싫은데, 기본 카메라와 뭐가 다른가요?</strong><p>기본 카메라는 촬영 직후 HDR과 선명도를 강하게 넣는 자동 후보정이 돌아갑니다. Veruma는 그런 후처리를 거치지 않고, 뷰파인더에 보이던 색감·밝기·화면 비율(4:3, 3:2, 1:1, 16:9)·전면 카메라 좌우 반전 그대로 사진과 동영상을 저장합니다.</p></li>
+          <li><strong>어떤 필터가 있고, 자주 쓰는 필터만 빠르게 바꿔 찍을 수 있나요?</strong><p>프레스코(Fresco)·황금빛(Gold Leaf) 같은 명화 톤부터 필름, 레트로, 구형 스마트폰(3GS·6S·XS), 특수효과(FX)까지 5개 계열의 필터를 제공합니다. 필터마다 강도 슬라이더와 빛 번짐(Mist·Soft) 스위치를 실시간으로 조절할 수 있고, 목록 순서 변경·숨김과 하트 즐겨찾기, ‘즐겨찾기만 보기’로 원하는 필터만 좌우 스와이프로 빠르게 넘겨 찍을 수 있습니다.</p></li>
+          <li><strong>한 손으로 빠르게 조절하거나 수동(M) 촬영도 할 수 있나요?</strong><p>네. 색온도(K), 화면 비율, 노출(EV), 줌 버튼을 누른 채 좌우로 끌면 별도 설정 창을 열지 않고도 햅틱 피드백과 함께 값이 바로 바뀝니다. 직접 수치를 맞추고 싶을 때는 수동(M) 모드를 켜서 셔터 속도, ISO, 수동 초점(포커스 피킹 포함)까지 조절할 수 있습니다.</p></li>
+          <li><strong>64점 명화 셔터 버튼은 어떻게 쓰나요?</strong><p>고흐의 《별이 빛나는 밤》, 모네의 《수련》, 클림트의 《키스》, 호쿠사이의 《가나가와 해변의 높은 파도 아래》 등 64점의 명화를 셔터 버튼으로 쓸 수 있습니다. 찍을 때마다 순서대로나 무작위로 바뀌게 하거나, 마음에 드는 한 작품으로 고정해 둘 수 있습니다.</p></li>
+          <li><strong>순간을 놓치지 않고 바로 켜거나, 필름 카메라처럼 날짜를 남길 수 있나요?</strong><p>네. iOS 제어 센터나 잠금 화면에 Veruma를 넣어 두면 언제든 바로 카메라를 켤 수 있습니다(무료). 사진 아래에 필름 스타일 날짜를 새길 수 있고, 동영상 촬영 시 내장 마이크와 연결된 외부 마이크 중 고를 수 있습니다. iPhone Duo 펼친 화면에서는 프리뷰 옆에서 필터를 바로 고를 수 있습니다.</p></li>
+          <li><strong>결제 전에 유료 필터도 먼저 써 볼 수 있나요? 워터마크는 언제 붙나요?</strong><p>네. 원본과 무료 필터 7종은 워터마크 없이 무료로 촬영할 수 있고, 유료(Pro) 필터도 결제 전에 상단 워터마크가 붙은 상태로 미리 찍어 보고 결정할 수 있습니다. Veruma Pro를 이용하면 워터마크가 사라집니다. 회원가입, 클라우드 업로드, 광고, 추적 도구는 없습니다.</p></li>
+          <li><strong>무료 버전과 Veruma Pro의 차이는 무엇인가요?</strong><p>무료 버전에서도 프리뷰 촬영, 원본 및 무료 필터 7종(워터마크 없음), 기본 명화 셔터, 제어 센터 빠른 실행을 쓸 수 있습니다. Veruma Pro에서는 5개 계열 전체 필터(워터마크 없음), 64점 전체 명화 셔터, 4K 프리뷰 촬영, 앱 아이콘 변경을 지원하며 월간·연간 구독 또는 1회 구매 중 고를 수 있습니다.</p></li>
         </ul>
       </div>
     </section>

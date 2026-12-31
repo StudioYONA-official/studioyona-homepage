@@ -28,15 +28,56 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Spark Catcher",
-        "operatingSystem": "macOS, iOS, iPadOS, Windows, Android",
-        "applicationCategory": "ProductivityApplication",
-        "url": "https://www.studioyona.co.kr/en/apps/spark-catcher/",
-        "image": "https://www.studioyona.co.kr/assets/app-icons/spark-catcher.png",
-        "publisher": { "@type": "Organization", "name": "Studio YONA" },
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "sameAs": ["https://apps.apple.com/us/app/spark-catcher-notes-tasks/id6798179550"]
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Spark Catcher",
+            "operatingSystem": "macOS, iOS, iPadOS, Windows, Android",
+            "applicationCategory": "ProductivityApplication",
+            "url": "https://www.studioyona.co.kr/en/apps/spark-catcher/",
+            "image": "https://www.studioyona.co.kr/assets/app-icons/spark-catcher.png",
+            "publisher": { "@type": "Organization", "name": "Studio YONA" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "sameAs": ["https://apps.apple.com/us/app/spark-catcher-notes-tasks/id6798179550"]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can I capture a note or task without breaking my flow?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. On Mac, double-press Control for a Quick Note or Option for a Quick Task to open the capture bar right over your current screen. Press ⌘Enter to save and stay right in the window you were working in."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can it capture text from non-selectable parts of my screen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Press ⌃⌥⌘S on Mac to drag-capture any screen region and extract its text on-device via OCR while keeping the cropped image attached. You can also capture selected text with ⌃⌥⌘C."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does it work with Apple Calendar, Google Calendar, and Obsidian?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. With Pro, you can sync with Apple Reminders, Apple Calendar, and Google Calendar. On Mac, local folder sync saves notes and tasks as Markdown (.md) files so tools like Obsidian can read them directly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is free, and what does Pro include?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Quick note/task capture, OCR screen clipping, pinned boards on top, Command Palette, all themes, and plain-text/Markdown sharing are free. Pro (monthly, yearly, or one-time purchase) unlocks iCloud and encrypted Google Drive sync, Reminders/Calendar/Mac Markdown folder sync, on-device voice capture, and related semantic search."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
     <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
@@ -194,6 +235,18 @@
               <li><strong>Keeping today's checklist visible</strong><p>Pin a task board to the corner of your screen and check items off as you go.</p></li>
               <li><strong>Saving quotes, tables &amp; slides</strong><p>Clip text with ⌃⌥⌘C or capture unselectable slides and tables with ⌃⌥⌘S, then search words inside the image later.</p></li>
               <li><strong>Moving between iPhone, Mac &amp; Obsidian</strong><p>Add a quick task from the iPhone widget on the go and continue on Mac, Apple Reminders, or your local Markdown folder.</p></li>
+            </ul>
+          </div>
+        </section>
+        <section class="band" id="faq">
+          <div class="band-inner" data-rise>
+            <span class="band-label">FAQ</span>
+            <h2 class="band-title">Frequently asked questions</h2>
+            <ul class="cases" data-rise-group>
+              <li><strong>Can I capture a note or task without breaking my flow?</strong><p>Yes. On Mac, double-press Control for a Quick Note or Option for a Quick Task to open the capture bar right over your current screen. Press ⌘Enter to save and stay right in the window you were working in.</p></li>
+              <li><strong>Can it capture text from non-selectable parts of my screen?</strong><p>Yes. Press ⌃⌥⌘S on Mac to drag-capture any screen region and extract its text on-device via OCR while keeping the cropped image attached. You can also capture selected text with ⌃⌥⌘C.</p></li>
+              <li><strong>Does it work with Apple Calendar, Google Calendar, and Obsidian?</strong><p>Yes. With Pro, you can sync with Apple Reminders, Apple Calendar, and Google Calendar. On Mac, local folder sync saves notes and tasks as Markdown (.md) files so tools like Obsidian can read them directly.</p></li>
+              <li><strong>What is free, and what does Pro include?</strong><p>Quick note/task capture, OCR screen clipping, pinned boards on top, Command Palette, all themes, and plain-text/Markdown sharing are free. Pro (monthly, yearly, or one-time purchase) unlocks iCloud and encrypted Google Drive sync, Reminders/Calendar/Mac Markdown folder sync, on-device voice capture, and related semantic search.</p></li>
             </ul>
           </div>
         </section>

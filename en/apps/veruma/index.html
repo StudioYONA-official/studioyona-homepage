@@ -25,15 +25,80 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Veruma",
-      "operatingSystem": "iOS",
-      "applicationCategory": "PhotographyApplication",
-      "url": "https://www.studioyona.co.kr/en/apps/veruma/",
-      "image": "https://www.studioyona.co.kr/assets/app-icons/veruma.png",
-      "publisher": { "@type": "Organization", "name": "Studio YONA" },
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "sameAs": ["https://apps.apple.com/us/app/veruma/id6781758851"]
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Veruma",
+          "operatingSystem": "iOS",
+          "applicationCategory": "PhotographyApplication",
+          "url": "https://www.studioyona.co.kr/en/apps/veruma/",
+          "image": "https://www.studioyona.co.kr/assets/app-icons/veruma.png",
+          "publisher": { "@type": "Organization", "name": "Studio YONA" },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "sameAs": ["https://apps.apple.com/us/app/veruma/id6781758851"]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How is Veruma different from the built-in iPhone Camera?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard camera apps often boost shadows and oversharpen textures right after you press the shutter. Veruma skips post-shutter enhancement and saves photos and HEVC videos straight from the live viewfinder, keeping the colors, exposure, aspect ratio (4:3, 3:2, 1:1, 16:9), and front-camera mirror setting you saw on screen."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What filters are included, and can I switch quickly between my favorites?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Veruma offers five filter wings: Gallery painting tones (such as Fresco and Gold Leaf), Film, Retro, Old Phone (3GS, 6S, XS), and FX special effects. Each filter supports a live Strength slider plus Mist and Soft halation switches. You can reorder or hide filters, star any number of Favorites, and turn on Favorites-only view to swipe horizontally through just your go-to looks."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it support quick one-handed controls and Manual (M) mode?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Press and drag directly on the white balance (K), aspect ratio, exposure (EV), or zoom buttons to adjust values with tactile haptics without opening nested menus. Switch to M mode for direct control over shutter speed, ISO, and manual focus with live focus peaking."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do the 64 classic painting shutter buttons work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can set 64 classic paintings, including Van Gogh's The Starry Night, Monet's Water Lilies, Klimt's The Kiss, and Hokusai's Great Wave, as your shutter button, rotating in order, switching at random, or staying fixed on one favorite."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I launch it quickly or add a film date stamp?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Launch Veruma straight from iOS Control Center or the Lock Screen for free, add a classic film-style date stamp to still photos, and choose between the built-in mic and connected external microphones for video. On an unfolded iPhone Duo, you can pick filters right beside the live preview."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I try Pro filters before paying, and when does a watermark appear?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Original and 7 free filters shoot watermark-free, and you can also try any Pro filter for free with a small top-center watermark before deciding to upgrade. Veruma Pro removes the watermark. There is no sign-up, cloud upload, ad network, or tracking."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between Free and Veruma Pro?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Free includes preview-true capture, Original and 7 free filters without watermarks, core painting shutters, and Control Center quick launch. Veruma Pro unlocks the full 5-wing filter catalog watermark-free, all 64 painting shutters, 4K preview capture, and alternate app icons via monthly/yearly subscription or a one-time purchase."
+              }
+            }
+          ]
+        }
+      ]
     }
   </script>
   <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
@@ -94,7 +159,7 @@
         <p class="band-lede">Veruma records both still photos and HEVC videos straight from the live filtered viewfinder stream without running post-shutter auto-enhancement. Your chosen aspect ratio (4:3, 3:2, 1:1, 16:9), front-camera mirror setting, and filter grain or halation are saved just as they appeared on screen.</p>
         <ul class="facts" data-rise-group>
           <li><b>True to preview</b><span>Saves the exact colors, crop (4:3, 3:2, 1:1, 16:9), and selfie mirror state shown on screen</span></li>
-          <li><b>Painting &amp; film tones</b><span>Fresco, Gold Leaf, Fuji-inspired, retro film, and vintage digicam looks with live Strength, Mist, and Soft controls</span></li>
+          <li><b>Painting &amp; film tones</b><span>Five filter wings (Gallery, Film, Retro, Old Phone, and FX) with a live Strength slider plus Mist and Soft switches</span></li>
           <li><b>64 art shutters</b><span>Shoot with 64 classic paintings by Van Gogh, Monet, Klimt, and Hokusai in Sequential, Random, or Fixed mode</span></li>
         </ul>
       </div>
@@ -130,8 +195,8 @@
             <article class="scene-step">
               <span class="scene-index">03</span>
               <img src="/assets/screenshots/veruma/en-03-filter.jpg" alt="Veruma capture screen with the Fresco painting filter applied" width="646" height="1400" />
-              <h3>Painting, film &amp; retro filters with live sliders</h3>
-              <p>Explore collections ranging from Fresco and Gold Leaf painting tones to Fuji-inspired color curves, retro film grain, and early-smartphone (3GS-style) textures. Pin up to 8 favorite filters to your personal rail to switch with a horizontal swipe, and fine-tune filter Strength, Mist, and Soft halation live.</p>
+              <h3>Painting, film, retro &amp; FX filters with live controls</h3>
+              <p>Explore five filter wings ranging from Fresco and Gold Leaf painting tones to film, retro, Old Phone (3GS, 6S, XS), and FX looks. Reorder or hide filters, star your favorites, turn on Favorites-only view for quick horizontal swiping, and tune each filter with a live Strength slider plus Mist and Soft switches.</p>
             </article>
             <article class="scene-step">
               <span class="scene-index">04</span>
@@ -154,7 +219,7 @@
             <ul class="cases" data-rise-group>
               <li><strong>Direct-drag adjustments &amp; Manual (M) mode</strong><p>Press and drag directly on the white balance, aspect ratio, EV, or zoom buttons to change values with tactile haptics, without opening a pop-up dial. Switch to M mode for direct control over shutter speed, ISO, and manual focus with live focus peaking.</p></li>
               <li><strong>Film date stamp, external mic option &amp; free Control Center launch</strong><p>Imprint a classic film-style date stamp onto still photos, opt into connected external microphones for video recording, and launch Veruma straight from iOS Control Center or the Lock Screen for free.</p></li>
-              <li><strong>Veruma Pro (flexible subscription or one-time purchase)</strong><p>Shoot watermark-free with core filters and painting shutters for free. Upgrade to Veruma Pro to unlock the full catalog of painting, film, and retro filters, all 64 art shutters, 4K preview capture, and alternate app icons via monthly/yearly subscription or a one-time purchase.</p></li>
+              <li><strong>Veruma Pro (flexible subscription or one-time purchase)</strong><p>Shoot watermark-free with Original, 7 free filters, and core painting shutters, or try any Pro filter for free with a small top watermark before upgrading. Veruma Pro unlocks all 5 filter wings watermark-free, all 64 art shutters, 4K preview capture, and alternate app icons via monthly/yearly subscription or a one-time purchase.</p></li>
             </ul>
           </div>
           <div class="split-media"><img src="/assets/screenshots/veruma/en-01-capture.jpg" alt="Veruma capture screen" loading="lazy" width="646" height="1400" /></div>
@@ -170,7 +235,23 @@
           <li><strong>Sunsets &amp; backlit scenes</strong><p>Keep natural evening sky gradients and gentle silhouettes without aggressive HDR brightening flattening the mood.</p></li>
           <li><strong>Exhibitions, cafés &amp; dim interiors</strong><p>Preserve deep shadows and warm indoor lighting as they actually look in the room.</p></li>
           <li><strong>Portraits &amp; mirror selfies</strong><p>Capture natural skin textures and your exact mirror framing with subtle Mist or Soft halation and zero post-shutter oversharpening.</p></li>
-          <li><strong>Everyday walks &amp; travel logs</strong><p>Open straight from Control Center and swipe across your personal 8-filter rail to shoot matching photos and videos on the spot.</p></li>
+          <li><strong>Everyday walks &amp; travel logs</strong><p>Open straight from Control Center and swipe across your Favorites-only filter view to shoot matching photos and videos on the spot.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="faq">
+      <div class="band-inner" data-rise>
+        <span class="band-label">FAQ</span>
+        <h2 class="band-title">Frequently asked questions</h2>
+        <ul class="cases" data-rise-group>
+          <li><strong>How is Veruma different from the built-in iPhone Camera?</strong><p>Standard camera apps often boost shadows and oversharpen textures right after you press the shutter. Veruma skips post-shutter enhancement and saves photos and HEVC videos straight from the live viewfinder, keeping the colors, exposure, aspect ratio (4:3, 3:2, 1:1, 16:9), and front-camera mirror setting you saw on screen.</p></li>
+          <li><strong>What filters are included, and can I switch quickly between my favorites?</strong><p>Veruma offers five filter wings: Gallery painting tones (such as Fresco and Gold Leaf), Film, Retro, Old Phone (3GS, 6S, XS), and FX special effects. Each filter supports a live Strength slider plus Mist and Soft halation switches. You can reorder or hide filters, star any number of Favorites, and turn on Favorites-only view to swipe horizontally through just your go-to looks.</p></li>
+          <li><strong>Does it support quick one-handed controls and Manual (M) mode?</strong><p>Yes. Press and drag directly on the white balance (K), aspect ratio, exposure (EV), or zoom buttons to adjust values with tactile haptics without opening nested menus. Switch to M mode for direct control over shutter speed, ISO, and manual focus with live focus peaking.</p></li>
+          <li><strong>How do the 64 classic painting shutter buttons work?</strong><p>You can set 64 classic paintings, including Van Gogh's <em>The Starry Night</em>, Monet's <em>Water Lilies</em>, Klimt's <em>The Kiss</em>, and Hokusai's <em>Great Wave</em>, as your shutter button, rotating in order, switching at random, or staying fixed on one favorite.</p></li>
+          <li><strong>Can I launch it quickly or add a film date stamp?</strong><p>Yes. Launch Veruma straight from iOS Control Center or the Lock Screen for free, add a classic film-style date stamp to still photos, and choose between the built-in mic and connected external microphones for video. On an unfolded iPhone Duo, you can pick filters right beside the live preview.</p></li>
+          <li><strong>Can I try Pro filters before paying, and when does a watermark appear?</strong><p>Yes. Original and 7 free filters shoot watermark-free, and you can also try any Pro filter for free with a small top-center watermark before deciding to upgrade. Veruma Pro removes the watermark. There is no sign-up, cloud upload, ad network, or tracking.</p></li>
+          <li><strong>What is the difference between Free and Veruma Pro?</strong><p>Free includes preview-true capture, Original and 7 free filters without watermarks, core painting shutters, and Control Center quick launch. Veruma Pro unlocks the full 5-wing filter catalog watermark-free, all 64 painting shutters, 4K preview capture, and alternate app icons via monthly/yearly subscription or a one-time purchase.</p></li>
         </ul>
       </div>
     </section>

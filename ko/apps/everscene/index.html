@@ -25,18 +25,83 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "영리하다 - 영상을 정리하다",
-      "alternateName": "EverScene",
-      "operatingSystem": "iOS, macOS, Android",
-      "applicationCategory": "UtilitiesApplication",
-      "url": "https://www.studioyona.co.kr/ko/apps/everscene/",
-      "image": "https://www.studioyona.co.kr/assets/app-icons/everscene.png",
-      "publisher": { "@type": "Organization", "name": "Studio YONA" },
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-      "sameAs": [
-        "https://apps.apple.com/kr/app/%EC%98%81%EB%A6%AC%ED%95%98%EB%8B%A4-%EC%98%81%EC%83%81%EC%9D%84-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8B%A4/id6822711834",
-        "https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&hl=ko"
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "영리하다 - 영상을 정리하다",
+          "alternateName": "EverScene",
+          "operatingSystem": "iOS, macOS, Android",
+          "applicationCategory": "UtilitiesApplication",
+          "url": "https://www.studioyona.co.kr/ko/apps/everscene/",
+          "image": "https://www.studioyona.co.kr/assets/app-icons/everscene.png",
+          "publisher": { "@type": "Organization", "name": "Studio YONA" },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+          "sameAs": [
+            "https://apps.apple.com/kr/app/%EC%98%81%EB%A6%AC%ED%95%98%EB%8B%A4-%EC%98%81%EC%83%81%EC%9D%84-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8B%A4/id6822711834",
+            "https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&hl=ko"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "용량이 당장 부족한데, 수천 개 동영상 중 어디서부터 정리해야 빠르나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "‘큰 용량순’으로 정렬하면 기가바이트 단위로 차지하는 무거운 영상부터 바로 비울 수 있습니다. 평소에는 연·월·날짜 범위나 특정 앨범만 골라 정리할 수 있고, 영상을 보며 위로 밀면 삭제 후보, 아래로 밀면 남기기, 왼쪽으로 넘기면 고민됨으로 바로 분류됩니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "긴 영상을 다 틀어 보지 않고 소리 없이 내용을 확인할 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 최대 10배속 무음 재생과 5초 간격 썸네일 격자(한눈에), 기기 안에서 돌아가는 한국어·영어 말소리 자막(지원 기기·OS 환경)을 지원합니다. 지하철이나 조용한 공간에서도 소리를 켜지 않고 영상 내용과 대화를 금방 훑어볼 수 있습니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "동영상 전체를 지우긴 아까울 때, 필요한 몇 초만 남길 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. 양쪽 손잡이로 남길 구간만 지정하면 예상 파일 크기가 미리 표시됩니다. ‘클립 저장 후 원본 정리’를 누르면 필요한 장면만 새 클립으로 저장되고, 무거운 원본은 삭제 후보로 넘어갑니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "비슷하게 여러 번 찍은 영상이나 외장 SSD·SD 카드 영상도 정리할 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네. iPhone·Android에서는 비슷한 영상을 2개 나란히 비교할 수 있고, Mac에서는 최대 4개까지 동시에 틀어 베스트 컷만 남길 수 있습니다. Mac에서는 사진 보관함뿐 아니라 Finder 폴더, 외장 SSD, SD 카드 영상도 한 창에서 정리하며 드라이브를 뺐다가 다시 꽂아도 이전 분류가 유지됩니다. 방향키, 트랙패드 스와이프, ⌘Z 되돌리기도 지원합니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "삭제했는데 저장공간이 바로 안 늘어나면 어떡하죠? 실수로 지운 영상도 복구되나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "삭제 후보에 모아 둔 영상은 한 번 더 확인한 뒤 삭제됩니다. 기기 사진 보관함이나 Mac 기본 저장소에서는 ‘최근 삭제된 항목’ 또는 휴지통으로 이동하므로 복구할 수 있고, 실제 저장공간을 바로 확보하려면 최근 삭제된 항목(휴지통)까지 비워 주셔야 합니다. 다만 외장·네트워크 드라이브 등 일부 저장소에서는 휴지통을 거치지 않을 수 있으니 확인 후 진행해 주세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "iCloud에만 있는 영상도 정리할 수 있나요? 내 영상이 서버로 올라가진 않나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "원본이 iCloud에만 있는 영상은 ‘내려받아 재생’을 눌러 기기로 받아서 확인할 수 있습니다(이때 데이터가 사용될 수 있습니다). 회원가입이나 외부 서버 업로드는 없으며, 모든 영상 확인과 말소리 자막 변환은 기기 안에서 처리됩니다(자막은 지원 기기·언어 환경에서 첫 사용 시 언어 모델을 내려받습니다)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "무료로 어디까지 쓸 수 있고, Pro는 구독인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "처음 30개 영상은 무료로 정리할 수 있고, 이후에는 하루 5개씩 무료 횟수가 지급됩니다. 영리하다 Pro는 월 구독이 없는 1회 구매 상품입니다. iPhone과 Mac은 같은 Apple 계정으로 추가 결제 없이 함께 쓰며, Android(Google Play)는 별도 구매 후 같은 Google 계정으로 복원할 수 있습니다."
+              }
+            }
+          ]
+        }
       ]
     }
   </script>
@@ -118,6 +183,22 @@
     </section>
 
     <section class="band band-dark"><div class="band-inner"><div class="scene"><div class="scene-pin"><span class="band-label">사용 화면</span><h2 class="band-title">세 단계로 끝내는 동영상 정리</h2><ol class="scene-rail"><li><span>보면서 바로 분류</span></li><li><span>한눈에 장면 파악</span></li><li><span>구간 저장 후 원본 정리</span></li></ol></div><div class="scene-steps"><article class="scene-step"><span class="scene-index">01</span><img src="/assets/screenshots/everscene/ko-01-review.jpg" alt="영리하다 — 영상을 재생하며 삭제 후보·남기기·고민됨을 고르는 화면" loading="lazy" width="644" height="1400" /><h3>10배속 무음 재생과 말소리 자막</h3><p>하단 타임라인과 최대 10배속 재생, 말소리 자막으로 내용을 빠르게 확인하고 스와이프나 방향키 하나로 삭제 후보·남기기·고민됨을 분류합니다.</p></article><article class="scene-step"><span class="scene-index">02</span><img src="/assets/screenshots/everscene/ko-03-overview.jpg" alt="영리하다 — 한눈에 기능으로 영상을 5초 간격 썸네일 격자로 펼쳐 보는 화면" loading="lazy" width="644" height="1400" /><h3>5초 간격 썸네일 격자(한눈에)</h3><p>처음부터 끝까지 재생해 볼 필요 없이 전체 장면을 격자로 펼쳐 보고, 원하는 장면을 눌러 그 위치부터 바로 확인하거나 남기기·삭제 후보로 지정합니다.</p></article><article class="scene-step"><span class="scene-index">03</span><img src="/assets/screenshots/everscene/ko-05-trim.jpg" alt="영리하다 — 필요한 구간만 골라 클립 저장 후 원본 정리를 선택하는 화면" loading="lazy" width="644" height="1400" /><h3>클립 저장 후 원본 정리</h3><p>양쪽 손잡이로 필요한 구간만 지정해 예상 파일 크기를 확인한 뒤, ‘클립 저장 후 원본 정리’를 눌러 새 클립은 남기고 원본은 삭제 후보로 넘깁니다.</p></article></div></div></div></section>
+
+    <section class="band" id="faq">
+      <div class="band-inner" data-rise>
+        <span class="band-label">FAQ</span>
+        <h2 class="band-title">자주 묻는 질문</h2>
+        <ul class="cases" data-rise-group>
+          <li><strong>용량이 당장 부족한데, 수천 개 동영상 중 어디서부터 정리해야 빠르나요?</strong><p>‘큰 용량순’으로 정렬하면 기가바이트 단위로 차지하는 무거운 영상부터 바로 비울 수 있습니다. 평소에는 연·월·날짜 범위나 특정 앨범만 골라 정리할 수 있고, 영상을 보며 위로 밀면 삭제 후보, 아래로 밀면 남기기, 왼쪽으로 넘기면 고민됨으로 바로 분류됩니다.</p></li>
+          <li><strong>긴 영상을 다 틀어 보지 않고 소리 없이 내용을 확인할 수 있나요?</strong><p>네. 최대 10배속 무음 재생과 5초 간격 썸네일 격자(한눈에), 기기 안에서 돌아가는 한국어·영어 말소리 자막(지원 기기·OS 환경)을 지원합니다. 지하철이나 조용한 공간에서도 소리를 켜지 않고 영상 내용과 대화를 금방 훑어볼 수 있습니다.</p></li>
+          <li><strong>동영상 전체를 지우긴 아까울 때, 필요한 몇 초만 남길 수 있나요?</strong><p>네. 양쪽 손잡이로 남길 구간만 지정하면 예상 파일 크기가 미리 표시됩니다. ‘클립 저장 후 원본 정리’를 누르면 필요한 장면만 새 클립으로 저장되고, 무거운 원본은 삭제 후보로 넘어갑니다.</p></li>
+          <li><strong>비슷하게 여러 번 찍은 영상이나 외장 SSD·SD 카드 영상도 정리할 수 있나요?</strong><p>네. iPhone·Android에서는 비슷한 영상을 2개 나란히 비교할 수 있고, Mac에서는 최대 4개까지 동시에 틀어 베스트 컷만 남길 수 있습니다. Mac에서는 사진 보관함뿐 아니라 Finder 폴더, 외장 SSD, SD 카드 영상도 한 창에서 정리하며 드라이브를 뺐다가 다시 꽂아도 이전 분류가 유지됩니다. 방향키, 트랙패드 스와이프, ⌘Z 되돌리기도 지원합니다.</p></li>
+          <li><strong>삭제했는데 저장공간이 바로 안 늘어나면 어떡하죠? 실수로 지운 영상도 복구되나요?</strong><p>삭제 후보에 모아 둔 영상은 한 번 더 확인한 뒤 삭제됩니다. 기기 사진 보관함이나 Mac 기본 저장소에서는 ‘최근 삭제된 항목’ 또는 휴지통으로 이동하므로 복구할 수 있고, 실제 저장공간을 바로 확보하려면 최근 삭제된 항목(휴지통)까지 비워 주셔야 합니다. 다만 외장·네트워크 드라이브 등 일부 저장소에서는 휴지통을 거치지 않을 수 있으니 확인 후 진행해 주세요.</p></li>
+          <li><strong>iCloud에만 있는 영상도 정리할 수 있나요? 내 영상이 서버로 올라가진 않나요?</strong><p>원본이 iCloud에만 있는 영상은 ‘내려받아 재생’을 눌러 기기로 받아서 확인할 수 있습니다(이때 데이터가 사용될 수 있습니다). 회원가입이나 외부 서버 업로드는 없으며, 모든 영상 확인과 말소리 자막 변환은 기기 안에서 처리됩니다(자막은 지원 기기·언어 환경에서 첫 사용 시 언어 모델을 내려받습니다).</p></li>
+          <li><strong>무료로 어디까지 쓸 수 있고, Pro는 구독인가요?</strong><p>처음 30개 영상은 무료로 정리할 수 있고, 이후에는 하루 5개씩 무료 횟수가 지급됩니다. 영리하다 Pro는 월 구독이 없는 1회 구매 상품입니다. iPhone과 Mac은 같은 Apple 계정으로 추가 결제 없이 함께 쓰며, Android(Google Play)는 별도 구매 후 같은 Google 계정으로 복원할 수 있습니다.</p></li>
+        </ul>
+      </div>
+    </section>
 
     <section class="band band-dark">
       <div class="band-inner" data-rise>

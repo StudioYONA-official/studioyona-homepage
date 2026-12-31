@@ -25,17 +25,82 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "EverScene - Video Cleanup",
-      "operatingSystem": "iOS, macOS, Android",
-      "applicationCategory": "UtilitiesApplication",
-      "url": "https://www.studioyona.co.kr/en/apps/everscene/",
-      "image": "https://www.studioyona.co.kr/assets/app-icons/everscene.png",
-      "publisher": { "@type": "Organization", "name": "Studio YONA" },
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "sameAs": [
-        "https://apps.apple.com/us/app/everscene-video-cleanup/id6822711834",
-        "https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&hl=en"
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "EverScene - Video Cleanup",
+          "operatingSystem": "iOS, macOS, Android",
+          "applicationCategory": "UtilitiesApplication",
+          "url": "https://www.studioyona.co.kr/en/apps/everscene/",
+          "image": "https://www.studioyona.co.kr/assets/app-icons/everscene.png",
+          "publisher": { "@type": "Organization", "name": "Studio YONA" },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "sameAs": [
+            "https://apps.apple.com/us/app/everscene-video-cleanup/id6822711834",
+            "https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&hl=en"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "My storage is almost full—where should I start when I have thousands of videos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sort largest-first to clear multi-gigabyte videos right away. For routine cleanup, filter by year, month, custom date range, or a specific album. While watching, swipe up for Delete Candidate, down for Keep, or left for Later."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I check what is inside long videos without turning on sound?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. EverScene offers up to 10× silent playback, a 5-second interval thumbnail grid (Overview), and on-device Korean/English speech subtitles on supported devices and OS versions, so you can scan scenes and dialogue even in quiet places."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I keep just the few seconds worth saving instead of deleting the whole video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Drag the trim handles to select the highlight, preview the estimated clip size, and tap Save Clip & Clean Up Original to save a standalone clip and move the heavy original to Delete Candidates."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I compare similar takes or clean up videos on external SSDs and SD cards?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Compare 2 videos side by side on iPhone and Android, or play up to 4 nearby videos at once on Mac to pick the best take. On Mac, you can clean up your Photos library, Finder folders, external SSDs, and SD cards in one window, with sorting progress preserved even after unplugging and reconnecting a drive, plus arrow keys, trackpad swipes, and ⌘Z undo."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why didn't my storage free up right away, and can deleted videos be recovered?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Items stay in Delete Candidates until you confirm. In your device's photo library or local Mac storage, confirmed videos move to Recently Deleted or Trash so you can recover them, and emptying Recently Deleted or Trash frees up space right away. Some external or network drives may delete files directly without Trash, so review candidates carefully first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it work with iCloud-only videos, and is anything uploaded to a server?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For iCloud-only videos, tap Download & Play to load them onto your device (mobile data may apply). There is no account or cloud upload; playback and speech subtitles run directly on your device (where supported, speech subtitles download a language model on first use)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is included for free, and is EverScene Pro a subscription?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Your first 30 videos are free, followed by 5 free videos every day. EverScene Pro is a one-time purchase with no subscription. One Apple purchase works on both iPhone and Mac under the same Apple Account, while Android (Google Play) is purchased and restored separately under your Google account."
+              }
+            }
+          ]
+        }
       ]
     }
   </script>
@@ -117,6 +182,22 @@
     </section>
 
     <section class="band band-dark"><div class="band-inner"><div class="scene"><div class="scene-pin"><span class="band-label">How it works</span><h2 class="band-title">Three-step video cleanup</h2><ol class="scene-rail"><li><span>Skim &amp; sort fast</span></li><li><span>Scan all scenes at once</span></li><li><span>Save clip &amp; clear original</span></li></ol></div><div class="scene-steps"><article class="scene-step"><span class="scene-index">01</span><img src="/assets/screenshots/everscene/en-01-review.jpg" alt="EverScene — reviewing a video with timeline strip, 10× speed, and speech subtitle controls" loading="lazy" width="644" height="1400" /><h3>10× silent playback &amp; speech subtitles</h3><p>Scrub the bottom frame strip or watch at up to 10× speed with speech subtitles, then swipe or press an arrow key to mark Delete Candidate, Keep, or Later.</p></article><article class="scene-step"><span class="scene-index">02</span><img src="/assets/screenshots/everscene/en-03-overview.jpg" alt="EverScene — Overview screen showing 5-second interval thumbnails across a full video" loading="lazy" width="644" height="1400" /><h3>5-second thumbnail grid (Overview)</h3><p>Expand any long video into timestamped thumbnails to see every scene at a glance, tap a frame to play from that point, and mark Keep or Delete Candidate right from the grid.</p></article><article class="scene-step"><span class="scene-index">03</span><img src="/assets/screenshots/everscene/en-05-trim.jpg" alt="EverScene — Save Clip screen trimming a range with estimated file size and Save Clip &amp; Clean Up Original button" loading="lazy" width="644" height="1400" /><h3>Save Clip &amp; Clean Up Original</h3><p>Drag the trim handles to select the section worth keeping, check the estimated file size, and tap Save Clip &amp; Clean Up Original to save a standalone clip and move the heavy original to Delete Candidates.</p></article></div></div></div></section>
+
+    <section class="band" id="faq">
+      <div class="band-inner" data-rise>
+        <span class="band-label">FAQ</span>
+        <h2 class="band-title">Frequently asked questions</h2>
+        <ul class="cases" data-rise-group>
+          <li><strong>My storage is almost full—where should I start when I have thousands of videos?</strong><p>Sort largest-first to clear multi-gigabyte videos right away. For routine cleanup, filter by year, month, custom date range, or a specific album. While watching, swipe up for Delete Candidate, down for Keep, or left for Later.</p></li>
+          <li><strong>Can I check what is inside long videos without turning on sound?</strong><p>Yes. EverScene offers up to 10× silent playback, a 5-second interval thumbnail grid (Overview), and on-device Korean/English speech subtitles on supported devices and OS versions, so you can scan scenes and dialogue even in quiet places.</p></li>
+          <li><strong>Can I keep just the few seconds worth saving instead of deleting the whole video?</strong><p>Yes. Drag the trim handles to select the highlight, preview the estimated clip size, and tap Save Clip &amp; Clean Up Original to save a standalone clip and move the heavy original to Delete Candidates.</p></li>
+          <li><strong>Can I compare similar takes or clean up videos on external SSDs and SD cards?</strong><p>Yes. Compare 2 videos side by side on iPhone and Android, or play up to 4 nearby videos at once on Mac to pick the best take. On Mac, you can clean up your Photos library, Finder folders, external SSDs, and SD cards in one window, with sorting progress preserved even after unplugging and reconnecting a drive, plus arrow keys, trackpad swipes, and ⌘Z undo.</p></li>
+          <li><strong>Why didn't my storage free up right away, and can deleted videos be recovered?</strong><p>Items stay in Delete Candidates until you confirm. In your device's photo library or local Mac storage, confirmed videos move to Recently Deleted or Trash so you can recover them, and emptying Recently Deleted or Trash frees up space right away. Some external or network drives may delete files directly without Trash, so review candidates carefully first.</p></li>
+          <li><strong>Does it work with iCloud-only videos, and is anything uploaded to a server?</strong><p>For iCloud-only videos, tap Download &amp; Play to load them onto your device (mobile data may apply). There is no account or cloud upload; playback and speech subtitles run directly on your device (where supported, speech subtitles download a language model on first use).</p></li>
+          <li><strong>What is included for free, and is EverScene Pro a subscription?</strong><p>Your first 30 videos are free, followed by 5 free videos every day. EverScene Pro is a one-time purchase with no subscription. One Apple purchase works on both iPhone and Mac under the same Apple Account, while Android (Google Play) is purchased and restored separately under your Google account.</p></li>
+        </ul>
+      </div>
+    </section>
 
     <section class="band band-dark">
       <div class="band-inner" data-rise>
