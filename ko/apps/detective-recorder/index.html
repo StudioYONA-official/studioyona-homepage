@@ -28,15 +28,56 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "탐정의 녹음기",
-        "alternateName": "Detective's Recorder",
-        "operatingSystem": "iOS, iPadOS, macOS",
-        "applicationCategory": "ProductivityApplication",
-        "url": "https://www.studioyona.co.kr/ko/apps/detective-recorder/",
-        "image": "https://www.studioyona.co.kr/assets/app-icons/detective-recorder-512.png",
-        "publisher": { "@type": "Organization", "name": "Studio YONA" },
-        "sameAs": ["https://apps.apple.com/us/app/detective-recorder/id6771743543"]
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "탐정의 녹음기",
+            "alternateName": "Detective's Recorder",
+            "operatingSystem": "iOS, iPadOS, macOS",
+            "applicationCategory": "ProductivityApplication",
+            "url": "https://www.studioyona.co.kr/ko/apps/detective-recorder/",
+            "image": "https://www.studioyona.co.kr/assets/app-icons/detective-recorder-512.png",
+            "publisher": { "@type": "Organization", "name": "Studio YONA" },
+            "sameAs": ["https://apps.apple.com/us/app/detective-recorder/id6771743543"]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "녹음 파일이나 변환된 텍스트가 외부 서버로 전송되나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "아니요. 음성과 텍스트 변환은 모두 기기 안에서 처리되며 외부 전사 서버로 전송되지 않습니다. 원하실 때만 개인 iCloud로 iPhone·iPad·Mac 간에 동기화할 수 있습니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "월 구독료나 녹음 시간 제한이 있나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "아니요. 월 구독이나 광고, 분 단위 사용 제한이 없는 1회 유료 구매 앱입니다. 한 번 구매하면 추가 결제 없이 iPhone·iPad·Mac에서 이용할 수 있습니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "길게 녹음하다가 앱이 갑자기 꺼지면 파일이 날아가나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "녹음 중 5~30초 간격으로 구간별 임시 저장을 수행해, 예기치 않게 종료되더라도 다시 열면 직전 임시 저장 구간까지 복구할 수 있습니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "잠금화면에서 바로 녹음하거나 기존 파일에 이어서 녹음할 수 있나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "네. 잠금화면·홈 화면 위젯에서 자주 쓰는 카테고리를 눌러 바로 녹음을 시작할 수 있고, 쉬는 시간 뒤 기존 녹음 파일 뒤에 이어 녹음하거나 필요 없는 앞뒤 구간을 잘라낼 수 있습니다."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
     <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
@@ -199,6 +240,19 @@
               <li><strong>과목마다 쌓이는 강의와 세미나</strong><p>과목별로 카테고리를 만들어 두면 한 학기 녹음이 섞이지 않고, 시험 기간에 글자로 훑어보며 복습할 수 있습니다.</p></li>
               <li><strong>쉬었다 이어 녹음하거나 길게 녹음할 때</strong><p>쉬는 시간 뒤 기존 파일에 이어서 녹음하고, 중간 임시 저장 기능으로 긴 녹음 중에도 데이터 손실 위험을 줄입니다.</p></li>
               <li><strong>운전·이동 중 남기는 음성 메모</strong><p>위젯으로 녹음을 켜고 무음 자동정지를 써 두면, 말이 끝난 뒤 따로 버튼을 누르지 않아도 알아서 저장됩니다.</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="band" id="faq">
+          <div class="band-inner" data-rise>
+            <span class="band-label">FAQ</span>
+            <h2 class="band-title">자주 묻는 질문</h2>
+            <ul class="cases" data-rise-group>
+              <li><strong>녹음 파일이나 변환된 텍스트가 외부 서버로 전송되나요?</strong><p>아니요. 음성과 텍스트 변환은 모두 기기 안에서 처리되며 외부 전사 서버로 전송되지 않습니다. 원하실 때만 개인 iCloud로 iPhone·iPad·Mac 간에 동기화할 수 있습니다.</p></li>
+              <li><strong>월 구독료나 녹음 시간 제한이 있나요?</strong><p>아니요. 월 구독이나 광고, 분 단위 사용 제한이 없는 1회 유료 구매 앱입니다. 한 번 구매하면 추가 결제 없이 iPhone·iPad·Mac에서 이용할 수 있습니다.</p></li>
+              <li><strong>길게 녹음하다가 앱이 갑자기 꺼지면 파일이 날아가나요?</strong><p>녹음 중 5~30초 간격으로 구간별 임시 저장을 수행해, 예기치 않게 종료되더라도 다시 열면 직전 임시 저장 구간까지 복구할 수 있습니다.</p></li>
+              <li><strong>잠금화면에서 바로 녹음하거나 기존 파일에 이어서 녹음할 수 있나요?</strong><p>네. 잠금화면·홈 화면 위젯에서 자주 쓰는 카테고리를 눌러 바로 녹음을 시작할 수 있고, 쉬는 시간 뒤 기존 녹음 파일 뒤에 이어 녹음하거나 필요 없는 앞뒤 구간을 잘라낼 수 있습니다.</p></li>
             </ul>
           </div>
         </section>

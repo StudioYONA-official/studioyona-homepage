@@ -28,14 +28,55 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Peekaboo Cam",
-        "operatingSystem": "iOS, iPadOS",
-        "applicationCategory": "PhotographyApplication",
-        "url": "https://www.studioyona.co.kr/en/apps/peekaboo-cam/",
-        "image": "https://www.studioyona.co.kr/assets/app-icons/peekaboo-cam.png",
-        "publisher": { "@type": "Organization", "name": "Studio YONA" },
-        "sameAs": ["https://apps.apple.com/us/app/peekaboo-camera/id6771409573"]
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Peekaboo Cam",
+            "operatingSystem": "iOS, iPadOS",
+            "applicationCategory": "PhotographyApplication",
+            "url": "https://www.studioyona.co.kr/en/apps/peekaboo-cam/",
+            "image": "https://www.studioyona.co.kr/assets/app-icons/peekaboo-cam.png",
+            "publisher": { "@type": "Organization", "name": "Studio YONA" },
+            "sameAs": ["https://apps.apple.com/us/app/peekaboo-camera/id6771409573"]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Do the animated on-screen icons appear in saved photos or videos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. The visual cues beside the front lens only appear on screen while shooting and are never baked into your saved photos or videos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I play recorded family voices while recording video?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Press and hold the photo shutter for QuickTake video or switch to video mode, and trigger up to five recorded family voices while recording to capture genuine reactions."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does it work for young babies and pets too?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Peekaboo Cam includes a High-Contrast Black & White mode tailored for young infants alongside Color mode and five motion levels, and you can record favorite pet words like treat or walk to play in smart random order."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are there subscriptions, ads, or server uploads?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Peekaboo Cam is a one-time paid app with no subscriptions, ads, accounts, or external servers. Recorded voices and captured media stay on your device."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
     <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
@@ -198,6 +239,19 @@
               <li><strong>Solo parenting shots without a helper</strong><p>Let the app loop your recorded voice so you can hold the phone steady and focus on framing and timing.</p></li>
               <li><strong>Tripod family &amp; milestone timer photos</strong><p>Set a 3s or 10s timer and let the final-second visual boost and voice cue pull everyone's eyes to the lens at the exact moment of capture.</p></li>
               <li><strong>Dogs and cats that never sit still</strong><p>Play their favorite word (“treat”, “walk”) in smart random order right before tapping the shutter.</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="band" id="faq">
+          <div class="band-inner" data-rise>
+            <span class="band-label">FAQ</span>
+            <h2 class="band-title">Frequently asked questions</h2>
+            <ul class="cases" data-rise-group>
+              <li><strong>Do the animated on-screen icons appear in saved photos or videos?</strong><p>No. The visual cues beside the front lens only appear on screen while shooting and are never baked into your saved photos or videos.</p></li>
+              <li><strong>Can I play recorded family voices while recording video?</strong><p>Yes. Press and hold the photo shutter for QuickTake video or switch to video mode, and trigger up to five recorded family voices while recording to capture genuine reactions.</p></li>
+              <li><strong>Does it work for young babies and pets too?</strong><p>Yes. Peekaboo Cam includes a High-Contrast Black &amp; White mode tailored for young infants alongside Color mode and five motion levels, and you can record favorite pet words like “treat” or “walk” to play in smart random order.</p></li>
+              <li><strong>Are there subscriptions, ads, or server uploads?</strong><p>No. Peekaboo Cam is a one-time paid app with no subscriptions, ads, accounts, or external servers. Recorded voices and captured media stay on your device.</p></li>
             </ul>
           </div>
         </section>

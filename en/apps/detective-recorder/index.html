@@ -28,14 +28,55 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Detective's Recorder",
-        "operatingSystem": "iOS, iPadOS, macOS",
-        "applicationCategory": "ProductivityApplication",
-        "url": "https://www.studioyona.co.kr/en/apps/detective-recorder/",
-        "image": "https://www.studioyona.co.kr/assets/app-icons/detective-recorder-512.png",
-        "publisher": { "@type": "Organization", "name": "Studio YONA" },
-        "sameAs": ["https://apps.apple.com/us/app/detective-recorder/id6771743543"]
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Detective's Recorder",
+            "operatingSystem": "iOS, iPadOS, macOS",
+            "applicationCategory": "ProductivityApplication",
+            "url": "https://www.studioyona.co.kr/en/apps/detective-recorder/",
+            "image": "https://www.studioyona.co.kr/assets/app-icons/detective-recorder-512.png",
+            "publisher": { "@type": "Organization", "name": "Studio YONA" },
+            "sameAs": ["https://apps.apple.com/us/app/detective-recorder/id6771743543"]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Are my recordings or transcripts uploaded to external servers?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Audio and speech-to-text transcription run locally on your device without touching third-party transcription servers. Optional syncing across iPhone, iPad, and Mac uses your personal iCloud account."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is there a monthly subscription or recording minute cap?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Detective's Recorder is a one-time paid app with no monthly fees, minute caps, or ads, and works across iPhone, iPad, and Mac."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens if the app closes unexpectedly during a long recording?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Audio is checkpointed in segments every 5 to 30 seconds while recording, so you can recover up to the latest saved segment when you reopen the app."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I start recording from the Lock Screen or append to an existing file?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Launch directly into a favorite category from Lock Screen or Home Screen widgets, continue recording onto the end of an existing file after a break, and trim unwanted sections."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
     <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
@@ -198,6 +239,19 @@
               <li><strong>University lectures &amp; seminars</strong><p>Keep a full semester of recordings neatly separated by course and review the transcripts before exams.</p></li>
               <li><strong>Long sessions &amp; multi-part recordings</strong><p>Append to an existing recording after a break, and rely on 5–30 second segment checkpoints to protect multi-hour sessions.</p></li>
               <li><strong>Hands-free voice memos</strong><p>Start from a Lock Screen widget with silence auto-stop enabled so the recording saves automatically after you finish speaking.</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="band" id="faq">
+          <div class="band-inner" data-rise>
+            <span class="band-label">FAQ</span>
+            <h2 class="band-title">Frequently asked questions</h2>
+            <ul class="cases" data-rise-group>
+              <li><strong>Are my recordings or transcripts uploaded to external servers?</strong><p>No. Audio and speech-to-text transcription run locally on your device without touching third-party transcription servers. Optional syncing across iPhone, iPad, and Mac uses your personal iCloud account.</p></li>
+              <li><strong>Is there a monthly subscription or recording minute cap?</strong><p>No. Detective's Recorder is a one-time paid app with no monthly fees, minute caps, or ads, and works across iPhone, iPad, and Mac.</p></li>
+              <li><strong>What happens if the app closes unexpectedly during a long recording?</strong><p>Audio is checkpointed in segments every 5 to 30 seconds while recording, so you can recover up to the latest saved segment when you reopen the app.</p></li>
+              <li><strong>Can I start recording from the Lock Screen or append to an existing file?</strong><p>Yes. Launch directly into a favorite category from Lock Screen or Home Screen widgets, continue recording onto the end of an existing file after a break, and trim unwanted sections.</p></li>
             </ul>
           </div>
         </section>

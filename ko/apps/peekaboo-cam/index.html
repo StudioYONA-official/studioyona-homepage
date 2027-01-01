@@ -28,15 +28,56 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "까꿍캠",
-        "alternateName": "Peekaboo Cam",
-        "operatingSystem": "iOS, iPadOS",
-        "applicationCategory": "PhotographyApplication",
-        "url": "https://www.studioyona.co.kr/ko/apps/peekaboo-cam/",
-        "image": "https://www.studioyona.co.kr/assets/app-icons/peekaboo-cam.png",
-        "publisher": { "@type": "Organization", "name": "Studio YONA" },
-        "sameAs": ["https://apps.apple.com/us/app/peekaboo-camera/id6771409573"]
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "까꿍캠",
+            "alternateName": "Peekaboo Cam",
+            "operatingSystem": "iOS, iPadOS",
+            "applicationCategory": "PhotographyApplication",
+            "url": "https://www.studioyona.co.kr/ko/apps/peekaboo-cam/",
+            "image": "https://www.studioyona.co.kr/assets/app-icons/peekaboo-cam.png",
+            "publisher": { "@type": "Organization", "name": "Studio YONA" },
+            "sameAs": ["https://apps.apple.com/us/app/peekaboo-camera/id6771409573"]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "화면에 띄운 움직이는 아이콘이 찍힌 사진이나 영상에도 남나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "아니요. 전면 렌즈 옆 아이콘은 촬영할 때 시선을 끌기 위해 화면에만 보이며, 저장되는 사진과 동영상에는 아무 표시 없이 깨끗한 원본 그대로 저장됩니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "동영상을 찍는 중에도 녹음한 가족 목소리를 틀 수 있나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "네. 사진 모드에서 셔터를 길게 눌러 바로 동영상을 찍을 수 있고, 동영상 녹화 중에도 미리 녹음한 가족 목소리(최대 5개)를 재생해 아이나 반려동물이 돌아보는 순간을 담을 수 있습니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "어린 아기나 반려동물에게도 효과가 있나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "색보다 명암 대비에 먼저 반응하는 신생아·영아를 위한 흑백 고대비 모드와 컬러 모드, 5단계 움직임 강도를 지원합니다. 반려동물도 ‘간식’, ‘산책’처럼 반응이 좋은 단어를 녹음해 무작위 재생으로 시선을 모을 수 있습니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "구독이나 광고가 있나요? 녹음한 목소리가 서버로 올라가나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "아니요. 월 구독과 광고가 없는 1회 구매 앱입니다. 회원가입이나 외부 서버 전송 없이 녹음한 목소리와 촬영한 사진·영상 모두 기기 안에만 저장됩니다."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
     <link rel="stylesheet" href="/assets/site.css?v=20261008a" />
@@ -199,6 +240,19 @@
               <li><strong>혼자 아이 독사진을 찍을 때</strong><p>애칭이나 까꿍 소리를 반복 재생해 두고 두 손으로 흔들리지 않게 구도와 셔터만 챙깁니다.</p></li>
               <li><strong>삼각대로 찍는 백일·돌·가족 사진</strong><p>3초·10초 타이머 마지막 1초에 아이콘과 소리가 자동으로 강조되어 셔터 타이밍에 맞춰 시선을 모읍니다.</p></li>
               <li><strong>가만히 있지 않는 반려동물</strong><p>‘간식’, ‘산책’처럼 반응이 좋은 단어를 무작위로 들려주며 렌즈를 바라보는 순간을 잡습니다.</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="band" id="faq">
+          <div class="band-inner" data-rise>
+            <span class="band-label">FAQ</span>
+            <h2 class="band-title">자주 묻는 질문</h2>
+            <ul class="cases" data-rise-group>
+              <li><strong>화면에 띄운 움직이는 아이콘이 찍힌 사진이나 영상에도 남나요?</strong><p>아니요. 전면 렌즈 옆 아이콘은 촬영할 때 시선을 끌기 위해 화면에만 보이며, 저장되는 사진과 동영상에는 아무 표시 없이 깨끗한 원본 그대로 저장됩니다.</p></li>
+              <li><strong>동영상을 찍는 중에도 녹음한 가족 목소리를 틀 수 있나요?</strong><p>네. 사진 모드에서 셔터를 길게 눌러 바로 동영상을 찍을 수 있고, 동영상 녹화 중에도 미리 녹음한 가족 목소리(최대 5개)를 재생해 아이나 반려동물이 돌아보는 순간을 담을 수 있습니다.</p></li>
+              <li><strong>어린 아기나 반려동물에게도 효과가 있나요?</strong><p>색보다 명암 대비에 먼저 반응하는 신생아·영아를 위한 흑백 고대비 모드와 컬러 모드, 5단계 움직임 강도를 지원합니다. 반려동물도 ‘간식’, ‘산책’처럼 반응이 좋은 단어를 녹음해 무작위 재생으로 시선을 모을 수 있습니다.</p></li>
+              <li><strong>구독이나 광고가 있나요? 녹음한 목소리가 서버로 올라가나요?</strong><p>아니요. 월 구독과 광고가 없는 1회 구매 앱입니다. 회원가입이나 외부 서버 전송 없이 녹음한 목소리와 촬영한 사진·영상 모두 기기 안에만 저장됩니다.</p></li>
             </ul>
           </div>
         </section>
