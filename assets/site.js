@@ -97,6 +97,71 @@
 
   applyLanguage(getLanguage());
 
+  const isMobileDevice =
+    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (window.matchMedia &&
+      window.matchMedia("(pointer: coarse)").matches &&
+      window.innerWidth <= 1024);
+
+  if (!isMobileDevice) {
+    const copyText = (text) => {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise((resolve, reject) => {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy") ? resolve() : reject(new Error("copy failed"));
+        } catch (err) {
+          reject(err);
+        } finally {
+          document.body.removeChild(ta);
+        }
+      });
+    };
+
+    document
+      .querySelectorAll('a.hy-btn[href^="mailto:"], a.button[href^="mailto:"]')
+      .forEach((btn) => {
+        const rawHref = btn.getAttribute("href") || "";
+        const email = rawHref.replace(/^mailto:/i, "").split("?")[0].trim();
+        if (!email) return;
+
+        const block = btn.closest("[data-lang-block]");
+        const isEn =
+          (block && block.dataset.langBlock === "en") ||
+          (!block && document.documentElement.lang === "en");
+
+        const defaultLabel = isEn ? "Copy email" : "이메일 복사";
+        const copiedLabel = isEn ? "Copied!" : "이메일 복사됨";
+
+        btn.textContent = defaultLabel;
+        btn.setAttribute("title", email);
+
+        let resetTimer = null;
+        btn.addEventListener("click", (event) => {
+          event.preventDefault();
+          copyText(email)
+            .then(() => {
+              btn.textContent = copiedLabel;
+              window.clearTimeout(resetTimer);
+              resetTimer = window.setTimeout(() => {
+                btn.textContent = defaultLabel;
+              }, 2200);
+            })
+            .catch(() => {
+              window.location.href = rawHref;
+            });
+        });
+      });
+  }
+
   const notice = document.querySelector("[data-policy-notice]");
   if (notice) {
     const storageKey = `studio-yona-notice-dismissed:${notice.dataset.noticeKey || "default"}`;

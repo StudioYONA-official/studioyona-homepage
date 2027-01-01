@@ -3,7 +3,6 @@
 > Studio YONA (스튜디오 요나) is an independent app studio based in Seoul, South Korea, building practical, privacy-respecting consumer apps for iOS, iPadOS, macOS, Android, and Windows.
 
 - Website: https://www.studioyona.co.kr/
-- About: https://www.studioyona.co.kr/about/
 - Support: https://www.studioyona.co.kr/support/
 - Contact: studioyona.official@gmail.com
 - Sitemap: https://www.studioyona.co.kr/sitemap.xml
