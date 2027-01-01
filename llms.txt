@@ -1,0 +1,72 @@
+# Studio YONA
+
+> Studio YONA (스튜디오 요나) is an independent app studio based in Seoul, South Korea, building practical, privacy-respecting consumer apps for iOS, iPadOS, macOS, Android, and Windows.
+
+- Website: https://www.studioyona.co.kr/
+- About: https://www.studioyona.co.kr/about/
+- Support: https://www.studioyona.co.kr/support/
+- Contact: studioyona.official@gmail.com
+- Sitemap: https://www.studioyona.co.kr/sitemap.xml
+
+## Released Apps
+
+### EDSN Frame (어디서나 프레임)
+- Korean: https://www.studioyona.co.kr/ko/apps/edsn-frame/
+- English: https://www.studioyona.co.kr/en/apps/edsn-frame/
+- Platforms: iOS, iPadOS, macOS, Android
+- Pricing: Free unlimited shooting & Event/Store Mode; optional EDSN Frame Pro (monthly subscription or one-time purchase) and optional QR delivery credit packs
+- Summary: Photo booth & photo strip app supporting unlimited free 1, 2, 4, 6, and 9-cut shooting across 15 layouts, per-cut retakes, camera roll import, simultaneous photo and shoot-video export, custom My Frames, 10 UI languages, and a 4-step free Event/Store Mode (Frame, Photo Delivery, Admin PIN, Guest Preview) with QR code download links (valid 24 hours, up to 3 downloads) and direct printing.
+- Store links:
+  - App Store: https://apps.apple.com/us/app/edsn-frame/id6762376094
+  - Google Play: https://play.google.com/store/apps/details?id=kr.co.studioyona.edsnframe
+
+### EverScene (영리하다 - 영상을 정리하다)
+- Korean: https://www.studioyona.co.kr/ko/apps/everscene/
+- English: https://www.studioyona.co.kr/en/apps/everscene/
+- Platforms: iOS, macOS, Android
+- Pricing: First 30 videos free, then 5 free videos/day; one-time Pro purchase with no subscription (shared across iPhone & Mac via the same Apple Account; separate one-time Pro on Android Google Play)
+- Summary: On-device video storage cleanup app with up to 10x silent playback, 5-second interval thumbnail Overview grids, on-device Korean/English speech subtitles (on supported devices and OS versions), Save Clip & Clean Up Original with estimated file size preview, 2-step safe deletion, 2-video comparison on mobile, and Mac support for Photos library, Finder folders, external SSDs, SD cards, and 4-video side-by-side comparison. No account or cloud upload required.
+- Store links:
+  - App Store (iPhone & Mac): https://apps.apple.com/us/app/everscene-video-cleanup/id6822711834
+  - Google Play: https://play.google.com/store/apps/details?id=kr.co.studioyona.everscene&hl=en
+
+### Veruma
+- Korean: https://www.studioyona.co.kr/ko/apps/veruma/
+- English: https://www.studioyona.co.kr/en/apps/veruma/
+- Platforms: iPhone (iOS 18 or later)
+- Pricing: Free (Original + 7 free filters watermark-free, Control Center quick launch free; Pro filters can be tried with a watermark); Veruma Pro available via monthly/yearly subscription or one-time purchase
+- Summary: Preview-faithful iPhone camera that saves photos and HEVC videos straight from the live viewfinder without post-shutter auto-enhancement. Features 5 filter wings (Gallery painting tones such as Fresco and Gold Leaf, Film, Retro, Old Phone 3GS/6S/XS, and FX), live Strength slider and Mist/Soft switches, customizable Favorites-only horizontal swipe view, 64 classic painting shutter buttons, direct-drag controls, Manual (M) mode with shutter speed/ISO/focus peaking, film date stamp, external mic selection, and unfolded iPhone Duo layout. No account, ads, or tracking.
+- Store links:
+  - App Store: https://apps.apple.com/us/app/veruma/id6781758851
+
+### Spark Catcher
+- Korean: https://www.studioyona.co.kr/ko/apps/spark-catcher/
+- English: https://www.studioyona.co.kr/en/apps/spark-catcher/
+- Platforms: macOS, iOS, iPadOS, Windows, Android
+- Pricing: Free core capture, screen OCR, pinned boards, Command Palette, all themes, and plain-text/Markdown sharing; Pro available via monthly/yearly subscription or one-time purchase (14-day no-card free trial on Windows)
+- Summary: Instant note and task capture app. On Mac, double-press Control for Quick Note or Option for Quick Task without switching windows (save with Command+Enter), capture screen regions with on-device OCR (Control+Option+Command+S) or selected text (Control+Option+Command+C), and pin floating boards on top. Pro adds iCloud and encrypted Google Drive sync, Apple Reminders, Apple Calendar, Google Calendar, Mac local Markdown (.md) folder sync compatible with Obsidian, on-device voice capture, and related semantic search.
+- Store links:
+  - App Store: https://apps.apple.com/us/app/spark-catcher-notes-tasks/id6798179550
+
+### Detective's Recorder (탐정의 녹음기)
+- Korean: https://www.studioyona.co.kr/ko/apps/detective-recorder/
+- English: https://www.studioyona.co.kr/en/apps/detective-recorder/
+- Platforms: iPhone, iPad, Mac
+- Pricing: One-time paid app (no monthly subscription, minute caps, or ads)
+- Summary: Category-first voice recorder with one-tap Group > Category filing, on-device speech-to-text transcription (no third-party transcription servers), 5-30 second segment checkpoint recovery, Lock Screen and Home Screen widgets, append recording, trimming, silence auto-stop, and optional personal iCloud sync.
+- Store links:
+  - App Store: https://apps.apple.com/us/app/detective-recorder/id6771743543
+
+### Peekaboo Cam (까꿍캠)
+- Korean: https://www.studioyona.co.kr/ko/apps/peekaboo-cam/
+- English: https://www.studioyona.co.kr/en/apps/peekaboo-cam/
+- Platforms: iPhone, iPad
+- Pricing: One-time paid app (no subscription, ads, accounts, or servers)
+- Summary: Family and pet camera app that guides children and pets to look at the front camera lens using up to 5 recorded family voices (playable during both photos and video recording) and 5-level animated visual cues beside the lens (including High-Contrast Black & White for young infants and Color mode), while saving completely clean original photos and videos with zero overlays.
+- Store links:
+  - App Store: https://apps.apple.com/us/app/peekaboo-camera/id6771409573
+
+## Legal & Support
+- Latest Legal Update Notice (KO): https://www.studioyona.co.kr/ko/legal/update-2026-12-27/
+- Latest Legal Update Notice (EN): https://www.studioyona.co.kr/en/legal/update-2026-12-27/
+- Privacy & Terms are published per app under `/ko/apps/<app>/legal/{privacy,terms}/` and `/en/apps/<app>/legal/{privacy,terms}/`.
